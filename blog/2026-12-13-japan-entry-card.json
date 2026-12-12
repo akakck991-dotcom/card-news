@@ -1,0 +1,52 @@
+{
+  "style": "photo",
+  "size": "square",
+  "handle": "",
+  "source": "일본 출입국재류관리청 성령 개정안 의견 모집 (2026. 10. 29.)",
+  "cards": [
+    {
+      "type": "cover",
+      "photo_query": "Tokyo Tower night",
+      "photo_place": [
+        "tokyo",
+        "東京"
+      ],
+      "tag": "입국 정보 · 일본",
+      "title": "일본 입국카드\n*'법령 준수' 질문* 추가",
+      "subtitle": "2027년 1월 시행 예정, 모든 외국인 대상",
+      "photo_id": "Pj6XpVuYA_k",
+      "photo": "2026-12-13-japan-entry-card_photos/01.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "Pj6XpVuYA_k",
+        "location": "Tokyo, Japan",
+        "page": "https://unsplash.com/photos/lighted-metal-tower-at-night-Pj6XpVuYA_k",
+        "author": "Akhil Ram",
+        "author_url": "https://unsplash.com/@akhil_001",
+        "desc": "lighted metal tower at night"
+      }
+    },
+    {
+      "type": "item",
+      "photo_query": "Mount Fuji Japan",
+      "photo_place": [
+        "fuji",
+        "富士"
+      ],
+      "location": "일본 · 2027년 1월 시행 예정",
+      "name": "질문 4번 신설",
+      "headline": "'일본 법령을 준수할 의사가 있습니까?'",
+      "photo": "2026-12-13-japan-entry-card_photos/02.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "BpK3GL6qUl0",
+        "location": "Fujikawaguchiko, Yamanashi, Japan",
+        "page": "https://unsplash.com/photos/snow-capped-mountain-peak-above-misty-lake-and-bridge-BpK3GL6qUl0",
+        "author": "Greg @greegorey",
+        "author_url": "https://unsplash.com/@greegorey",
+        "desc": "Snow-capped mountain peak above misty lake and bridge"
+      }
+    }
+  ],
+  "caption": "\n\nphoto by Unsplash"
+}
