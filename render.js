@@ -1,10 +1,11 @@
 // 사용법: node render.js posts/2026-12-12.json [출력폴더]
-// JSON(카드 내용) → 1080x1350 JPEG 카드 이미지들
+// JSON(카드 내용) → 1080x1350 JPEG 카드 이미지들 ("size": "square"면 1080x1080, 네이버 블로그용)
 const fs = require('fs');
 const path = require('path');
 const { chromium } = require('playwright');
 
-const W = 1080, H = 1350;
+let W = 1080, H = 1350;
+const SIZES = { portrait: [1080, 1350], square: [1080, 1080] };
 const FONT_DIR = path.join(__dirname, 'fonts');
 
 const THEMES = {
@@ -145,6 +146,7 @@ async function main() {
   const src = process.argv[2];
   if (!src) { console.error('usage: node render.js <post.json> [outdir]'); process.exit(1); }
   const post = JSON.parse(fs.readFileSync(src, 'utf8'));
+  [W, H] = SIZES[post.size] || SIZES.portrait;
   const out = path.resolve(process.argv[3] || path.join(path.dirname(src), path.basename(src, '.json')));
   fs.mkdirSync(out, { recursive: true });
   const t = THEMES[post.theme] || THEMES.winter;

@@ -23,6 +23,7 @@ def main(src):
     name = os.path.splitext(os.path.basename(src))[0]
     pdir = os.path.join(os.path.dirname(src), name + "_photos")
     os.makedirs(pdir, exist_ok=True)
+    square = post.get("size") == "square"  # 네이버 블로그용 정사각형
     used = set()
     credits = []
     for i, c in enumerate(post["cards"]):
@@ -32,7 +33,7 @@ def main(src):
         if c.get("photo_id"):
             p = get(f"{API}/photos/{c['photo_id']}")
         else:
-            qs = urllib.parse.urlencode({"query": q, "per_page": 10, "orientation": "portrait", "content_filter": "high"})
+            qs = urllib.parse.urlencode({"query": q, "per_page": 10, "orientation": "squarish" if square else "portrait", "content_filter": "high"})
             res = get(f"{API}/search/photos?{qs}")["results"]
             if not res:
                 qs = urllib.parse.urlencode({"query": q, "per_page": 10, "content_filter": "high"})
@@ -54,7 +55,7 @@ def main(src):
                 c["photo_missing"] = True
                 continue
         used.add(p["id"])
-        img = get(p["urls"]["raw"] + "&w=2160&h=2700&fit=crop&crop=entropy&fm=jpg&q=92", raw=True)
+        img = get(p["urls"]["raw"] + ("&w=2160&h=2160" if square else "&w=2160&h=2700") + "&fit=crop&crop=entropy&fm=jpg&q=92", raw=True)
         fn = os.path.join(pdir, f"{i + 1:02d}.jpg")
         open(fn, "wb").write(img)
         get(p["links"]["download_location"])  # 다운로드 집계(가이드라인 필수)
