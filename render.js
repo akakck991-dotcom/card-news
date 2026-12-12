@@ -129,7 +129,7 @@ function photoItem(c) {
 .pi .ds{margin-top:18px;font-size:33px;font-weight:500;line-height:1.55;opacity:.9}
 </style><div class="pi ts"><span class="lc">${esc(c.location)}</span>
 <h2>${esc(c.name)}</h2><div class="hl">${br(c.headline)}</div>
-${c.desc ? `<div class="ds">${br(c.desc)}</div>` : ''}</div>`;
+</div>`;
 }
 
 function photoOutro(c, handle) {
