@@ -15,4 +15,4 @@ IMAGE_BASE_URL=https://raw.githubusercontent.com/akakck991-dotcom/card-news/main
 ```
 
 폰트: Pretendard (SIL Open Font License, `fonts/Pretendard-LICENSE.txt`)
-사진: Unsplash License, 작가는 각 카드와 캡션에 표기
+사진: Unsplash License (출처 Unsplash 표기, 작가 정보는 각 포스트 JSON의 photo_meta에 기록)

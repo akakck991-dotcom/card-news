@@ -1,5 +1,5 @@
 """포스트 JSON의 각 카드에 있는 photo_query로 Unsplash 사진을 찾아 내려받고
-photo / credit 필드를 채워 넣습니다. (Unsplash API 가이드라인: 사용 시 download_location 호출, 작가 표기)
+photo / credit 필드를 채워 넣습니다. (Unsplash API 가이드라인: 사용 시 download_location 호출. 출처는 사용자 결정에 따라 "Unsplash"만 표기, 작가 정보는 JSON photo_meta에 기록)
 
 사용법: python3 fetch_photos.py posts/2026-12-12.json
 인증: Authorization 헤더는 클라우드 프록시가 주입 (로컬 실행 시 UNSPLASH_ACCESS_KEY 사용)
@@ -60,14 +60,13 @@ def main(src):
         get(p["links"]["download_location"])  # 다운로드 집계(가이드라인 필수)
         author = p["user"]["name"]
         c["photo"] = os.path.relpath(fn, os.path.dirname(src))
-        c["credit"] = f"Photo: {author} / Unsplash"
+        c["credit"] = "Photo: Unsplash"
         c["photo_meta"] = {"id": p["id"], "location": (p.get("location") or {}).get("name"), "page": p["links"]["html"], "author": author,
                            "author_url": p["user"]["links"]["html"], "desc": p.get("alt_description")}
         credits.append(author)
         print(f"[{i}] {q} → {p['id']} by {author} ({p.get('alt_description')})")
     if credits:
-        uniq = list(dict.fromkeys(credits))
-        line = "📷 Photos: " + ", ".join(uniq) + " / Unsplash"
+        line = "📸 Unsplash"
         cap = post.get("caption", "")
         if "Unsplash" not in cap:
             post["caption"] = cap.rstrip() + "\n\n" + line
