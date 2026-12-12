@@ -146,5 +146,79 @@
     "permalink": "https://www.instagram.com/p/Dg3CQsVjLhQ/",
     "comment_id": "18137620765780336",
     "reply_id": "18140293459778587"
+  },
+  "guide": {
+    "title": "추위를 피해 떠나는 겨울 휴양지 6곳",
+    "intro": "장소별 구글맵, 가기 좋은 시기, 출발 전 체크리스트를 정리했어요.",
+    "places": [
+      {
+        "country": "인도양",
+        "name": "몰디브",
+        "maps_query": "Maldives",
+        "best_time": "11월~4월 (건기)",
+        "tip": "리조트마다 공항에서 수상비행기나 스피드보트로 이동해요. 예약할 때 이동 방법과 요금을 함께 확인하세요."
+      },
+      {
+        "country": "태국",
+        "name": "푸껫",
+        "maps_query": "Phuket, Thailand",
+        "best_time": "11월~4월 (건기)",
+        "tip": "5월~10월 우기에는 서쪽 해변 파도가 높아져요. 겨울이 바다 즐기기에 가장 좋은 때예요."
+      },
+      {
+        "country": "필리핀",
+        "name": "보라카이",
+        "maps_query": "Boracay, Philippines",
+        "best_time": "11월~5월 (건기)",
+        "tip": "필리핀 입국 전 eTravel 온라인 등록이 필요해요 (도착 72시간 이내)."
+      },
+      {
+        "country": "미국",
+        "name": "하와이 오아후",
+        "maps_query": "Oahu, Hawaii",
+        "best_time": "연중 (겨울엔 노스쇼어 큰 파도)",
+        "tip": "미국 입국에는 ESTA 승인이 필요해요. 하와이는 옥시벤존 등이 들어간 선크림 판매를 금지하고 있어요."
+      },
+      {
+        "country": "멕시코",
+        "name": "칸쿤",
+        "maps_query": "Cancún, Mexico",
+        "best_time": "12월~4월 (건기)",
+        "tip": "호텔존 해변은 동쪽(카리브해)과 북쪽(이슬라 무헤레스 쪽) 분위기가 달라요."
+      },
+      {
+        "country": "호주",
+        "name": "시드니",
+        "maps_query": "Sydney, Australia",
+        "best_time": "12월~2월 (현지 여름)",
+        "tip": "호주 입국에는 ETA(전자여행허가)가 필요해요. 공식 앱 AustralianETA로 신청하세요."
+      }
+    ],
+    "checklist": [
+      "여권 유효기간 6개월 이상 남았는지",
+      "전자여행허가: 미국 ESTA, 호주 ETA, 필리핀 eTravel",
+      "여행자보험 가입",
+      "외교부 해외안전여행에서 여행경보 확인",
+      "자외선 차단제, 래시가드, 방수팩",
+      "해외에서 긴급 상황 시 영사콜센터 +82-2-3210-0404"
+    ],
+    "sources": [
+      {
+        "name": "외교부 해외안전여행",
+        "url": "https://www.0404.go.kr"
+      },
+      {
+        "name": "미국 ESTA 공식",
+        "url": "https://esta.cbp.dhs.gov"
+      },
+      {
+        "name": "호주 내무부 ETA",
+        "url": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/electronic-travel-authority-601"
+      },
+      {
+        "name": "필리핀 eTravel",
+        "url": "https://etravel.gov.ph"
+      }
+    ]
   }
 }
