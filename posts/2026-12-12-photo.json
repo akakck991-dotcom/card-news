@@ -1,0 +1,118 @@
+{
+  "style": "photo",
+  "handle": "@my_travel",
+  "caption": "올겨울, 눈 보러 어디 갈까요? ❄️\n차로 갈 수 있는 국내 겨울 여행지 4곳을 골라봤어요.\n\n1. 평창 대관령 양떼목장\n2. 속초 설악산 신흥사\n3. 강릉 겨울 바다 (+안목해변 커피거리)\n4. 제주 한라산 설경\n\n저장해두고 여행 계획 세울 때 꺼내보세요!\n※ 운영시간·도로 통제는 방문 전 공식 안내를 꼭 확인하세요.\n\n#국내여행 #겨울여행 #여행추천 #평창 #설악산 #강릉 #제주 #한라산 #여행스타그램\n\n📷 Photos: insung yoon, Yunho Jeong, Sekyung UM, Hoyoun Lee / Unsplash",
+  "cards": [
+    {
+      "type": "cover",
+      "photo_query": "korea snow mountain winter",
+      "tag": "겨울 국내여행 BEST 4",
+      "title": "눈 보러 가기 좋은\n*겨울 여행지*",
+      "subtitle": "이번 주말, 하얀 풍경 보러 떠나볼까요?",
+      "photo_id": "4ka1OQysXoo",
+      "photo": "2026-12-12-photo_photos/01.jpg",
+      "credit": "Photo: insung yoon / Unsplash",
+      "photo_meta": {
+        "id": "4ka1OQysXoo",
+        "location": "Jeju-do, South Korea",
+        "page": "https://unsplash.com/photos/a-snowy-mountain-in-the-distance-with-trees-in-the-foreground-4ka1OQysXoo",
+        "author": "insung yoon",
+        "author_url": "https://unsplash.com/@insungpandora",
+        "desc": "A snowy mountain in the distance with trees in the foreground"
+      }
+    },
+    {
+      "type": "item",
+      "photo_query": "Daegwallyeong",
+      "location": "강원 평창",
+      "name": "대관령 양떼목장",
+      "headline": "눈 덮인 초원 능선이 그림 같은 곳",
+      "desc": "고지대라 바람이 매우 차요. 모자·장갑 필수!",
+      "photo_id": "Zk7aIcVlRdA",
+      "photo": "2026-12-12-photo_photos/02.jpg",
+      "credit": "Photo: insung yoon / Unsplash",
+      "photo_meta": {
+        "id": "Zk7aIcVlRdA",
+        "location": "Daegwallyeongmaru-gil, Daegwalnyeong-myeon, Pyeongchang-gun, Gangwon-do, South Korea",
+        "page": "https://unsplash.com/photos/woman-standing-on-hill-with-camera-Zk7aIcVlRdA",
+        "author": "insung yoon",
+        "author_url": "https://unsplash.com/@insungpandora",
+        "desc": "woman standing on hill with camera"
+      }
+    },
+    {
+      "type": "item",
+      "photo_query": "Seoraksan",
+      "location": "강원 속초",
+      "name": "설악산 신흥사",
+      "headline": "설경 속 고즈넉한 산사 풍경",
+      "desc": "설악산 소공원 안쪽. 눈길 대비 미끄럼 방지 신발 추천!",
+      "photo_id": "nhibwODzOlU",
+      "photo": "2026-12-12-photo_photos/03.jpg",
+      "credit": "Photo: Yunho Jeong / Unsplash",
+      "photo_meta": {
+        "id": "nhibwODzOlU",
+        "location": "신흥사, 속초시, 대한민국",
+        "page": "https://unsplash.com/photos/snow-covered-mountains-with-a-bridge-over-a-stream-nhibwODzOlU",
+        "author": "Yunho Jeong",
+        "author_url": "https://unsplash.com/@ofj_ho",
+        "desc": "Snow-covered mountains with a bridge over a stream"
+      }
+    },
+    {
+      "type": "item",
+      "photo_query": "Gangneung beach",
+      "location": "강원 강릉",
+      "name": "강릉 겨울 바다",
+      "headline": "솔숲 너머 펼쳐지는 푸른 동해",
+      "desc": "안목해변 커피거리에서 바다 보며 커피 한 잔 추천!",
+      "photo_id": "cw3EJYnbup0",
+      "photo": "2026-12-12-photo_photos/04.jpg",
+      "credit": "Photo: Sekyung UM / Unsplash",
+      "photo_meta": {
+        "id": "cw3EJYnbup0",
+        "location": "대한민국 강원도 강릉시",
+        "page": "https://unsplash.com/photos/a-view-of-a-beach-through-some-trees-cw3EJYnbup0",
+        "author": "Sekyung UM",
+        "author_url": "https://unsplash.com/@sekyung",
+        "desc": "a view of a beach through some trees"
+      }
+    },
+    {
+      "type": "item",
+      "photo_query": "Hallasan snow",
+      "location": "제주",
+      "name": "한라산 설경",
+      "headline": "남쪽 섬에서 만나는 하얀 산",
+      "desc": "1100도로 등 산간도로는 눈 오면 통제가 잦아요. 출발 전 확인!",
+      "photo_id": "vaxGj3UWeAQ",
+      "photo": "2026-12-12-photo_photos/05.jpg",
+      "credit": "Photo: insung yoon / Unsplash",
+      "photo_meta": {
+        "id": "vaxGj3UWeAQ",
+        "location": "Jeju-do, South Korea",
+        "page": "https://unsplash.com/photos/a-view-of-a-snow-covered-mountain-in-the-distance-vaxGj3UWeAQ",
+        "author": "insung yoon",
+        "author_url": "https://unsplash.com/@insungpandora",
+        "desc": "A view of a snow covered mountain in the distance"
+      }
+    },
+    {
+      "type": "outro",
+      "photo_query": "snowy forest korea",
+      "title": "올겨울,\n어디로 떠나실 건가요?",
+      "text": "가고 싶은 곳을 댓글로 알려주세요.\n매일 새로운 여행 정보를 올려드려요.",
+      "photo_id": "AHDy7Qde__w",
+      "photo": "2026-12-12-photo_photos/06.jpg",
+      "credit": "Photo: Hoyoun Lee / Unsplash",
+      "photo_meta": {
+        "id": "AHDy7Qde__w",
+        "location": null,
+        "page": "https://unsplash.com/photos/a-view-of-a-city-in-the-distance-with-snow-on-the-ground-AHDy7Qde__w",
+        "author": "Hoyoun Lee",
+        "author_url": "https://unsplash.com/@icedcocoa",
+        "desc": "a view of a city in the distance with snow on the ground"
+      }
+    }
+  ]
+}
