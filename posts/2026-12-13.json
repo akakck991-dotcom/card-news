@@ -1,0 +1,149 @@
+{
+  "style": "photo",
+  "handle": "@world_traveler_._",
+  "comment": "지금 바로 팔로우하고 매일 여행정보를 받아보세요",
+  "caption": "눈이 내려야 비로소 완성되는 겨울 여행지 6곳을 모아봤습니다.❄️ 호숫가를 따라 작은 집들이 옹기종기 모인 오스트리아 할슈타트, 산타클로스 마을이 있는 핀란드 로바니에미는 이맘때 가장 동화 같은 모습인데요. 밤하늘에 오로라가 번지는 노르웨이 트롬쇠와 얼어붙은 호수 너머로 설산이 펼쳐지는 캐나다 레이크 루이스도 겨울에만 만날 수 있는 풍경입니다. 이번 겨울 어디로 떠날지 고민 중이라면 저장해 두고 참고해 보세요.☑️\n\n📸 Unsplash",
+  "cards": [
+    {
+      "type": "cover",
+      "photo_id": "Hn6YLvvVuP0",
+      "tag": "겨울 해외여행 BEST 6",
+      "title": "겨울에 더 아름다운\n*세계 여행지*",
+      "subtitle": "눈 내린 풍경이 그림 같은 곳들",
+      "photo": "2026-12-13_photos/01.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "Hn6YLvvVuP0",
+        "location": "Hallstatt, Österreich",
+        "page": "https://unsplash.com/photos/a-boat-cruises-on-a-serene-lake-with-snow-capped-mountains-Hn6YLvvVuP0",
+        "author": "Vamsinath Reddy",
+        "author_url": "https://unsplash.com/@vamsinathreddy9",
+        "desc": "A boat cruises on a serene lake with snow-capped mountains"
+      }
+    },
+    {
+      "type": "item",
+      "photo_id": "cTqfDRoQX2Q",
+      "location": "오스트리아",
+      "name": "할슈타트",
+      "headline": "호숫가에 펼쳐진 동화 속 겨울 마을",
+      "desc": "잘츠부르크에서 당일치기로 다녀오기 좋아요.",
+      "photo": "2026-12-13_photos/02.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "cTqfDRoQX2Q",
+        "location": "Hallstatt, Austria",
+        "page": "https://unsplash.com/photos/snowy-village-on-a-lake-with-mountains-behind-cTqfDRoQX2Q",
+        "author": "Marios Gkortsilas",
+        "author_url": "https://unsplash.com/@mr_mgk",
+        "desc": "Snowy village on a lake with mountains behind"
+      }
+    },
+    {
+      "type": "item",
+      "photo_id": "ia4T1GNYKjs",
+      "location": "핀란드",
+      "name": "로바니에미",
+      "headline": "북극권에서 만나는 산타클로스 마을",
+      "desc": "순록 썰매·오로라 투어까지 겨울 액티비티 천국.",
+      "photo": "2026-12-13_photos/03.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "ia4T1GNYKjs",
+        "location": "Santa Claus Village, Rovaniemi, Finland",
+        "page": "https://unsplash.com/photos/a-pile-of-snow-sitting-on-top-of-a-wooden-fence-ia4T1GNYKjs",
+        "author": "Serge Taeymans",
+        "author_url": "https://unsplash.com/@poseidonx",
+        "desc": "a pile of snow sitting on top of a wooden fence"
+      }
+    },
+    {
+      "type": "item",
+      "photo_id": "wHXwAB6SZ9g",
+      "location": "노르웨이",
+      "name": "트롬쇠",
+      "headline": "밤하늘을 수놓는 오로라 명소",
+      "desc": "한겨울엔 해가 거의 뜨지 않는 극야를 경험할 수 있어요.",
+      "photo": "2026-12-13_photos/04.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "wHXwAB6SZ9g",
+        "location": "Tromsø, Norway",
+        "page": "https://unsplash.com/photos/green-aurora-borealis-over-snow-covered-landscape-at-night-wHXwAB6SZ9g",
+        "author": "Danny Jongerius",
+        "author_url": "https://unsplash.com/@danny_jongerius",
+        "desc": "Green aurora borealis over snow-covered landscape at night"
+      }
+    },
+    {
+      "type": "item",
+      "photo_id": "6Ql6fzdfx-I",
+      "location": "일본",
+      "name": "삿포로",
+      "headline": "눈 덮인 홋카이도의 겨울 감성",
+      "desc": "매년 2월 초에는 삿포로 눈축제가 열려요.",
+      "photo": "2026-12-13_photos/05.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "6Ql6fzdfx-I",
+        "location": "Hokkaido Shrine No.1 Torii Gate, 25 Chome-1-474 Miyagaoka, Chuo Ward, Sapporo, Hokkaido, Japan",
+        "page": "https://unsplash.com/photos/a-snow-covered-walkway-leading-to-a-small-cabin-6Ql6fzdfx-I",
+        "author": "Natalie Su",
+        "author_url": "https://unsplash.com/@capillasn",
+        "desc": "a snow covered walkway leading to a small cabin"
+      }
+    },
+    {
+      "type": "item",
+      "photo_id": "S-5qu7iwQfc",
+      "location": "캐나다",
+      "name": "레이크 루이스",
+      "headline": "얼어붙은 호수와 설산의 절경",
+      "desc": "밴프 국립공원 안, 겨울엔 호수 위 스케이트도 즐겨요.",
+      "photo": "2026-12-13_photos/06.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "S-5qu7iwQfc",
+        "location": "Lake Louise, AB, Canada",
+        "page": "https://unsplash.com/photos/white-snow-mountain-S-5qu7iwQfc",
+        "author": "Touann Gatouillat Vergos",
+        "author_url": "https://unsplash.com/@touann",
+        "desc": "white snow mountain"
+      }
+    },
+    {
+      "type": "item",
+      "photo_id": "Fy2f1MHSLL0",
+      "location": "스위스",
+      "name": "체르마트",
+      "headline": "마터호른을 품은 알프스 마을",
+      "desc": "고르너그라트 산악열차로 설경 속 마터호른을 한눈에.",
+      "photo": "2026-12-13_photos/07.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "Fy2f1MHSLL0",
+        "location": "Gornergrat, Zermatt, Schweiz",
+        "page": "https://unsplash.com/photos/a-train-traveling-through-a-snow-covered-mountain-Fy2f1MHSLL0",
+        "author": "Michael Lammli",
+        "author_url": "https://unsplash.com/@michaellammli",
+        "desc": "a train traveling through a snow covered mountain"
+      }
+    },
+    {
+      "type": "outro",
+      "photo_id": "VXUqn9u08QI",
+      "title": "올겨울,\n어디로 떠나실 건가요?",
+      "text": "가고 싶은 곳을 댓글로 알려주세요.\n매일 새로운 여행 정보를 올려드려요.",
+      "photo": "2026-12-13_photos/08.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "VXUqn9u08QI",
+        "location": null,
+        "page": "https://unsplash.com/photos/a-city-with-a-mountain-in-the-background-VXUqn9u08QI",
+        "author": "Oleg Demakov",
+        "author_url": "https://unsplash.com/@odemakov",
+        "desc": "a city with a mountain in the background"
+      }
+    }
+  ]
+}
