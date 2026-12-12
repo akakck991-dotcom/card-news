@@ -66,7 +66,7 @@ def main(src):
         credits.append(author)
         print(f"[{i}] {q} → {p['id']} by {author} ({p.get('alt_description')})")
     if credits:
-        line = "📸 Unsplash"
+        line = "photo by Unsplash"
         cap = post.get("caption", "")
         if "Unsplash" not in cap:
             post["caption"] = cap.rstrip() + "\n\n" + line
