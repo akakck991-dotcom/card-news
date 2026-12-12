@@ -35,11 +35,3 @@
    - `comment_reply` 형식: "@world_traveler_._ " + 해시태그 정확히 5개 (계정 제한): 첫 번째는 항상 #월드트래블러 고정, 나머지 4개는 주제에 맞게 (큰 범주 1개 + 주제·나라·장소 3개). 캡션에는 해시태그를 넣지 않음
    - 댓글 고정은 API로 불가 → 게시 후 사용자에게 앱에서 고정하라고 알림
 6. 결과(게시 링크, 사용 사진, 출처)를 기록.
-
-7. 매주 토요일 오전 11시 게시물 = "댓글 남기면 DM" 이벤트 게시물 (DM 발송은 사용자가 설정한 매니챗이 키워드 "가이드" 댓글에 자동으로 보냄)
-   - 주제는 ① 여행지 추천으로.
-   - 캡션 마지막 문장을 다음처럼: "댓글에 '가이드'를 남겨 주시면 장소별 구글맵과 꿀팁, 출발 전 체크리스트를 DM으로 보내드려요. 🧳[주제 이모지]"
-   - 포스트 JSON에 `guide` 필드 작성 (형식은 posts/2026-12-13-b.json 참고): title, intro, places[country, name, maps_query(구글맵 검색어, 영문 지명), best_time, tip], checklist, sources[name, url]
-     - 추천 시기·입국 서류·규정 같은 사실은 공식 출처(각국 정부·관광청, 외교부 해외안전여행)로 확인된 것만. 불확실한 내용은 빼기.
-   - `python3 make_guide.py posts/<이름>.json` → docs/guide/index.html(매니챗 DM의 고정 링크)과 docs/guide/<이름>.html 생성 → 게시 전에 커밋·푸시
-   - 고정 링크: https://akakck991-dotcom.github.io/card-news/guide/
