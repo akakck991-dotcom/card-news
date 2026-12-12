@@ -1,0 +1,144 @@
+{
+  "style": "photo",
+  "handle": "@world_traveler_._",
+  "comment": "지금 바로 팔로우하고 매일 여행정보를 받아보세요",
+  "comment_reply": "@world_traveler_._ #월드트래블러 #겨울휴양지 #해외여행 #몰디브 #하와이",
+  "caption": "한겨울 추위를 잠시 잊고 따뜻한 바다로 떠나기 좋은 겨울 휴양지 6곳을 소개합니다. 수상 빌라 아래로 투명한 바다가 비치는 몰디브부터 건기를 맞아 하늘이 맑아지는 푸껫, 고운 모래사장이 길게 이어지는 보라카이까지 두꺼운 외투 없이 여유를 즐길 수 있는 곳들인데요. 초록빛 산맥이 바다를 감싸는 하와이 오아후와 청록빛 카리브해가 펼쳐지는 칸쿤도 이맘때 찾기 좋은 휴양지입니다. 남반구에 자리한 시드니는 12월이 한여름이라 오페라하우스 너머로 여름 노을을 만날 수 있는데요. 이번 겨울 따뜻한 여행을 계획하고 있다면 저장해 두고 참고해 보세요. 🧳🌴\n\nphoto by Unsplash",
+  "cards": [
+    {
+      "type": "cover",
+      "photo_id": "4F4OtnNjpmc",
+      "tag": "따뜻한 겨울 여행 BEST 6",
+      "title": "추위를 피해 떠나는\n*겨울 휴양지*",
+      "subtitle": "한겨울에도 바다가 푸른 곳들",
+      "photo": "2026-12-13-b_photos/01.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "4F4OtnNjpmc",
+        "location": null,
+        "page": "https://unsplash.com/photos/boat-approaching-tropical-island-resort-maldives-4F4OtnNjpmc",
+        "author": "Rayyu Maldives",
+        "author_url": "https://unsplash.com/@rayyu",
+        "desc": "A boat traveling through turquoise water toward a tropical island resort in the Maldives"
+      }
+    },
+    {
+      "type": "item",
+      "photo_id": "kSslUrbE2Kc",
+      "location": "인도양",
+      "name": "몰디브",
+      "headline": "에메랄드빛 바다 위 수상 빌라",
+      "photo": "2026-12-13-b_photos/02.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "kSslUrbE2Kc",
+        "location": "Meeru Island, Maldives",
+        "page": "https://unsplash.com/photos/brown-wooden-dock-on-blue-sea-under-blue-sky-during-daytime-kSslUrbE2Kc",
+        "author": "Moosa Haleem",
+        "author_url": "https://unsplash.com/@moseshalym",
+        "desc": "brown wooden dock on blue sea under blue sky during daytime"
+      }
+    },
+    {
+      "type": "item",
+      "photo_id": "o_YUPJBSvpo",
+      "location": "태국",
+      "name": "푸껫",
+      "headline": "건기에 더 맑아지는 안다만 바다",
+      "photo": "2026-12-13-b_photos/03.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "o_YUPJBSvpo",
+        "location": "Phuket, Thailand",
+        "page": "https://unsplash.com/photos/a-view-of-a-tropical-beach-from-a-hill-o_YUPJBSvpo",
+        "author": "Bradley Prentice",
+        "author_url": "https://unsplash.com/@bradley_prentice",
+        "desc": "a view of a tropical beach from a hill"
+      }
+    },
+    {
+      "type": "item",
+      "photo_id": "iMGbn444_0I",
+      "location": "필리핀",
+      "name": "보라카이",
+      "headline": "고운 모래가 끝없이 이어지는 화이트 비치",
+      "photo": "2026-12-13-b_photos/04.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "iMGbn444_0I",
+        "location": "Boracay Island",
+        "page": "https://unsplash.com/photos/a-sandy-beach-with-palm-trees-and-clear-blue-water-iMGbn444_0I",
+        "author": "Jess Silaya",
+        "author_url": "https://unsplash.com/@jesssilaya",
+        "desc": "A sandy beach with palm trees and clear blue water"
+      }
+    },
+    {
+      "type": "item",
+      "photo_id": "dxpu1zC301I",
+      "location": "미국",
+      "name": "하와이 오아후",
+      "headline": "초록빛 산맥과 바다가 만나는 섬",
+      "photo": "2026-12-13-b_photos/05.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "dxpu1zC301I",
+        "location": "Oahu, United States",
+        "page": "https://unsplash.com/photos/a-body-of-water-with-trees-and-mountains-in-the-background-dxpu1zC301I",
+        "author": "Harrison Steen",
+        "author_url": "https://unsplash.com/@pics_by_harry",
+        "desc": "a body of water with trees and mountains in the background"
+      }
+    },
+    {
+      "type": "item",
+      "photo_id": "nx3sdCkkFww",
+      "location": "멕시코",
+      "name": "칸쿤",
+      "headline": "카리브해의 청록빛 해변",
+      "photo": "2026-12-13-b_photos/06.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "nx3sdCkkFww",
+        "location": "Cancún, Mexico",
+        "page": "https://unsplash.com/photos/aerial-view-of-body-of-water-during-daytime-nx3sdCkkFww",
+        "author": "Gerson Repreza",
+        "author_url": "https://unsplash.com/@gersonrepreza",
+        "desc": "aerial view of body of water during daytime"
+      }
+    },
+    {
+      "type": "item",
+      "photo_id": "mFgjYyCCZD4",
+      "location": "호주",
+      "name": "시드니",
+      "headline": "12월이 한여름인 남반구의 항구 도시",
+      "photo": "2026-12-13-b_photos/07.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "mFgjYyCCZD4",
+        "location": "Sydney NSW, Australia",
+        "page": "https://unsplash.com/photos/sydney-opera-house-sydney-australia-during-sunset-mFgjYyCCZD4",
+        "author": "Nick Jones",
+        "author_url": "https://unsplash.com/@nickxjones_",
+        "desc": "sydney opera house sydney australia during sunset"
+      }
+    },
+    {
+      "type": "outro",
+      "photo_id": "Csk0z5DRb1M",
+      "title": "이번 겨울엔\n따뜻한 바다로 떠나볼까요?",
+      "text": "가고 싶은 곳을 댓글로 알려주세요.\n매일 새로운 여행 정보를 올려드려요.",
+      "photo": "2026-12-13-b_photos/08.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "Csk0z5DRb1M",
+        "location": "Maldives",
+        "page": "https://unsplash.com/photos/low-angle-photography-of-coconut-trees-on-shore-Csk0z5DRb1M",
+        "author": "Ekmed Ali",
+        "author_url": "https://unsplash.com/@ekmedmv",
+        "desc": "low angle photography of coconut trees on shore"
+      }
+    }
+  ]
+}
