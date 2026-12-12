@@ -69,6 +69,11 @@ def main(src):
         time.sleep(5)
         c = call("POST", f"{res['id']}/comments", message=comment)
         print("댓글 작성 완료 comment id:", c.get("id"), "(고정은 앱에서 직접)")
+        reply = post.get("comment_reply")
+        if reply and c.get("id"):
+            time.sleep(3)
+            r = call("POST", f"{c['id']}/replies", message=reply)
+            print("대댓글(해시태그) 작성 완료 id:", r.get("id"))
     info = call("GET", res["id"], fields="permalink")
     print("링크:", info.get("permalink"))
 
