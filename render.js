@@ -97,11 +97,11 @@ ${fontFace()}
 *{margin:0;padding:0;box-sizing:border-box}
 body{width:${W}px;height:${H}px;font-family:P,sans-serif;color:#fff;word-break:keep-all;position:relative;overflow:hidden;background:#222}
 .bg{position:absolute;inset:0;background:url("${src}") center/cover no-repeat}
-.sh{position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.55) 0%,rgba(0,0,0,0) 30%,rgba(0,0,0,0) 48%,rgba(0,0,0,.78) 100%)}
+.sh{position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.28) 0%,rgba(0,0,0,0) 16%,rgba(0,0,0,0) 56%,rgba(0,0,0,.62) 100%)}
 .hd{position:absolute;left:72px;right:72px;top:64px;display:flex;justify-content:space-between;align-items:center;font-size:30px;font-weight:700;text-shadow:0 2px 10px rgba(0,0,0,.4)}
 .pg{background:rgba(0,0,0,.35);padding:8px 22px;border-radius:30px;font-size:28px}
 .cr{position:absolute;right:72px;bottom:40px;font-size:20px;opacity:.7}
-.ts{text-shadow:0 3px 18px rgba(0,0,0,.45)}
+.ts{text-shadow:0 1px 8px rgba(0,0,0,.35)}
 </style></head><body><div class="bg"></div><div class="sh"></div>
 <div class="hd"><span>${esc(handle)}</span>${page > 0 && page < total - 1 ? `<span class="pg">${page} / ${total - 2}</span>` : ''}</div>
 ${inner}
@@ -151,7 +151,8 @@ async function main() {
   const handle = post.handle || '';
   const total = post.cards.length;
   const browser = await chromium.launch();
-  const page = await browser.newPage({ viewport: { width: W, height: H }, deviceScaleFactor: 1 });
+  const SCALE = post.style === 'photo' ? 4 / 3 : 1; // 사진형은 1440x1800 출력
+  const page = await browser.newPage({ viewport: { width: W, height: H }, deviceScaleFactor: SCALE });
   const files = [];
   for (let i = 0; i < total; i++) {
     const c = post.cards[i];
@@ -168,7 +169,12 @@ async function main() {
     await page.goto('file://' + f);
     await page.evaluate(() => document.fonts.ready);
     const img = path.join(out, `${String(i + 1).padStart(2, '0')}.jpg`);
-    await page.screenshot({ path: img, type: 'jpeg', quality: 92 });
+    const png = img.replace(/\.jpg$/, '.png');
+    await page.screenshot({ path: png, type: 'png' });
+    require('child_process').execFileSync('python3', ['-c',
+      "import sys;from PIL import Image;Image.open(sys.argv[1]).convert('RGB').save(sys.argv[2],quality=95,subsampling=0,optimize=True)",
+      png, img]);
+    fs.unlinkSync(png);
     fs.unlinkSync(f);
     files.push(img);
   }

@@ -54,7 +54,7 @@ def main(src):
                 c["photo_missing"] = True
                 continue
         used.add(p["id"])
-        img = get(p["urls"]["raw"] + "&w=1080&h=1350&fit=crop&crop=entropy&fm=jpg&q=85", raw=True)
+        img = get(p["urls"]["raw"] + "&w=2160&h=2700&fit=crop&crop=entropy&fm=jpg&q=92", raw=True)
         fn = os.path.join(pdir, f"{i + 1:02d}.jpg")
         open(fn, "wb").write(img)
         get(p["links"]["download_location"])  # 다운로드 집계(가이드라인 필수)
