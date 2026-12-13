@@ -40,7 +40,7 @@ const N = [
     const t2 = add('ann-p', {}, '직접 입력 선택'); Object.assign(t2.style, { left: br.r - t2.offsetWidth + 'px', top: br.b + 8 + 'px' });
     const cr = R(card); return { t: Math.min(cr.t, hr.t) - 20, b: Math.max(cr.b, br.b + 40) + 12 };
   });
-  await p.screenshot({ path: OUT + 'step-01.png', fullPage: true, clip: { x: 0, y: lp.t, width: 430, height: lp.b - lp.t } });
+  await p.screenshot({ path: OUT + '01.png', fullPage: true, clip: { x: 0, y: lp.t, width: 430, height: lp.b - lp.t } });
   await p.evaluate(() => { document.querySelectorAll('.ann-p,.ann-box,#annl').forEach(e => e.remove()); });
   await p.getByText('Fill in Manually').last().click(); await p.waitForTimeout(4000);
   const pos = await p.evaluate((N) => {
@@ -80,15 +80,19 @@ const N = [
     out.trip = R([...document.querySelectorAll('*')].find(e => e.childElementCount === 0 && e.innerText && e.innerText.trim() === 'Trip Information')).t - 16;
     return out;
   }, N);
-  const steps = [['Date of Arrival'],['Full Name'],['Passport Number'],['Date of Passport Expiry'],['Sex as indicated'],['Date of Birth'],['Nationality/Citizenship'],['Country/Place of Birth'],['Place of Residence'],['Email Address'],['Country Code','Mobile Number'],['Last City/Port'],['Purpose of Travel'],['Date of Departure'],['Next City'],['Have you ever used'],['Do you currently have']];
+  const groups = [
+    [['Date of Arrival','Full Name','Passport Number'], pos.h1],
+    [['Date of Passport Expiry','Sex as indicated','Date of Birth','Nationality/Citizenship','Country/Place of Birth']],
+    [['Place of Residence','Email Address','Country Code','Mobile Number']],
+    [['Last City/Port','Purpose of Travel','Date of Departure','Next City'], pos.trip],
+    [['Have you ever used','Do you currently have','next'], null, pos.next],
+  ];
   let n = 2;
-  for (const g of steps) {
-    const top = pos[g[0]] - 16;
-    const bot = Math.max(...g.map(k => Math.max(pos[k+'_z'] || 0, pos[k+'_b'] || 0))) + 16;
+  for (const [g, t0, b0] of groups) {
+    const top = t0 != null ? t0 : pos[g[0]] - 16;
+    const bot = b0 != null ? b0 : Math.max(...g.map(k => Math.max(pos[k+'_z'] || 0, pos[k+'_b'] || 0))) + 12;
     await p.evaluate(g => document.querySelectorAll('[data-k]').forEach(e => e.style.visibility = g.includes(e.dataset.k) ? 'visible' : 'hidden'), g);
-    await p.screenshot({ path: `${OUT}step-${String(n++).padStart(2,'0')}.png`, fullPage: true, clip: { x: 0, y: top, width: 430, height: bot - top } });
+    await p.screenshot({ path: `${OUT}0${n++}.png`, fullPage: true, clip: { x: 0, y: top, width: 430, height: bot - top } });
   }
-  await p.evaluate(() => document.querySelectorAll('[data-k]').forEach(e => e.style.visibility = e.dataset.k === 'next' ? 'visible' : 'hidden'));
-  await p.screenshot({ path: `${OUT}step-${String(n++).padStart(2,'0')}.png`, fullPage: true, clip: { x: 0, y: pos.nextT, width: 430, height: pos.next - pos.nextT } });
   await b.close();
 })();
