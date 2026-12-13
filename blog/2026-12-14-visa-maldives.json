@@ -1,0 +1,27 @@
+{
+  "style": "photo",
+  "size": "square",
+  "handle": "",
+  "cards": [
+    {
+      "type": "cover",
+      "overlay": "label",
+      "label": "비자 가이드 · 몰디브",
+      "photo_query": "Maldives overwater villas aerial",
+      "photo_place": [
+        "maldives",
+        "ދިވެހިރާއްޖެ"
+      ]
+    },
+    {
+      "type": "item",
+      "overlay": "none",
+      "photo_query": "Male city Maldives aerial",
+      "photo_place": [
+        "male",
+        "މާލެ"
+      ]
+    }
+  ],
+  "caption": "\n\nphoto by Unsplash"
+}
