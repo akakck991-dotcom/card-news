@@ -7,14 +7,40 @@
       "type": "cover",
       "overlay": "label",
       "label": "비자 가이드 · 라오스",
-      "photo_query": "Wat Xieng Thong Luang Prabang",
-      "photo_place": ["luang prabang", "ຫຼວງພະບາງ"]
+      "photo_query": "Luang Prabang temple",
+      "photo_place": [
+        "luang prabang",
+        "ຫຼວງພະບາງ"
+      ],
+      "photo": "2026-12-14-visa-laos_photos/01.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "Wy9yEJcxAbw",
+        "location": "Luang Prabang, Laos",
+        "page": "https://unsplash.com/photos/a-building-with-a-lot-of-windows-and-stairs-Wy9yEJcxAbw",
+        "author": "Mon Jester",
+        "author_url": "https://unsplash.com/@monjester",
+        "desc": "a building with a lot of windows and stairs"
+      }
     },
     {
       "type": "item",
       "overlay": "none",
       "photo_query": "Kuang Si Falls Laos",
-      "photo_place": ["kuang si", "ຕາດກວາງຊີ"]
+      "photo_place": [
+        "kuang si",
+        "ຕາດກວາງຊີ"
+      ],
+      "photo": "2026-12-14-visa-laos_photos/02.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "LZoHQO-rEec",
+        "location": "Kuang Si Falls, Laos",
+        "page": "https://unsplash.com/photos/water-falls-in-the-middle-of-trees-LZoHQO-rEec",
+        "author": "Giuliano Gabella",
+        "author_url": "https://unsplash.com/@ggabella91",
+        "desc": "water falls in the middle of trees"
+      }
     }
   ],
   "caption": "\n\nphoto by Unsplash"
