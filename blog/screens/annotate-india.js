@@ -15,7 +15,7 @@ const INSTALL = () => {
   const add = (k, cls, st, txt) => { const d = document.createElement('div'); d.className = cls; d.dataset.k = k; Object.assign(d.style, st); if (txt) d.textContent = txt; document.body.appendChild(d); return d; };
   const visible = e => { const r = e.getBoundingClientRect(); return r.width > 0 && r.height > 0 && getComputedStyle(e).visibility !== 'hidden'; };
   const findLabel = (txt, root) => {
-    const c = [...(root || document).querySelectorAll('label,td,th,p,span,div,b,strong,h4,h5,h3')].filter(e => visible(e) && (e.innerText || '').trim().replace(/\s+/g, ' ').startsWith(txt));
+    const c = [...(root || document).querySelectorAll('label,td,th,p,span,div,b,strong,h1,h2,h3,h4,h5,h6')].filter(e => visible(e) && (e.innerText || '').trim().replace(/\s+/g, ' ').startsWith(txt));
     c.sort((a, b) => a.innerText.length - b.innerText.length); return c[0];
   };
   const ctrlAfter = el => [...document.querySelectorAll('input:not([type=hidden]),select,textarea,button,.react-select__control,[class*=-control]')].filter(visible).find(c => el.compareDocumentPosition(c) & Node.DOCUMENT_POSITION_FOLLOWING && !el.contains(c));
