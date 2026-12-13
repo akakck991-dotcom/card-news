@@ -1,0 +1,47 @@
+{
+  "style": "photo",
+  "size": "square",
+  "handle": "",
+  "cards": [
+    {
+      "type": "cover",
+      "overlay": "label",
+      "label": "비자 가이드 · 필리핀",
+      "photo_query": "El Nido Palawan",
+      "photo_place": [
+        "el nido",
+        "palawan"
+      ],
+      "photo": "2026-12-13-visa-philippines_photos/01.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "PIrB5DSaaqI",
+        "location": "El Nido, Philippines",
+        "page": "https://unsplash.com/photos/blue-boat-near-islands-PIrB5DSaaqI",
+        "author": "Jorge Rosal",
+        "author_url": "https://unsplash.com/@yortrosal",
+        "desc": "blue boat near islands"
+      }
+    },
+    {
+      "type": "item",
+      "overlay": "none",
+      "photo_query": "Boracay beach",
+      "photo_place": [
+        "boracay",
+        "aklan"
+      ],
+      "photo": "2026-12-13-visa-philippines_photos/02.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "PyyK898UZLA",
+        "location": "Boracay, Malay, Philippines",
+        "page": "https://unsplash.com/photos/green-trees-on-white-sand-beach-during-daytime-PyyK898UZLA",
+        "author": "Vic Alcuaz",
+        "author_url": "https://unsplash.com/@vicalcuaz",
+        "desc": "green trees on white sand beach during daytime"
+      }
+    }
+  ],
+  "caption": "\n\nphoto by Unsplash"
+}

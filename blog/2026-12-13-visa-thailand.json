@@ -1,0 +1,47 @@
+{
+  "style": "photo",
+  "size": "square",
+  "handle": "",
+  "cards": [
+    {
+      "type": "cover",
+      "overlay": "label",
+      "label": "비자 가이드 · 태국",
+      "photo_query": "Wat Arun Bangkok",
+      "photo_place": [
+        "bangkok",
+        "กรุงเทพ"
+      ],
+      "photo": "2026-12-13-visa-thailand_photos/01.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "voQIt-X1nik",
+        "location": "Wat Arun, Bangkok, Thailand",
+        "page": "https://unsplash.com/photos/a-majestic-temple-stands-tall-under-a-cloudy-sky-voQIt-X1nik",
+        "author": "Wanghao SANG",
+        "author_url": "https://unsplash.com/@starsang",
+        "desc": "A majestic temple stands tall under a cloudy sky"
+      }
+    },
+    {
+      "type": "item",
+      "overlay": "none",
+      "photo_query": "Phuket beach",
+      "photo_place": [
+        "phuket",
+        "ภูเก็ต"
+      ],
+      "photo": "2026-12-13-visa-thailand_photos/02.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "z6-wQHB6p2Y",
+        "location": "Phi Phi Islands, Phuket, Thailand",
+        "page": "https://unsplash.com/photos/two-brown-boats-on-seashore-z6-wQHB6p2Y",
+        "author": "The DK Photography",
+        "author_url": "https://unsplash.com/@deepain108",
+        "desc": "two brown boats on seashore"
+      }
+    }
+  ],
+  "caption": "\n\nphoto by Unsplash"
+}

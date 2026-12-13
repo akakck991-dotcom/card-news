@@ -1,0 +1,40 @@
+{
+  "style": "photo",
+  "size": "square",
+  "handle": "",
+  "cards": [
+    {
+      "type": "cover",
+      "overlay": "label",
+      "label": "비자 가이드 · 베트남",
+      "photo_query": "Ha Long Bay",
+      "photo_place": [
+        "ha long",
+        "hạ long",
+        "quang ninh",
+        "quảng ninh"
+      ],
+      "photo": "2026-12-13-visa-vietnam_photos/01.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "kG7pOXbBfNs",
+        "location": "Ha Long, Ha Long, Vietnam",
+        "page": "https://unsplash.com/photos/boats-on-turquoise-ha-long-bay-kG7pOXbBfNs",
+        "author": "Marina Lobato",
+        "author_url": "https://unsplash.com/@mlobatopl",
+        "desc": "Boats on the turquoise water of Ha Long Bay surrounded by limestone karst islands"
+      }
+    },
+    {
+      "type": "item",
+      "overlay": "none",
+      "photo_query": "Golden Bridge Da Nang",
+      "photo_place": [
+        "da nang",
+        "đà nẵng",
+        "ba na"
+      ]
+    }
+  ],
+  "caption": "\n\nphoto by Unsplash"
+}

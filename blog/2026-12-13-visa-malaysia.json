@@ -1,0 +1,46 @@
+{
+  "style": "photo",
+  "size": "square",
+  "handle": "",
+  "cards": [
+    {
+      "type": "cover",
+      "overlay": "label",
+      "label": "비자 가이드 · 말레이시아",
+      "photo_query": "Kuala Lumpur skyline",
+      "photo_place": [
+        "kuala lumpur"
+      ],
+      "photo": "2026-12-13-visa-malaysia_photos/01.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "z45oddRqepk",
+        "location": "Medan Pasar, HSBC, Kuala Lumpur, Malaysia",
+        "page": "https://unsplash.com/photos/white-and-red-concrete-tower-at-daytime-z45oddRqepk",
+        "author": "bady abbas",
+        "author_url": "https://unsplash.com/@bady",
+        "desc": "white and red concrete tower at daytime"
+      }
+    },
+    {
+      "type": "item",
+      "overlay": "none",
+      "photo_query": "Mount Kinabalu",
+      "photo_place": [
+        "kinabalu",
+        "sabah"
+      ],
+      "photo": "2026-12-13-visa-malaysia_photos/02.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "juFTPN6uv3w",
+        "location": "Mount Kinabalu, Ranau, Sabah, Malaysia",
+        "page": "https://unsplash.com/photos/mount-kinabalu-with-a-large-peak-juFTPN6uv3w",
+        "author": "Ong Cheng Zheng",
+        "author_url": "https://unsplash.com/@ocz0929",
+        "desc": "Mount Kinabalu with a large peak"
+      }
+    }
+  ],
+  "caption": "\n\nphoto by Unsplash"
+}

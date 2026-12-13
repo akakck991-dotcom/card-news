@@ -1,0 +1,45 @@
+{
+  "style": "photo",
+  "size": "square",
+  "handle": "",
+  "cards": [
+    {
+      "type": "cover",
+      "overlay": "label",
+      "label": "비자 가이드 · 싱가포르",
+      "photo_query": "Marina Bay Singapore skyline",
+      "photo_place": [
+        "singapore"
+      ],
+      "photo": "2026-12-13-visa-singapore_photos/01.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "IQ_4S-Up4zE",
+        "location": "Singapore",
+        "page": "https://unsplash.com/photos/modern-hotel-with-three-towers-and-sky-bridge-IQ_4S-Up4zE",
+        "author": "Elijah J. King",
+        "author_url": "https://unsplash.com/@madebymrking",
+        "desc": "Modern hotel with three towers and sky bridge"
+      }
+    },
+    {
+      "type": "item",
+      "overlay": "none",
+      "photo_query": "Supertree Grove Gardens by the Bay",
+      "photo_place": [
+        "singapore"
+      ],
+      "photo": "2026-12-13-visa-singapore_photos/02.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "8mfiPmkGZH4",
+        "location": "Garden By The Bay - Indian Garden, Marina South, Singapore",
+        "page": "https://unsplash.com/photos/a-group-of-trees-that-are-next-to-each-other-8mfiPmkGZH4",
+        "author": "Fredella Agatha",
+        "author_url": "https://unsplash.com/@fredgath",
+        "desc": "a group of trees that are next to each other"
+      }
+    }
+  ],
+  "caption": "\n\nphoto by Unsplash"
+}
