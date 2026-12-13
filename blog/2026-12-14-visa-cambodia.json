@@ -8,13 +8,40 @@
       "overlay": "label",
       "label": "비자 가이드 · 캄보디아",
       "photo_query": "Angkor Wat sunrise",
-      "photo_place": ["siem reap", "angkor", "សៀមរាប"]
+      "photo_place": [
+        "siem reap",
+        "angkor",
+        "សៀមរាប"
+      ],
+      "photo": "2026-12-14-visa-cambodia_photos/01.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "3A_7m-T5SqA",
+        "location": "Angkor Wat, Krong Siem Reap, Cambodia",
+        "page": "https://unsplash.com/photos/ancient-stone-ruins-overgrown-with-trees-and-foliage-3A_7m-T5SqA",
+        "author": "Evgeny Matveev",
+        "author_url": "https://unsplash.com/@eugene_rus",
+        "desc": "Ancient stone ruins overgrown with trees and foliage"
+      }
     },
     {
       "type": "item",
       "overlay": "none",
       "photo_query": "Royal Palace Phnom Penh",
-      "photo_place": ["phnom penh", "ភ្នំពេញ"]
+      "photo_place": [
+        "phnom penh",
+        "ភ្នំពេញ"
+      ],
+      "photo": "2026-12-14-visa-cambodia_photos/02.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "A_Ye33lYg1g",
+        "location": "Phnom Penh, Cambodia",
+        "page": "https://unsplash.com/photos/a-large-building-lit-up-at-night-with-a-clock-tower-A_Ye33lYg1g",
+        "author": "sam onn chan",
+        "author_url": "https://unsplash.com/@samonn",
+        "desc": "a large building lit up at night with a clock tower"
+      }
     }
   ],
   "caption": "\n\nphoto by Unsplash"

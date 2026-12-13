@@ -11,7 +11,8 @@
       "photo_place": [
         "dili",
         "timor"
-      ]
+      ],
+      "photo_missing": true
     },
     {
       "type": "item",
@@ -20,7 +21,17 @@
       "photo_place": [
         "atauro",
         "timor"
-      ]
+      ],
+      "photo": "2026-12-14-visa-timorleste_photos/02.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "Ub4iFyiCy8g",
+        "location": "R. da Adara, Adara, Timor-Leste",
+        "page": "https://unsplash.com/photos/aerial-photo-of-sea-beside-island-Ub4iFyiCy8g",
+        "author": "Tanushree Rao",
+        "author_url": "https://unsplash.com/@tanushreerao",
+        "desc": "aerial photo of sea beside island"
+      }
     }
   ],
   "caption": "\n\nphoto by Unsplash"

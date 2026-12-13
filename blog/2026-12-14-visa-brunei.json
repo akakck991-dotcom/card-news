@@ -8,13 +8,39 @@
       "overlay": "label",
       "label": "비자 가이드 · 브루나이",
       "photo_query": "Omar Ali Saifuddien Mosque Brunei",
-      "photo_place": ["brunei", "bandar seri begawan"]
+      "photo_place": [
+        "brunei",
+        "bandar seri begawan"
+      ],
+      "photo": "2026-12-14-visa-brunei_photos/01.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "41dRc0wHnsM",
+        "location": "Brunei",
+        "page": "https://unsplash.com/photos/a-boat-that-is-sitting-in-the-water-41dRc0wHnsM",
+        "author": "Jie Yeu Teoh",
+        "author_url": "https://unsplash.com/@jieyeu",
+        "desc": "a boat that is sitting in the water"
+      }
     },
     {
       "type": "item",
       "overlay": "none",
       "photo_query": "Kampong Ayer water village Brunei",
-      "photo_place": ["kampong ayer", "brunei"]
+      "photo_place": [
+        "kampong ayer",
+        "brunei"
+      ],
+      "photo": "2026-12-14-visa-brunei_photos/02.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "9tDw1z4fxVM",
+        "location": "Kampong Ayer, Brunei",
+        "page": "https://unsplash.com/photos/a-man-riding-a-bike-across-a-wooden-bridge-9tDw1z4fxVM",
+        "author": "Hung Li",
+        "author_url": "https://unsplash.com/@hungli_photo",
+        "desc": "a man riding a bike across a wooden bridge"
+      }
     }
   ],
   "caption": "\n\nphoto by Unsplash"
