@@ -28,12 +28,18 @@
     {
       "type": "item",
       "overlay": "none",
-      "photo_query": "Golden Bridge Da Nang",
-      "photo_place": [
-        "da nang",
-        "đà nẵng",
-        "ba na"
-      ]
+      "photo_query": "Ninh Binh",
+      "photo_id": "-NGKMAdWLmY",
+      "photo": "2026-12-13-visa-vietnam_photos/02.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "-NGKMAdWLmY",
+        "location": "Ninh Binh, Vietnam",
+        "page": "https://unsplash.com/photos/illuminated-path-ascends-dark-mountain-to-a-glowing-pagoda--NGKMAdWLmY",
+        "author": "Vishal Chokkala",
+        "author_url": "https://unsplash.com/@vishalcross36",
+        "desc": "Illuminated path ascends dark mountain to a glowing pagoda"
+      }
     }
   ],
   "caption": "\n\nphoto by Unsplash"
