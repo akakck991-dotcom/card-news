@@ -1,0 +1,21 @@
+{
+  "style": "photo",
+  "size": "square",
+  "handle": "",
+  "cards": [
+    {
+      "type": "cover",
+      "overlay": "label",
+      "label": "비자 가이드 · 라오스",
+      "photo_query": "Wat Xieng Thong Luang Prabang",
+      "photo_place": ["luang prabang", "ຫຼວງພະບາງ"]
+    },
+    {
+      "type": "item",
+      "overlay": "none",
+      "photo_query": "Kuang Si Falls Laos",
+      "photo_place": ["kuang si", "ຕາດກວາງຊີ"]
+    }
+  ],
+  "caption": "\n\nphoto by Unsplash"
+}
