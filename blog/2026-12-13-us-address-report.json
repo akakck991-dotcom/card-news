@@ -10,13 +10,39 @@
       "overlay": "label",
       "label": "입국 정보 · 미국",
       "photo_query": "New York City skyline",
-      "photo_place": ["new york", "manhattan"]
+      "photo_place": [
+        "new york",
+        "manhattan"
+      ],
+      "photo": "2026-12-13-us-address-report_photos/01.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "9CJbC3GPC9Y",
+        "location": "Brooklyn Bridge, New York City, New York, USA",
+        "page": "https://unsplash.com/photos/a-view-of-the-brooklyn-bridge-from-a-park-9CJbC3GPC9Y",
+        "author": "Luca Kursawe",
+        "author_url": "https://unsplash.com/@lucasfolder",
+        "desc": "A view of the brooklyn bridge from a park"
+      }
     },
     {
       "type": "item",
       "overlay": "none",
       "photo_query": "Golden Gate Bridge San Francisco",
-      "photo_place": ["san francisco"]
+      "photo_place": [
+        "san francisco"
+      ],
+      "photo": "2026-12-13-us-address-report_photos/02.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "r7GOO6M2TmU",
+        "location": "Golden Gate Bridge Vista Point, San Francisco, United States",
+        "page": "https://unsplash.com/photos/red-metal-bridge-across-teal-body-of-water-at-daytime-r7GOO6M2TmU",
+        "author": "Meriç Dağlı",
+        "author_url": "https://unsplash.com/@meric",
+        "desc": "red metal bridge across teal body of water at daytime"
+      }
     }
-  ]
+  ],
+  "caption": "\n\nphoto by Unsplash"
 }
