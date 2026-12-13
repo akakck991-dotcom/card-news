@@ -6,7 +6,7 @@
 - `fetch_photos.py` : Unsplash 실사 사진 검색·다운로드 (촬영 위치 확인, 출처 Unsplash 표기)
 - `publish.py` : 캐러셀 게시 + 댓글 작성 (Instagram Graph API)
 - `DAILY_PROMPT.md` : 매일 제작 지시문
-- `blog/YYYY-MM-DD-*.json` + 같은 이름 폴더의 JPEG : 네이버 블로그 정보성 글용 이미지 (`"size": "square"`, 1440x1440)
+- `blog/YYYY-MM-DD-*.json` + 같은 이름 폴더의 JPEG : 네이버 블로그 정보성 글용 이미지 (`"size": "square"`, 1440x1440, `"overlay": "label"`=작은 라벨만 / `"none"`=사진만)
 - `posts/YYYY-MM-DD*.json` + 같은 이름 폴더의 JPEG : 게시물 기록
 
 ```bash

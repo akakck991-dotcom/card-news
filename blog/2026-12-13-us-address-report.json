@@ -1,0 +1,22 @@
+{
+  "style": "photo",
+  "size": "square",
+  "handle": "",
+  "notion_page": "https://app.notion.com/p/434418e8d70d812e9195f108f50dbfe4",
+  "source": "USCIS 공지 (2026. 12. 9.), 외교부 해외안전여행 (2026. 12. 12.)",
+  "cards": [
+    {
+      "type": "cover",
+      "overlay": "label",
+      "label": "입국 정보 · 미국",
+      "photo_query": "New York City skyline",
+      "photo_place": ["new york", "manhattan"]
+    },
+    {
+      "type": "item",
+      "overlay": "none",
+      "photo_query": "Golden Gate Bridge San Francisco",
+      "photo_place": ["san francisco"]
+    }
+  ]
+}

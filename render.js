@@ -120,6 +120,14 @@ function photoLabel(c) {
 </style><div class="lb">${esc(c.label)}</div>`;
 }
 
+// overlay: "label" = 왼쪽 아래 작은 라벨만, "none" = 글씨 없이 사진만 (블로그용). 없으면 기존 카드뉴스형
+function photoLabel(c) {
+  const t = c.label || c.tag || c.location;
+  return t ? `<style>
+.lb{position:absolute;left:56px;bottom:48px;font-size:30px;font-weight:700;background:rgba(0,0,0,.42);padding:10px 24px;border-radius:30px}
+</style><div class="lb ts">${esc(t)}</div>` : '';
+}
+
 function photoCover(c) {
   return `<style>
 .pc{position:absolute;left:72px;right:72px;bottom:110px}
