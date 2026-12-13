@@ -3,15 +3,142 @@
   "handle": "@world_traveler_._",
   "comment": "지금 바로 팔로우하고 매일 여행정보를 받아보세요",
   "comment_reply": "@world_traveler_._ #월드트래블러 #크리스마스마켓 #유럽여행 #겨울여행 #비엔나",
-  "caption": "12월에만 만날 수 있는 유럽 크리스마스 마켓 6곳을 모았습니다. 시청 앞 광장에 하트와 리본 장식이 반짝이는 비엔나부터 고딕 첨탑 아래 대형 트리가 서는 프라하, 중세 광장에 나무 오두막이 늘어서는 탈린까지 도시마다 마켓 분위기가 조금씩 다른데요. 동화 속 같은 목조 가옥이 장식으로 뒤덮이는 콜마르와 광장 가득 불빛이 걸리는 부다페스트, 대성당 옆 골목에 마켓 간판이 걸리는 잘츠부르크도 이맘때 가장 붐비는 곳입니다. 해가 일찍 지는 겨울이라 오후 늦게 가면 불이 켜진 마켓을 오래 즐길 수 있는데요. 연말 유럽 여행을 계획하고 있다면 저장해 두고 참고해 보세요. 🧳🎄\n\nphoto by Unsplash",
+  "caption": "12월에만 만날 수 있는 유럽 크리스마스 마켓 6곳을 모았습니다. 시청 앞 광장에 리본 장식이 반짝이는 비엔나부터 고딕 첨탑 아래 대형 트리가 서는 프라하, 중세 광장에 나무 오두막이 늘어서는 탈린까지 도시마다 마켓 분위기가 조금씩 다른데요. 동화 속 같은 목조 가옥이 늘어선 콜마르와 광장 가득 불빛이 걸리는 부다페스트, 구시가지 아치에 마켓 간판이 걸리는 잘츠부르크도 이맘때 가장 붐비는 곳입니다. 해가 일찍 지는 겨울이라 오후 늦게 가면 불이 켜진 마켓을 오래 즐길 수 있는데요. 연말 유럽 여행을 계획하고 있다면 저장해 두고 참고해 보세요. 🧳🎄\n\nphoto by Unsplash",
   "cards": [
-    {"type": "cover", "photo_id": "CGpNv45t1f8", "tag": "겨울 유럽여행 BEST 6", "title": "12월에만 열리는\n*크리스마스 마켓*", "subtitle": "불빛으로 물드는 유럽의 겨울 광장"},
-    {"type": "item", "photo_id": "G3itMv-Rcjo", "location": "오스트리아", "name": "비엔나", "headline": "시청 앞 광장의 크리스마스 마켓"},
-    {"type": "item", "photo_id": "FqRSVV6Ufz4", "location": "체코", "name": "프라하", "headline": "고딕 성당 앞을 밝히는 대형 트리"},
-    {"type": "item", "photo_id": "OHvoOjFCRw8", "location": "에스토니아", "name": "탈린", "headline": "중세 광장에 늘어선 겨울 마켓"},
-    {"type": "item", "photo_id": "ZI2ux59S1gU", "location": "프랑스", "name": "콜마르", "headline": "장식으로 덮인 동화 같은 목조 가옥"},
-    {"type": "item", "photo_id": "6gq9IIiVu9Q", "location": "헝가리", "name": "부다페스트", "headline": "밤이면 불빛으로 가득 차는 광장"},
-    {"type": "item", "photo_id": "21tRnR8oW5Q", "location": "오스트리아", "name": "잘츠부르크", "headline": "골목마다 걸리는 크리스마스 장식"},
-    {"type": "outro", "photo_id": "HDC_nN198Os", "title": "올겨울엔\n크리스마스 마켓으로 떠나볼까요?", "text": "가고 싶은 곳을 댓글로 알려주세요.\n매일 새로운 여행 정보를 올려드려요."}
+    {
+      "type": "cover",
+      "photo_id": "02vnliCg_Us",
+      "tag": "겨울 유럽여행 BEST 6",
+      "title": "12월에만 열리는\n*크리스마스 마켓*",
+      "subtitle": "불빛으로 물드는 유럽의 겨울 광장",
+      "photo": "2026-12-13-d_photos/01.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "02vnliCg_Us",
+        "location": null,
+        "page": "https://unsplash.com/photos/a-large-clock-tower-towering-over-a-city-02vnliCg_Us",
+        "author": "Ahmadreza Zibaei",
+        "author_url": "https://unsplash.com/@ahmdrz",
+        "desc": "A large clock tower towering over a city"
+      }
+    },
+    {
+      "type": "item",
+      "photo_id": "G3itMv-Rcjo",
+      "location": "오스트리아",
+      "name": "비엔나",
+      "headline": "시청 앞 광장의 크리스마스 마켓",
+      "photo": "2026-12-13-d_photos/02.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "G3itMv-Rcjo",
+        "location": "Vienna, Austria",
+        "page": "https://unsplash.com/photos/a-large-christmas-light-display-in-front-of-a-building-G3itMv-Rcjo",
+        "author": "Artyom",
+        "author_url": "https://unsplash.com/@artyommmm",
+        "desc": "A large christmas light display in front of a building"
+      }
+    },
+    {
+      "type": "item",
+      "photo_id": "FqRSVV6Ufz4",
+      "location": "체코",
+      "name": "프라하",
+      "headline": "고딕 성당 앞을 밝히는 대형 트리",
+      "photo": "2026-12-13-d_photos/03.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "FqRSVV6Ufz4",
+        "location": "Prague, Czechia",
+        "page": "https://unsplash.com/photos/decorated-christmas-tree-in-front-of-church-at-old-building-FqRSVV6Ufz4",
+        "author": "Daniyar Orazov",
+        "author_url": "https://unsplash.com/@daniyarorazov",
+        "desc": "Decorated christmas tree in front of church at old building"
+      }
+    },
+    {
+      "type": "item",
+      "photo_id": "OHvoOjFCRw8",
+      "location": "에스토니아",
+      "name": "탈린",
+      "headline": "중세 광장에 늘어선 겨울 마켓",
+      "photo": "2026-12-13-d_photos/04.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "OHvoOjFCRw8",
+        "location": "Tallinn, Estonia",
+        "page": "https://unsplash.com/photos/winter-market-with-a-church-in-sight-OHvoOjFCRw8",
+        "author": "Roy Tsong",
+        "author_url": "https://unsplash.com/@shotinmoment_",
+        "desc": "Winter market with a church in sight"
+      }
+    },
+    {
+      "type": "item",
+      "photo_id": "ZI2ux59S1gU",
+      "location": "프랑스",
+      "name": "콜마르",
+      "headline": "알록달록 목조 가옥이 늘어선 골목",
+      "photo": "2026-12-13-d_photos/05.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "ZI2ux59S1gU",
+        "location": "Colmar, Colmar, Francia",
+        "page": "https://unsplash.com/photos/a-group-of-buildings-that-are-next-to-each-other-ZI2ux59S1gU",
+        "author": "Albert",
+        "author_url": "https://unsplash.com/@picturesbyalbert",
+        "desc": "a group of buildings that are next to each other"
+      }
+    },
+    {
+      "type": "item",
+      "photo_id": "6gq9IIiVu9Q",
+      "location": "헝가리",
+      "name": "부다페스트",
+      "headline": "밤이면 불빛으로 가득 차는 광장",
+      "photo": "2026-12-13-d_photos/06.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "6gq9IIiVu9Q",
+        "location": "Budapest, Hungary",
+        "page": "https://unsplash.com/photos/people-on-street-near-buildings-6gq9IIiVu9Q",
+        "author": "Krisztian Tabori",
+        "author_url": "https://unsplash.com/@ktabori",
+        "desc": "people on street near buildings"
+      }
+    },
+    {
+      "type": "item",
+      "photo_id": "21tRnR8oW5Q",
+      "location": "오스트리아",
+      "name": "잘츠부르크",
+      "headline": "구시가지 아치에 걸린 마켓 간판",
+      "photo": "2026-12-13-d_photos/07.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "21tRnR8oW5Q",
+        "location": "Salzburg, Austria",
+        "page": "https://unsplash.com/photos/christmas-market-sign-hangs-with-festive-decorations-21tRnR8oW5Q",
+        "author": "Ömer Karakus",
+        "author_url": "https://unsplash.com/@oemerkarakus",
+        "desc": "Christmas market sign hangs with festive decorations"
+      }
+    },
+    {
+      "type": "outro",
+      "photo_id": "HDC_nN198Os",
+      "title": "올겨울엔\n크리스마스 마켓으로 떠나볼까요?",
+      "text": "가고 싶은 곳을 댓글로 알려주세요.\n매일 새로운 여행 정보를 올려드려요.",
+      "photo": "2026-12-13-d_photos/08.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "HDC_nN198Os",
+        "location": null,
+        "page": "https://unsplash.com/photos/people-walking-near-houses-HDC_nN198Os",
+        "author": "Sinziana Susa",
+        "author_url": "https://unsplash.com/@sinzianasusa",
+        "desc": "people walking near houses"
+      }
+    }
   ]
 }
