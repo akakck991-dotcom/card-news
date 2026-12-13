@@ -1,0 +1,126 @@
+{
+  "style": "photo",
+  "layout": "trend",
+  "handle": "@world_traveler_._",
+  "comment": "지금 바로 팔로우하고 매일 여행정보를 받아보세요",
+  "comment_reply": "@world_traveler_._ #월드트래블러 #절벽마을 #유럽여행 #이탈리아여행 #산토리니",
+  "caption": "바다 위 절벽에 기대어 자리 잡은 그림 같은 마을 5곳을 모았습니다. 가파른 비탈을 따라 알록달록한 집이 층층이 쌓인 포지타노부터 새하얀 벽 위로 파란 돔이 빛나는 산토리니, 바위 절벽 끝에 파스텔빛 집이 모인 마나롤라까지 바다와 마을이 한 장면에 담기는 곳들인데요. 석회암 절벽 위로 중세 구시가지가 이어지는 코르시카섬의 보니파시오와 에메랄드빛 바다 바로 위에 집들이 늘어선 폴리냐노 아 마레도 절벽 마을 풍경으로 손꼽히는 곳입니다. 대부분 언덕과 계단이 많은 마을이라 편한 신발을 챙기는 게 좋은데요. 언젠가 지중해 여행을 꿈꾸고 있다면 저장해 두고 참고해 보세요. 🧳🌊\n\nphoto by Unsplash",
+  "cards": [
+    {
+      "type": "cover",
+      "photo_id": "RAFoYsscEJ8",
+      "title": "바다 위 절벽에 지은\n그림 같은 마을 5곳 ..",
+      "photo": "2026-12-14_photos/01.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "RAFoYsscEJ8",
+        "location": "Riomaggiore, SP, Italy",
+        "page": "https://unsplash.com/photos/houses-near-body-of-water-during-daytime-RAFoYsscEJ8",
+        "author": "Robert Anitei",
+        "author_url": "https://unsplash.com/@speedyroby",
+        "desc": "houses near body of water during daytime"
+      }
+    },
+    {
+      "type": "item",
+      "photo_id": "bIm4Bm4UZv0",
+      "location": "이탈리아",
+      "name": "포지타노",
+      "headline": "절벽을 따라\n알록달록 쌓아 올린 집들",
+      "photo": "2026-12-14_photos/02.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "bIm4Bm4UZv0",
+        "location": "Positano, Italy",
+        "page": "https://unsplash.com/photos/houses-beside-sea-bIm4Bm4UZv0",
+        "author": "Ricardo Gomez Angel",
+        "author_url": "https://unsplash.com/@rgaleriacom",
+        "desc": "houses beside sea"
+      }
+    },
+    {
+      "type": "item",
+      "photo_id": "DbBwe7nGr3k",
+      "location": "그리스",
+      "name": "산토리니",
+      "headline": "새하얀 벽 위로\n파란 돔이 빛나는 섬",
+      "photo": "2026-12-14_photos/03.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "DbBwe7nGr3k",
+        "location": "Santorini, Grèce",
+        "page": "https://unsplash.com/photos/a-view-of-a-blue-domed-building-on-the-edge-of-a-cliff-DbBwe7nGr3k",
+        "author": "Chloé Lefleur",
+        "author_url": "https://unsplash.com/@chloe_lefleur",
+        "desc": "a view of a blue domed building on the edge of a cliff"
+      }
+    },
+    {
+      "type": "item",
+      "photo_id": "Hw4vE6iP1lM",
+      "location": "이탈리아",
+      "name": "마나롤라",
+      "headline": "바위 절벽 끝에\n파스텔빛 집이 모인 마을",
+      "photo": "2026-12-14_photos/04.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "Hw4vE6iP1lM",
+        "location": "Cinque Terre National Park, Manarola, Italy",
+        "page": "https://unsplash.com/photos/houses-on-mountain-near-body-of-water-during-daytime-Hw4vE6iP1lM",
+        "author": "Hendrik Schuette",
+        "author_url": "https://unsplash.com/@hayek5",
+        "desc": "houses on mountain near body of water during daytime"
+      }
+    },
+    {
+      "type": "item",
+      "photo_id": "LBb3nvxoRpk",
+      "location": "프랑스",
+      "name": "보니파시오",
+      "headline": "깎아지른 절벽 위\n중세 구시가지",
+      "photo": "2026-12-14_photos/05.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "LBb3nvxoRpk",
+        "location": "Bonifacio, France",
+        "page": "https://unsplash.com/photos/a-group-of-buildings-on-a-hill-LBb3nvxoRpk",
+        "author": "Jean Soumet--Dutertre",
+        "author_url": "https://unsplash.com/@jeansmt",
+        "desc": "a group of buildings on a hill"
+      }
+    },
+    {
+      "type": "item",
+      "photo_id": "ag-2vUYJLpM",
+      "location": "이탈리아",
+      "name": "폴리냐노 아 마레",
+      "headline": "에메랄드 바다 바로 위\n절벽 끝 마을",
+      "photo": "2026-12-14_photos/06.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "ag-2vUYJLpM",
+        "location": "Polignano a Mare, BA, Italia",
+        "page": "https://unsplash.com/photos/white-concrete-building-near-body-of-water-during-daytime-ag-2vUYJLpM",
+        "author": "Vincenzo De Simone",
+        "author_url": "https://unsplash.com/@vincydesy",
+        "desc": "white concrete building near body of water during daytime"
+      }
+    },
+    {
+      "type": "outro",
+      "photo_id": "Qw-K23N1V4s",
+      "title": "다음 여행지 고민 중이라면\n저장해두고 꺼내보기 ..",
+      "text": "가고 싶은 곳을 댓글로 알려주세요",
+      "photo": "2026-12-14_photos/07.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "Qw-K23N1V4s",
+        "location": "Positano, Salerno, Italien",
+        "page": "https://unsplash.com/photos/houses-on-mountain-near-body-of-water-during-daytime-Qw-K23N1V4s",
+        "author": "Reiseuhu",
+        "author_url": "https://unsplash.com/@reiseuhu",
+        "desc": "houses on mountain near body of water during daytime"
+      }
+    }
+  ]
+}
