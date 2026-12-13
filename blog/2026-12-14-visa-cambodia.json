@@ -1,0 +1,21 @@
+{
+  "style": "photo",
+  "size": "square",
+  "handle": "",
+  "cards": [
+    {
+      "type": "cover",
+      "overlay": "label",
+      "label": "비자 가이드 · 캄보디아",
+      "photo_query": "Angkor Wat sunrise",
+      "photo_place": ["siem reap", "angkor", "សៀមរាប"]
+    },
+    {
+      "type": "item",
+      "overlay": "none",
+      "photo_query": "Royal Palace Phnom Penh",
+      "photo_place": ["phnom penh", "ភ្នំពេញ"]
+    }
+  ],
+  "caption": "\n\nphoto by Unsplash"
+}

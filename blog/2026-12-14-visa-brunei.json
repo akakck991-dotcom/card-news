@@ -1,0 +1,21 @@
+{
+  "style": "photo",
+  "size": "square",
+  "handle": "",
+  "cards": [
+    {
+      "type": "cover",
+      "overlay": "label",
+      "label": "비자 가이드 · 브루나이",
+      "photo_query": "Omar Ali Saifuddien Mosque Brunei",
+      "photo_place": ["brunei", "bandar seri begawan"]
+    },
+    {
+      "type": "item",
+      "overlay": "none",
+      "photo_query": "Kampong Ayer water village Brunei",
+      "photo_place": ["kampong ayer", "brunei"]
+    }
+  ],
+  "caption": "\n\nphoto by Unsplash"
+}
