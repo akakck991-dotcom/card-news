@@ -1,0 +1,54 @@
+{
+  "style": "photo",
+  "size": "square",
+  "handle": "",
+  "overlay": "label",
+  "source": "미국 내무부 보도자료 (2026. 12. 4.), 미국 국립공원관리청 FAQ",
+  "cards": [
+    {
+      "type": "cover",
+      "photo_query": "Grand Canyon South Rim",
+      "photo_place": [
+        "grand canyon",
+        "arizona"
+      ],
+      "tag": "여행 뉴스 · 미국",
+      "label": "여행 뉴스 · 미국",
+      "title": "미국 국립공원 단체투어\n*1인 100달러* 별도 부과",
+      "subtitle": "2027. 1. 1.부터 연간 패스로 면제 불가",
+      "photo": "2026-12-13-us-national-park-tour-fee_photos/01.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "dS3UnDX6InQ",
+        "location": "Grand Canyon National Park, United States",
+        "page": "https://unsplash.com/photos/grand-canyon-below-cloudy-sky-dS3UnDX6InQ",
+        "author": "Jason Thompson",
+        "author_url": "https://unsplash.com/@jasonlthompson",
+        "desc": "grand canyon below cloudy sky"
+      }
+    },
+    {
+      "type": "item",
+      "overlay": "none",
+      "photo_query": "Yosemite Valley Half Dome",
+      "photo_place": [
+        "yosemite",
+        "california"
+      ],
+      "location": "미국 · 2027. 1. 1.부터",
+      "name": "11개 국립공원",
+      "headline": "버스·밴 단체투어 참가 외국인 16세 이상",
+      "photo": "2026-12-13-us-national-park-tour-fee_photos/02.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "c9WdTdYf0wg",
+        "location": "Yosemite National Park Road, Yosemite Valley, CA, USA",
+        "page": "https://unsplash.com/photos/a-view-of-the-top-of-a-mountain-with-a-sky-background-c9WdTdYf0wg",
+        "author": "Carl Nenzen Loven",
+        "author_url": "https://unsplash.com/@archduk3",
+        "desc": "a view of the top of a mountain with a sky background"
+      }
+    }
+  ],
+  "caption": "\n\nphoto by Unsplash"
+}
