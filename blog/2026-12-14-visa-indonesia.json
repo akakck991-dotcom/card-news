@@ -1,0 +1,21 @@
+{
+  "style": "photo",
+  "size": "square",
+  "handle": "",
+  "cards": [
+    {
+      "type": "cover",
+      "overlay": "label",
+      "label": "비자 가이드 · 인도네시아",
+      "photo_query": "Pura Ulun Danu Bratan Bali",
+      "photo_place": ["bali", "bratan", "tabanan"]
+    },
+    {
+      "type": "item",
+      "overlay": "none",
+      "photo_query": "Borobudur temple",
+      "photo_place": ["borobudur", "magelang", "yogyakarta", "jogja"]
+    }
+  ],
+  "caption": "\n\nphoto by Unsplash"
+}
