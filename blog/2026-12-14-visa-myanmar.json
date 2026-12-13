@@ -1,0 +1,47 @@
+{
+  "style": "photo",
+  "size": "square",
+  "handle": "",
+  "cards": [
+    {
+      "type": "cover",
+      "overlay": "label",
+      "label": "비자 가이드 · 미얀마",
+      "photo_query": "Shwedagon Pagoda Yangon",
+      "photo_place": [
+        "yangon",
+        "ရန်ကုန်"
+      ],
+      "photo": "2026-12-14-visa-myanmar_photos/01.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "VyhGIO6vdh8",
+        "location": "Shwedagon Pagoda, Yangon, Myanmar (Burma)",
+        "page": "https://unsplash.com/photos/the-sun-is-setting-behind-a-building-with-a-spire-VyhGIO6vdh8",
+        "author": "Danny Mizo",
+        "author_url": "https://unsplash.com/@danny_mizo",
+        "desc": "the sun is setting behind a building with a spire"
+      }
+    },
+    {
+      "type": "item",
+      "overlay": "none",
+      "photo_query": "Bagan temples Myanmar",
+      "photo_place": [
+        "bagan",
+        "ပုဂံ"
+      ],
+      "photo": "2026-12-14-visa-myanmar_photos/02.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "2dnfWHWuuec",
+        "location": "Bagan, Myanmar (Burma)",
+        "page": "https://unsplash.com/photos/brown-concrete-building-near-green-trees-during-daytime-2dnfWHWuuec",
+        "author": "Christian Holzinger",
+        "author_url": "https://unsplash.com/@pixelatelier",
+        "desc": "brown concrete building near green trees during daytime"
+      }
+    }
+  ],
+  "caption": "\n\nphoto by Unsplash"
+}
