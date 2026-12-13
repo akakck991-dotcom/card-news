@@ -16,7 +16,7 @@ const INSTALL = () => {
   const visible = e => { const r = e.getBoundingClientRect(); return r.width > 0 && r.height > 0 && getComputedStyle(e).visibility !== 'hidden'; };
   const findLabel = (txt, root) => {
     const c = [...(root || document).querySelectorAll('label,td,th,p,span,div,b,strong,h1,h2,h3,h4,h5,h6')].filter(e => visible(e) && (e.innerText || '').trim().replace(/\s+/g, ' ').startsWith(txt));
-    c.sort((a, b) => a.innerText.length - b.innerText.length); return c[0];
+    const d = c.filter(e => !c.some(o => o !== e && e.contains(o))); d.sort((a, b) => a.innerText.length - b.innerText.length); return d[0];
   };
   const ctrlAfter = el => [...document.querySelectorAll('input:not([type=hidden]),select,textarea,button,.react-select__control,[class*=-control]')].filter(visible).find(c => el.compareDocumentPosition(c) & Node.DOCUMENT_POSITION_FOLLOWING && !el.contains(c));
   window.__ann = {
@@ -28,7 +28,7 @@ const INSTALL = () => {
       const tn = [...el.childNodes].find(n => n.nodeType === 3 && n.textContent.trim());
       if (tn && mode !== 'box') { const tx = tn.textContent; const a = tx.length - tx.trimStart().length; rg.setStart(tn, a); rg.setEnd(tn, tx.trimEnd().length); } else rg.selectNodeContents(el);
       const rects = [...rg.getClientRects()].filter(r => r.width > 4 && r.width < 400);
-      if (mode !== 'box') for (const r of rects) add(k, 'ann-u', { left: r.left + scrollX + 'px', top: r.bottom + scrollY + 1 + 'px', width: r.width + 'px' });
+      const er = el.getBoundingClientRect(); if (mode !== 'box') for (const r of rects) { const rr = Math.min(r.right, er.right); add(k, 'ann-u', { left: r.left + scrollX + 'px', top: r.bottom + scrollY + 1 + 'px', width: Math.max(8, rr - r.left) + 'px' }); }
       const out = { t: R(el).t, b: R(el).b };
       if (mode === 'none') return out;
       if (mode === 'box') { const r = R(el); add(k, 'ann-box', { left: r.l - 5 + 'px', top: r.t - 5 + 'px', width: r.w + 4 + 'px', height: r.h + 4 + 'px' }); }
@@ -103,7 +103,7 @@ const INSTALL = () => {
       const lab = no.closest('label') || no.parentElement; const r = A.R(lab);
       A.add('g', 'ann-box', { left: r.l - 6 + 'px', top: r.t - 5 + 'px', width: r.w + 8 + 'px', height: r.h + 6 + 'px' });
       const pl = A.add('g', 'ann-p', {}, '해당 없으면 No 선택'); Object.assign(pl.style, { left: r.r + 10 + 'px', top: r.t + (r.h - pl.offsetHeight) / 2 + 'px' });
-      const m = A.R(document.querySelector('.ui-dialog'));
+      const m = A.R(document.querySelector('#gate_passport').closest('.ui-dialog'));
       return { t: Math.max(0, m.t - 8), b: m.b + 10 };
     });
     await p.screenshot({ path: OUT + 'india-03.png', fullPage: true, clip: { x: 0, y: g.t, width: 430, height: g.b - g.t } });
@@ -113,9 +113,9 @@ const INSTALL = () => {
     await p.selectOption('#nationality_id', { label: 'REPUBLIC OF KOREA' }); await p.waitForTimeout(1500);
     await p.locator('.ui-dialog button:visible').filter({ hasText: 'Ok' }).first().click().catch(() => {}); await p.waitForTimeout(1000);
     await p.selectOption('#ppt_type_id', { value: '1' });
-    const portSel = (await p.$('#missioncode_id_bgd')) ? '#missioncode_id_bgd' : '#missioncode_id';
+    const portSel = '#missioncode_id';
     await p.selectOption(portSel, { label: 'DELHI AIRPORT' }).catch(e => console.log('port', e.message.slice(0, 60)));
-    const purp = await p.evaluate(() => { const s = document.querySelector('#visaPurposeDropdown'); const o = [...s.options].find(o => /e-Tourist Visa/i.test(o.text) && /RECREATION|SIGHT/i.test(o.text)) || [...s.options].find(o => /e-Tourist/i.test(o.text)); s.value = o.value; if (window.jQuery) jQuery(s).trigger('chosen:updated').trigger('change'); return o.text; });
+    const purp = await p.evaluate(() => { const s = document.querySelector('#visaPurposeDropdown'); const o = [...s.options].find(o => o.value === '251'); s.value = o.value; if (window.jQuery) jQuery(s).trigger('chosen:updated').trigger('change'); return o.text; });
     console.log('purpose:', purp);
     for (const [s, v] of [['#dob_id', '01/01/1990'], ['#email_id', 'sample@example.com'], ['#email_re_id', 'sample@example.com'], ['#jouryney_id', '20/01/2027']]) {
       await p.evaluate(([s, v]) => { const e = document.querySelector(s); e.value = v; }, [s, v]);
@@ -132,7 +132,7 @@ const INSTALL = () => {
       A.mark('f', 'Email ID', '이메일', 'after', { ctrl: '#email_id' });
       A.mark('f', 'Re-enter', '이메일 다시 입력', 'after', { ctrl: '#email_re_id' });
       const ch = document.querySelector('#visaPurposeDropdown_chosen, .chosen-container');
-      A.mark('f', 'Visiting India', '관광이면 e-Tourist 목적 선택', 'in', { ctrl: ch ? '#' + (ch.id || 'x') : null, L: 168 });
+      const vi = A.mark('f', 'Visiting India', '방문 목적 선택', 'none'); { const cr = A.R(ch); const pl = A.add('f', 'ann-p', {}, '방문 목적·비자 종류 선택'); Object.assign(pl.style, { left: 430 - pl.offsetWidth - 4 + 'px', top: cr.b + 4 + 'px' }); }
       A.mark('f', 'Expected', '도착 예정일 (일/월/년)', 'after', { ctrl: '#jouryney_id' });
       A.mark('f', 'Please enter', '그림 글자 입력', 'after', { ctrl: '#captcha' });
       const cb = document.querySelector('#read_instructions_check'); const c = A.R(cb);
@@ -177,7 +177,7 @@ const INSTALL = () => {
     const dt = dOpts.find(x => /NEW DELHI/i.test(x)) || dOpts[1];
     if (dt) await sels.nth(4).selectOption({ label: dt }).catch(() => {});
     await p.fill('#email', 'sample@example.com');
-    await p.fill('#countryCodeMbl', '+82'); await p.fill('#telephone', '1000000000');
+    await p.fill('#countryCodeMbl', '82'); console.log('isd:', await p.inputValue('#countryCodeMbl')); await p.fill('#telephone', '1000000000');
     await p.waitForTimeout(800);
     await p.evaluate(INSTALL);
     const pos = await p.evaluate(() => {
@@ -187,18 +187,19 @@ const INSTALL = () => {
       o.h = A.R(A.findLabel('Fill out the e-Arrival Card')).t - 14;
       o.n = A.mark('a', 'Full Name (as in passport)', '여권 영문 이름', 'in', { ctrl: '#name' });
       o.na = A.mark('a', 'Nationality/Region', '국적 선택', 'in', { root: A.findLabel('Fill out the e-Arrival Card').closest('form') || document });
-      o.pp = A.mark('a', 'Passport Number', '여권 번호', 'in', { ctrl: '#passportNumber' });
+      let root = document.querySelector('#name'); while (root.parentElement && !root.parentElement.contains(document.querySelector('#passportNumberSrch'))) root = root.parentElement;
+      o.pp = A.mark('a', 'Passport Number', '여권 번호', 'in', { ctrl: '#passportNumber', root });
       o.pu = A.mark('a', 'Purpose', '방문 목적 (관광은 TOURIST)', 'in');
       o.ad = A.R(A.findLabel('Arrival Details')).t - 14;
-      o.d = A.mark('b', 'Date of Arrival', '인도 도착일', 'in');
-      o.c = A.mark('b', 'Countries Visited in Last 6 Days', '최근 6일 내 방문한 나라', 'below');
+      o.d = A.mark('b', 'Date of Arrival', '달력에서 인도 도착일 선택', 'in');
+      o.c = A.mark('b', 'Countries Visited in Last 6 Days', '최근 6일 내 방문한 나라', 'below', { ctrl: '#react-select-2-input' }); { const ctl = document.querySelector('#react-select-2-input').closest('[class*=control]'); const pls = [...document.querySelectorAll('.ann-p[data-k=b]')]; const pl = pls[pls.length - 1]; const r = A.R(ctl); pl.style.top = r.b + 5 + 'px'; pl.style.left = r.r - pl.offsetWidth + 'px'; o.c.b = r.b + 5 + pl.offsetHeight; }
       o.ar = A.mark('b', 'Address in India', '인도 첫 숙소 주소', 'in', { ctrl: '#indiaAddress' });
       o.s = A.mark('b', 'State', '숙소가 있는 주', 'in');
       o.di = A.mark('b', 'District', '숙소가 있는 지역', 'in');
       o.cd = A.R(A.findLabel('Contact Details')).t - 14;
       o.e = A.mark('c', 'Email ID', '이메일', 'in', { ctrl: '#email' });
-      o.ph = A.mark('c', 'Contact Number', '국가번호 +82, 휴대폰 번호', 'below', { ctrl: '#telephone' });
-      o.em = A.mark('c', 'Emergency Contact Number', '비상 연락처 (선택)', 'right');
+      o.ph = A.mark('c', 'Contact Number', '국가번호(82) + 휴대폰 번호', 'right');
+      o.em = A.mark('c', 'Emergency Contact Number', '비상 연락처 (선택)', 'in', { ctrl: '#emrgncyCntct' });
       const am = [...document.querySelectorAll('button')].find(x => /Add Member/.test(x.innerText)); const ar = A.R(am);
       A.add('c', 'ann-box', { left: ar.l - 5 + 'px', top: ar.t - 5 + 'px', width: ar.w + 4 + 'px', height: ar.h + 4 + 'px' });
       const pa = A.add('c', 'ann-p', {}, '동행 가족 추가'); Object.assign(pa.style, { left: ar.r + 10 + 'px', top: ar.t + (ar.h - pa.offsetHeight) / 2 + 'px' });
