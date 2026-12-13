@@ -11,7 +11,18 @@
       "photo_place": [
         "sigiriya",
         "සීගිරිය"
-      ]
+      ],
+      "photo_id": "1G0eyMSqsfY",
+      "photo": "2026-12-14-visa-srilanka_photos/01.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "1G0eyMSqsfY",
+        "location": "Muthiyangana Raja Maha Viharaya මුතියංගනය රජ මහා විහාරය, Station Road, Badulla, Sri Lanka",
+        "page": "https://unsplash.com/photos/white-concrete-building-near-green-trees-during-daytime-1G0eyMSqsfY",
+        "author": "Kaushi Kasthuriarachchi",
+        "author_url": "https://unsplash.com/@kaushinadu",
+        "desc": "white concrete building near green trees during daytime"
+      }
     },
     {
       "type": "item",
@@ -20,7 +31,18 @@
       "photo_place": [
         "ella",
         "ඇල්ල"
-      ]
+      ],
+      "photo_id": "bvdMYZTULnY",
+      "photo": "2026-12-14-visa-srilanka_photos/02.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "bvdMYZTULnY",
+        "location": "Galle, Sri Lanka",
+        "page": "https://unsplash.com/photos/white-lighthouse-bvdMYZTULnY",
+        "author": "Ivan Theodoulou",
+        "author_url": "https://unsplash.com/@ivanofhk",
+        "desc": "white lighthouse"
+      }
     }
   ],
   "caption": "\n\nphoto by Unsplash"

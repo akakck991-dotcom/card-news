@@ -11,7 +11,18 @@
       "photo_place": [
         "maldives",
         "ދިވެހިރާއްޖެ"
-      ]
+      ],
+      "photo_id": "8MeEMFnrMKg",
+      "photo": "2026-12-14-visa-maldives_photos/01.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "8MeEMFnrMKg",
+        "location": "Bandos Maldives, Bandos, Maldives",
+        "page": "https://unsplash.com/photos/aerial-view-of-city-buildings-during-daytime-8MeEMFnrMKg",
+        "author": "Zidhan Ibrahim",
+        "author_url": "https://unsplash.com/@xidhern",
+        "desc": "aerial view of city buildings during daytime"
+      }
     },
     {
       "type": "item",
@@ -20,7 +31,18 @@
       "photo_place": [
         "male",
         "މާލެ"
-      ]
+      ],
+      "photo_id": "pQERdWUfkFc",
+      "photo": "2026-12-14-visa-maldives_photos/02.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "pQERdWUfkFc",
+        "location": "AA.Maalhos",
+        "page": "https://unsplash.com/photos/an-island-in-the-middle-of-the-ocean-pQERdWUfkFc",
+        "author": "Hushaan @fromtinyisles",
+        "author_url": "https://unsplash.com/@fromtinyisles",
+        "desc": "an island in the middle of the ocean"
+      }
     }
   ],
   "caption": "\n\nphoto by Unsplash"

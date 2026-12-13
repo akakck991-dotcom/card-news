@@ -8,13 +8,43 @@
       "overlay": "label",
       "label": "비자 가이드 · 네팔",
       "photo_query": "Boudhanath Stupa Kathmandu",
-      "photo_place": ["kathmandu", "काठमाडौं", "boudha"]
+      "photo_place": [
+        "kathmandu",
+        "काठमाडौं",
+        "boudha"
+      ],
+      "photo_id": "fSVUCY0TkiY",
+      "photo": "2026-12-14-visa-nepal_photos/01.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "fSVUCY0TkiY",
+        "location": "Boudhanath, Kathmandu, Nepal",
+        "page": "https://unsplash.com/photos/boudhanath-stupa-in-kathmandu-nepal-with-many-people-fSVUCY0TkiY",
+        "author": "Nitin Mishra",
+        "author_url": "https://unsplash.com/@initinmishra",
+        "desc": "Boudhanath stupa in kathmandu, nepal, with many people"
+      }
     },
     {
       "type": "item",
       "overlay": "none",
       "photo_query": "Phewa Lake Pokhara Annapurna",
-      "photo_place": ["pokhara", "पोखरा", "phewa"]
+      "photo_place": [
+        "pokhara",
+        "पोखरा",
+        "phewa"
+      ],
+      "photo_id": "cuXbqCiJVrE",
+      "photo": "2026-12-14-visa-nepal_photos/02.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "cuXbqCiJVrE",
+        "location": "Bhaktapur Durbar Square, Durbar square, Bhaktapur, Nepal",
+        "page": "https://unsplash.com/photos/a-stone-statue-stands-in-front-of-a-building-cuXbqCiJVrE",
+        "author": "Stan Tuladhar",
+        "author_url": "https://unsplash.com/@stan_dgafos_tuladhar",
+        "desc": "A stone statue stands in front of a building"
+      }
     }
   ],
   "caption": "\n\nphoto by Unsplash"
