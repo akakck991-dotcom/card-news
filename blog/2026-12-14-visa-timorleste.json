@@ -1,0 +1,27 @@
+{
+  "style": "photo",
+  "size": "square",
+  "handle": "",
+  "cards": [
+    {
+      "type": "cover",
+      "overlay": "label",
+      "label": "비자 가이드 · 동티모르",
+      "photo_query": "Cristo Rei Dili",
+      "photo_place": [
+        "dili",
+        "timor"
+      ]
+    },
+    {
+      "type": "item",
+      "overlay": "none",
+      "photo_query": "Atauro Island Timor-Leste",
+      "photo_place": [
+        "atauro",
+        "timor"
+      ]
+    }
+  ],
+  "caption": "\n\nphoto by Unsplash"
+}
