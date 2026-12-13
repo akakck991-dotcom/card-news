@@ -1,0 +1,27 @@
+{
+  "style": "photo",
+  "size": "square",
+  "handle": "",
+  "cards": [
+    {
+      "type": "cover",
+      "overlay": "label",
+      "label": "비자 가이드 · 스리랑카",
+      "photo_query": "Sigiriya rock fortress",
+      "photo_place": [
+        "sigiriya",
+        "සීගිරිය"
+      ]
+    },
+    {
+      "type": "item",
+      "overlay": "none",
+      "photo_query": "Nine Arch Bridge Ella",
+      "photo_place": [
+        "ella",
+        "ඇල්ල"
+      ]
+    }
+  ],
+  "caption": "\n\nphoto by Unsplash"
+}

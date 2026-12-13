@@ -25,9 +25,9 @@ const INSTALL = () => {
     mark(k, txt, pill, mode, opt = {}) {
       const el = typeof txt === 'string' ? findLabel(txt, opt.root) : txt; if (!el) return null;
       const rg = document.createRange();
-      const tn = [...el.childNodes].find(n => n.nodeType === 3 && n.textContent.trim()) ;
-      if (tn && mode !== 'box') rg.selectNodeContents(tn); else rg.selectNodeContents(el);
-      const rects = [...rg.getClientRects()].filter(r => r.width > 4);
+      const tn = [...el.childNodes].find(n => n.nodeType === 3 && n.textContent.trim());
+      if (tn && mode !== 'box') { const tx = tn.textContent; const a = tx.length - tx.trimStart().length; rg.setStart(tn, a); rg.setEnd(tn, tx.trimEnd().length); } else rg.selectNodeContents(el);
+      const rects = [...rg.getClientRects()].filter(r => r.width > 4 && r.width < 400);
       if (mode !== 'box') for (const r of rects) add(k, 'ann-u', { left: r.left + scrollX + 'px', top: r.bottom + scrollY + 1 + 'px', width: r.width + 'px' });
       const out = { t: R(el).t, b: R(el).b };
       if (mode === 'none') return out;
@@ -60,7 +60,7 @@ const INSTALL = () => {
       const A = window.__ann;
       const ev = [...document.querySelectorAll('a,div')].filter(e => /For eVisa by Bureau of Immigration/.test(e.innerText || '')).sort((a, b) => a.innerText.length - b.innerText.length)[0];
       const vo = [...document.querySelectorAll('a,div')].filter(e => /Visa on Arrival for the nationals/.test(e.innerText || '')).sort((a, b) => a.innerText.length - b.innerText.length)[0];
-      const box = (k, el, t) => { const x = el.closest('.col-md-4,.col-sm-4,.col-lg-4,a') || el; const r = A.R(x); A.add(k, 'ann-box', { left: r.l - 2 + 'px', top: r.t - 2 + 'px', width: r.w - 2 + 'px', height: r.h - 2 + 'px' }); const pl = A.add(k, 'ann-p', {}, t); Object.assign(pl.style, { left: r.l + 10 + 'px', top: r.t + 8 + 'px' }); return r; };
+      const box = (k, el, t) => { let x = el; while (x.parentElement && A.R(x).h < 150) x = x.parentElement; const r = A.R(x); A.add(k, 'ann-box', { left: r.l - 2 + 'px', top: r.t - 2 + 'px', width: r.w - 2 + 'px', height: r.h - 2 + 'px' }); const pl = A.add(k, 'ann-p', {}, t); Object.assign(pl.style, { left: r.r - pl.offsetWidth - 10 + 'px', top: r.b - pl.offsetHeight - 10 + 'px' }); return r; };
       const a = box('ev', ev, '전자비자(e-Visa) 신청은 여기');
       const c = box('vo', vo, '한국인 도착비자 안내 (지정 공항 6곳)');
       return { b: c.b + 16 };
@@ -87,6 +87,8 @@ const INSTALL = () => {
     await p.screenshot({ path: OUT + 'india-02.png', fullPage: true, clip: { x: 0, y: t.t, width: 430, height: t.b - t.t } });
     // 신청 시작 → 첫 질문 팝업
     await p.getByText('Apply here for e-visa').click(); await p.waitForLoadState('networkidle'); await p.waitForTimeout(2000);
+    // 팝업이 화면보다 넓게 고정돼 있어 휴대폰 폭에 맞게만 조정 (내용은 그대로)
+    await p.addStyleTag({ content: '.ui-dialog{width:418px!important;left:6px!important;max-width:418px!important}.ui-dialog .row{width:auto!important;margin:0!important}.ui-dialog [class*=col-]{width:auto!important;float:none!important;max-width:none!important;flex:none!important}.ui-dialog input[type=text],.ui-dialog select{width:100%!important;max-width:380px}' });
     await p.fill('#gate_passport', 'M00000000');
     await p.selectOption('#gate_nationality', { label: 'REPUBLIC OF KOREA' });
     await p.fill('#gate_name', 'HONG GILDONG');
@@ -94,49 +96,53 @@ const INSTALL = () => {
     await p.evaluate(INSTALL);
     const g = await p.evaluate(() => {
       const A = window.__ann;
-      A.mark('g', 'Passport No', '여권 번호', 'below', { ctrl: '#gate_passport' });
-      A.mark('g', 'Select Country/Region', 'REPUBLIC OF KOREA', 'below', { ctrl: '#gate_nationality' });
-      A.mark('g', 'Name as in passport', '여권 영문 이름', 'below', { ctrl: '#gate_name' });
-      const q = [...document.querySelectorAll('input[name=q1]')]; const no = q.find(x => /no/i.test(x.value));
+      A.mark('g', 'Passport No', '여권 번호', 'in', { ctrl: '#gate_passport' });
+      A.mark('g', 'Select Country/Region', '국적: REPUBLIC OF KOREA', 'in', { ctrl: '#gate_nationality', dx: 26 });
+      A.mark('g', 'Name as in passport', '여권 영문 이름 (성 이름)', 'in', { ctrl: '#gate_name' });
+      const no = [...document.querySelectorAll('input[name=q1]')].pop();
       const lab = no.closest('label') || no.parentElement; const r = A.R(lab);
       A.add('g', 'ann-box', { left: r.l - 6 + 'px', top: r.t - 5 + 'px', width: r.w + 8 + 'px', height: r.h + 6 + 'px' });
-      const pl = A.add('g', 'ann-p', {}, '해당 없으면 No'); Object.assign(pl.style, { left: r.r + 10 + 'px', top: r.t + (r.h - pl.offsetHeight) / 2 + 'px' });
-      const m = A.R(document.querySelector('#gate_passport').closest('.modal-content,.modal-dialog,form,div[class*=modal]') || document.body);
-      return { t: Math.max(0, m.t - 8), b: r.b + 24 };
+      const pl = A.add('g', 'ann-p', {}, '해당 없으면 No 선택'); Object.assign(pl.style, { left: r.r + 10 + 'px', top: r.t + (r.h - pl.offsetHeight) / 2 + 'px' });
+      const m = A.R(document.querySelector('.ui-dialog'));
+      return { t: Math.max(0, m.t - 8), b: m.b + 10 };
     });
     await p.screenshot({ path: OUT + 'india-03.png', fullPage: true, clip: { x: 0, y: g.t, width: 430, height: g.b - g.t } });
     await p.evaluate(() => document.querySelectorAll('[data-k]').forEach(e => e.remove()));
     // No 선택 → 본 신청 화면
     await p.locator('input[name=q1]').last().check(); await p.waitForTimeout(2000);
     await p.selectOption('#nationality_id', { label: 'REPUBLIC OF KOREA' }); await p.waitForTimeout(1500);
-    await p.selectOption('#ppt_type_id', { index: 1 });
-    const ports = await p.$$eval('#missioncode_id option', o => o.map(x => x.textContent.trim()));
-    const delhi = ports.find(x => /^DELHI/i.test(x)) || ports.find(x => /DELHI/i.test(x));
-    if (delhi) await p.selectOption('#missioncode_id', { label: delhi });
+    await p.locator('.ui-dialog button:visible').filter({ hasText: 'Ok' }).first().click().catch(() => {}); await p.waitForTimeout(1000);
+    await p.selectOption('#ppt_type_id', { value: '1' });
+    const portSel = (await p.$('#missioncode_id_bgd')) ? '#missioncode_id_bgd' : '#missioncode_id';
+    await p.selectOption(portSel, { label: 'DELHI AIRPORT' }).catch(e => console.log('port', e.message.slice(0, 60)));
+    const purp = await p.evaluate(() => { const s = document.querySelector('#visaPurposeDropdown'); const o = [...s.options].find(o => /e-Tourist Visa/i.test(o.text) && /RECREATION|SIGHT/i.test(o.text)) || [...s.options].find(o => /e-Tourist/i.test(o.text)); s.value = o.value; if (window.jQuery) jQuery(s).trigger('chosen:updated').trigger('change'); return o.text; });
+    console.log('purpose:', purp);
     for (const [s, v] of [['#dob_id', '01/01/1990'], ['#email_id', 'sample@example.com'], ['#email_re_id', 'sample@example.com'], ['#jouryney_id', '20/01/2027']]) {
-      await p.evaluate(([s, v]) => { const e = document.querySelector(s); e.removeAttribute('readonly'); e.value = v; }, [s, v]);
+      await p.evaluate(([s, v]) => { const e = document.querySelector(s); e.value = v; }, [s, v]);
     }
-    await p.evaluate(() => { document.querySelectorAll('.ui-datepicker,#ui-datepicker-div').forEach(e => e.style.display = 'none'); });
+    await p.waitForTimeout(500);
+    await p.evaluate(() => { document.querySelectorAll('.ui-datepicker,#ui-datepicker-div').forEach(e => e.style.display = 'none'); document.querySelectorAll('.ui-widget-overlay').forEach(e => e.remove()); });
     await p.evaluate(INSTALL);
-    const f = await p.evaluate(() => {
+    const f = await p.evaluate((portSel) => {
       const A = window.__ann;
-      const a = A.mark('f', 'Nationality/Re', '국적: REPUBLIC OF KOREA', 'below', { ctrl: '#nationality_id' });
-      A.mark('f', 'Passport Type', '일반여권(ORDINARY)', 'after', { ctrl: '#ppt_type_id' });
-      A.mark('f', 'Port Of Arrival', '도착 공항', 'after', { ctrl: '#missioncode_id' });
-      A.mark('f', 'Date of Birth', '생년월일 (일/월/년)', 'below', { ctrl: '#dob_id' });
+      A.mark('f', 'Nationality/Re', '한국 선택', 'after', { ctrl: '#nationality_id' });
+      A.mark('f', 'Passport', '일반여권(ORDINARY)', 'after', { ctrl: '#ppt_type_id' });
+      A.mark('f', 'Port Of', '도착 공항', 'after', { ctrl: portSel });
+      A.mark('f', 'Date of Birth', '생년월일 (일/월/년)', 'after', { ctrl: '#dob_id' });
       A.mark('f', 'Email ID', '이메일', 'after', { ctrl: '#email_id' });
-      A.mark('f', 'Re-enter', '이메일 한 번 더', 'after', { ctrl: '#email_re_id' });
-      A.mark('f', 'Expected', '인도 도착 예정일 (일/월/년)', 'below', { ctrl: '#jouryney_id' });
-      A.mark('f', 'Please enter', '위 그림 글자 직접 입력', 'below', { ctrl: '#captcha' });
-      const cb = document.querySelector('#read_instructions_check'); const cr = A.R(cb.parentElement);
-      A.add('f', 'ann-box', { left: A.R(cb).l - 6 + 'px', top: A.R(cb).t - 6 + 'px', width: A.R(cb).w + 8 + 'px', height: A.R(cb).h + 8 + 'px' });
+      A.mark('f', 'Re-enter', '이메일 다시 입력', 'after', { ctrl: '#email_re_id' });
+      const ch = document.querySelector('#visaPurposeDropdown_chosen, .chosen-container');
+      A.mark('f', 'Visiting India', '관광이면 e-Tourist 목적 선택', 'in', { ctrl: ch ? '#' + (ch.id || 'x') : null, L: 168 });
+      A.mark('f', 'Expected', '도착 예정일 (일/월/년)', 'after', { ctrl: '#jouryney_id' });
+      A.mark('f', 'Please enter', '그림 글자 입력', 'after', { ctrl: '#captcha' });
+      const cb = document.querySelector('#read_instructions_check'); const c = A.R(cb);
+      A.add('f', 'ann-box', { left: c.l - 6 + 'px', top: c.t - 6 + 'px', width: c.w + 8 + 'px', height: c.h + 8 + 'px' });
       const btn = [...document.querySelectorAll('input[type=button],button')].find(x => (x.value || x.innerText).trim() === 'Continue' && x.offsetParent && x.id !== 'startQuestionsBtn');
       const br = A.R(btn); A.add('f', 'ann-box', { left: br.l - 5 + 'px', top: br.t - 5 + 'px', width: br.w + 4 + 'px', height: br.h + 4 + 'px' });
-      const pl = A.add('f', 'ann-p', {}, '안내문 확인 체크 후 Continue'); Object.assign(pl.style, { left: br.r + 8 + 'px', top: br.t + (br.h - pl.offsetHeight) / 2 + 'px' });
-      if (br.r + 8 + pl.offsetWidth > document.documentElement.clientWidth) { pl.style.left = (document.documentElement.clientWidth - pl.offsetWidth - 4) + 'px'; pl.style.top = br.b + 6 + 'px'; }
-      const top = A.R(document.querySelector('#nationality_id')).t - 30;
-      return { t: top, b: Math.max(br.b, A.R(pl).b) + 16 };
-    });
+      const pl = A.add('f', 'ann-p', {}, '체크 후 Continue'); Object.assign(pl.style, { left: br.r + 10 + 'px', top: br.t + (br.h - pl.offsetHeight) / 2 + 'px' });
+      const top = A.R(document.querySelector('#nationality_id')).t - 24;
+      return { t: top, b: br.b + 16 };
+    }, portSel);
     await p.screenshot({ path: OUT + 'india-04.png', fullPage: true, clip: { x: 0, y: f.t, width: 430, height: f.b - f.t } });
     await ctx.close();
   }
