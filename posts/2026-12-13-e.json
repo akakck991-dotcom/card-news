@@ -1,0 +1,126 @@
+{
+  "style": "photo",
+  "layout": "trend",
+  "handle": "@world_traveler_._",
+  "comment": "지금 바로 팔로우하고 매일 여행정보를 받아보세요",
+  "comment_reply": "@world_traveler_._ #월드트래블러 #겨울여행 #해외여행 #시라카와고 #설경",
+  "caption": "눈이 내리면 동화 속 장면처럼 바뀌는 겨울 마을 5곳을 모았습니다. 초가지붕 위로 눈이 두껍게 쌓이는 시라카와고부터 그 옆에서 조용히 겨울을 보내는 고카야마, 샤토 프롱트낙 아래 눈 덮인 골목이 이어지는 퀘벡시티까지 겨울에 가야 진짜 모습을 볼 수 있는 곳들인데요. 설산 아래 빨간 오두막이 바다와 맞닿은 로포텐 제도와 중세 지붕마다 눈이 내려앉는 체스키크룸로프도 이맘때 풍경이 가장 고요합니다. 눈이 많은 지역은 길이 미끄럽고 해가 짧아 일정을 여유 있게 잡는 게 좋은데요. 올겨울 눈 여행을 생각하고 있다면 저장해 두고 참고해 보세요. 🧳❄️\n\nphoto by Unsplash",
+  "cards": [
+    {
+      "type": "cover",
+      "photo_id": "Q0qtvvV6jak",
+      "title": "눈 오면 동화가 된다는\n겨울 마을 5곳 ..",
+      "photo": "2026-12-13-e_photos/01.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "Q0qtvvV6jak",
+        "location": "Shirakawa, Gifu, Japan",
+        "page": "https://unsplash.com/photos/a-house-with-a-thatched-roof-in-the-snow-Q0qtvvV6jak",
+        "author": "Hyungman Jeon",
+        "author_url": "https://unsplash.com/@hyungman",
+        "desc": "a house with a thatched roof in the snow"
+      }
+    },
+    {
+      "type": "item",
+      "photo_id": "q1W6dfb0cOQ",
+      "location": "일본",
+      "name": "시라카와고",
+      "headline": "눈 쌓인 지붕이\n그림책처럼 이어지는 마을",
+      "photo": "2026-12-13-e_photos/02.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "q1W6dfb0cOQ",
+        "location": "Shirakawa, Gifu, Japan",
+        "page": "https://unsplash.com/photos/a-snow-covered-house-with-a-mountain-in-the-background-q1W6dfb0cOQ",
+        "author": "Hyungman Jeon",
+        "author_url": "https://unsplash.com/@hyungman",
+        "desc": "a snow covered house with a mountain in the background"
+      }
+    },
+    {
+      "type": "item",
+      "photo_id": "R77Z2qS_cDw",
+      "location": "일본",
+      "name": "고카야마",
+      "headline": "시라카와고 옆\n조용한 갓쇼즈쿠리 마을",
+      "photo": "2026-12-13-e_photos/03.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "R77Z2qS_cDw",
+        "location": "Gokayama, Ainokura, Nanto, Toyama, Japan",
+        "page": "https://unsplash.com/photos/houses-on-snow-covered-ground-near-mountain-during-daytime-R77Z2qS_cDw",
+        "author": "Zhi Xuan Hew",
+        "author_url": "https://unsplash.com/@zhixuanhew",
+        "desc": "houses on snow covered ground near mountain during daytime"
+      }
+    },
+    {
+      "type": "item",
+      "photo_id": "D3IGCF7PyNY",
+      "location": "캐나다",
+      "name": "퀘벡시티",
+      "headline": "샤토 프롱트낙 아래\n눈 덮인 구시가지",
+      "photo": "2026-12-13-e_photos/04.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "D3IGCF7PyNY",
+        "location": "Fairmont Le Château Frontenac, Rue des Carrières, Québec City, QC, Canada",
+        "page": "https://unsplash.com/photos/fairmont-le-chateau-frontenac-hotel-in-quebec-city-D3IGCF7PyNY",
+        "author": "Lianhao Qu",
+        "author_url": "https://unsplash.com/@lianhao",
+        "desc": "Fairmont le château frontenac hotel in quebec city"
+      }
+    },
+    {
+      "type": "item",
+      "photo_id": "IqTJxAeTUoc",
+      "location": "노르웨이",
+      "name": "로포텐 제도",
+      "headline": "설산 아래\n빨간 오두막이 있는 바다 마을",
+      "photo": "2026-12-13-e_photos/05.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "IqTJxAeTUoc",
+        "location": "Lofoten, Norway",
+        "page": "https://unsplash.com/photos/a-red-house-sitting-on-top-of-a-snow-covered-shore-IqTJxAeTUoc",
+        "author": "Bingqi Huang",
+        "author_url": "https://unsplash.com/@k4media",
+        "desc": "a red house sitting on top of a snow covered shore"
+      }
+    },
+    {
+      "type": "item",
+      "photo_id": "Ta7OrPdl9dc",
+      "location": "체코",
+      "name": "체스키크룸로프",
+      "headline": "중세 지붕마다\n눈이 내려앉은 마을",
+      "photo": "2026-12-13-e_photos/06.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "Ta7OrPdl9dc",
+        "location": "Český Krumlov, Český Krumlov, Czechia",
+        "page": "https://unsplash.com/photos/a-view-of-a-snowy-city-with-a-clock-tower-Ta7OrPdl9dc",
+        "author": "Bronson Valley",
+        "author_url": "https://unsplash.com/@bronsonvalley",
+        "desc": "a view of a snowy city with a clock tower"
+      }
+    },
+    {
+      "type": "outro",
+      "photo_id": "By9u0AV2fm4",
+      "title": "올겨울 눈 여행지\n저장해두고 꺼내보기 ..",
+      "text": "가고 싶은 곳을 댓글로 알려주세요",
+      "photo": "2026-12-13-e_photos/07.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "By9u0AV2fm4",
+        "location": "Lofoten, Norway",
+        "page": "https://unsplash.com/photos/brown-wooden-house-near-snow-covered-mountain-during-daytime-By9u0AV2fm4",
+        "author": "Luke Stackpoole",
+        "author_url": "https://unsplash.com/@withluke",
+        "desc": "brown wooden house near snow covered mountain during daytime"
+      }
+    }
+  ]
+}

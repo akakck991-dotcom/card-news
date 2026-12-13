@@ -141,6 +141,26 @@ function photoOutro(c, handle) {
 </style><div class="po ts"><h2>${br(c.title)}</h2><p>${br(c.text)}</p><span class="b">저장하고 여행 갈 때 꺼내보기</span></div>`;
 }
 
+// layout: "trend" — 작은 워드마크 + 큰 한 줄 제목 (요즘 여행 계정 스타일)
+const TREND_CSS = `<style>.hd{display:none}
+.sh{background:linear-gradient(180deg,rgba(0,0,0,0) 42%,rgba(0,0,0,.70) 100%)!important}
+.tr{position:absolute;left:72px;right:72px;bottom:150px}
+.tr .wm{font-size:38px;font-weight:600;letter-spacing:-.5px;opacity:.95;margin-bottom:22px}
+.tr h1{font-size:84px;font-weight:800;line-height:1.24;letter-spacing:-2.5px}
+.tr .lc{font-size:36px;font-weight:600;letter-spacing:-.5px;opacity:.95;margin-bottom:20px}
+.tr h2{font-size:76px;font-weight:800;line-height:1.26;letter-spacing:-2.5px}
+.tr p{margin-top:28px;font-size:36px;font-weight:600;line-height:1.5;opacity:.9}
+</style>`;
+function trendCover(c) {
+  return `${TREND_CSS}<div class="tr ts"><div class="wm">World Traveler</div><h1>${br(c.title).replace(/\*(.+?)\*/g, '$1')}</h1></div>`;
+}
+function trendItem(c) {
+  return `${TREND_CSS}<div class="tr ts"><div class="lc">${esc(c.name)} · ${esc(c.location)}</div><h2>${br(c.headline)}</h2></div>`;
+}
+function trendOutro(c) {
+  return `${TREND_CSS}<div class="tr ts"><div class="wm">World Traveler</div><h2>${br(c.title)}</h2>${c.text ? `<p>${br(c.text)}</p>` : ''}</div>`;
+}
+
 async function main() {
   const src = process.argv[2];
   if (!src) { console.error('usage: node render.js <post.json> [outdir]'); process.exit(1); }
@@ -158,7 +178,9 @@ async function main() {
     const c = post.cards[i];
     let html;
     if (post.style === 'photo') {
-      const inner = c.type === 'cover' ? photoCover(c) : c.type === 'outro' ? photoOutro(c, handle) : photoItem(c);
+      const inner = post.layout === 'trend'
+        ? (c.type === 'cover' ? trendCover(c) : c.type === 'outro' ? trendOutro(c) : trendItem(c))
+        : (c.type === 'cover' ? photoCover(c) : c.type === 'outro' ? photoOutro(c, handle) : photoItem(c));
       html = photoShell(c, inner, i, total, handle, path.dirname(path.resolve(src)));
     } else {
       const inner = c.type === 'cover' ? cover(t, c) : c.type === 'outro' ? outro(t, c, handle) : item(t, c);
