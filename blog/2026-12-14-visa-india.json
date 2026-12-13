@@ -1,0 +1,21 @@
+{
+  "style": "photo",
+  "size": "square",
+  "handle": "",
+  "cards": [
+    {
+      "type": "cover",
+      "overlay": "label",
+      "label": "비자 가이드 · 인도",
+      "photo_query": "Taj Mahal Agra",
+      "photo_place": ["agra", "आगरा"]
+    },
+    {
+      "type": "item",
+      "overlay": "none",
+      "photo_query": "Hawa Mahal Jaipur",
+      "photo_place": ["jaipur", "जयपुर"]
+    }
+  ],
+  "caption": "\n\nphoto by Unsplash"
+}

@@ -1,0 +1,21 @@
+{
+  "style": "photo",
+  "size": "square",
+  "handle": "",
+  "cards": [
+    {
+      "type": "cover",
+      "overlay": "label",
+      "label": "비자 가이드 · 네팔",
+      "photo_query": "Boudhanath Stupa Kathmandu",
+      "photo_place": ["kathmandu", "काठमाडौं", "boudha"]
+    },
+    {
+      "type": "item",
+      "overlay": "none",
+      "photo_query": "Phewa Lake Pokhara Annapurna",
+      "photo_place": ["pokhara", "पोखरा", "phewa"]
+    }
+  ],
+  "caption": "\n\nphoto by Unsplash"
+}
