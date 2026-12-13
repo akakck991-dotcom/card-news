@@ -8,13 +8,33 @@
       "overlay": "label",
       "label": "비자 가이드 · 인도네시아",
       "photo_query": "Pura Ulun Danu Bratan Bali",
-      "photo_place": ["bali", "bratan", "tabanan"]
+      "photo_place": [
+        "bali",
+        "bratan",
+        "tabanan"
+      ],
+      "photo": "2026-12-14-visa-indonesia_photos/01.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "aNCMdfiqIHQ",
+        "location": "Ubud, Gianyar Regency, Bali, Indonesia",
+        "page": "https://unsplash.com/photos/a-lush-green-rice-field-with-a-hut-in-the-middle-aNCMdfiqIHQ",
+        "author": "Etienne Parmenter",
+        "author_url": "https://unsplash.com/@eti2007",
+        "desc": "a lush green rice field with a hut in the middle"
+      }
     },
     {
       "type": "item",
       "overlay": "none",
       "photo_query": "Borobudur temple",
-      "photo_place": ["borobudur", "magelang", "yogyakarta", "jogja"]
+      "photo_place": [
+        "borobudur",
+        "magelang",
+        "yogyakarta",
+        "jogja"
+      ],
+      "photo_missing": true
     }
   ],
   "caption": "\n\nphoto by Unsplash"
