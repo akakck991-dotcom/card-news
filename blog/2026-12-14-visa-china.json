@@ -1,0 +1,27 @@
+{
+  "style": "photo",
+  "size": "square",
+  "handle": "",
+  "cards": [
+    {
+      "type": "cover",
+      "overlay": "label",
+      "label": "비자 가이드 · 중국",
+      "photo_query": "Great Wall Mutianyu",
+      "photo_place": [
+        "beijing",
+        "北京"
+      ]
+    },
+    {
+      "type": "item",
+      "overlay": "none",
+      "photo_query": "Chongqing Hongyadong night",
+      "photo_place": [
+        "chongqing",
+        "重庆"
+      ]
+    }
+  ],
+  "caption": "\n\nphoto by Unsplash"
+}
