@@ -1,0 +1,27 @@
+{
+  "style": "photo",
+  "size": "square",
+  "handle": "",
+  "cards": [
+    {
+      "type": "cover",
+      "overlay": "label",
+      "label": "비자 가이드 · 몽골",
+      "photo_query": "Gorkhi-Terelj National Park",
+      "photo_place": [
+        "terelj",
+        "Тэрэлж"
+      ]
+    },
+    {
+      "type": "item",
+      "overlay": "none",
+      "photo_query": "Khongoryn Els sand dunes Gobi",
+      "photo_place": [
+        "gobi",
+        "Хонгорын элс"
+      ]
+    }
+  ],
+  "caption": "\n\nphoto by Unsplash"
+}
