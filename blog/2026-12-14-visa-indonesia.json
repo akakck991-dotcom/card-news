@@ -27,13 +27,11 @@
     {
       "type": "item",
       "overlay": "none",
-      "photo_query": "Borobudur",
+      "photo_query": "Tanah Lot temple Bali",
       "photo_place": [
-        "borobudur",
-        "magelang",
-        "yogyakarta",
-        "jogja",
-        "central java"
+        "tanah lot",
+        "tabanan",
+        "bali"
       ],
       "photo_missing": true
     }
