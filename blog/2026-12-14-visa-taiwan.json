@@ -1,0 +1,27 @@
+{
+  "style": "photo",
+  "size": "square",
+  "handle": "",
+  "cards": [
+    {
+      "type": "cover",
+      "overlay": "label",
+      "label": "비자 가이드 · 대만",
+      "photo_query": "Taipei 101 skyline",
+      "photo_place": [
+        "taipei",
+        "臺北"
+      ]
+    },
+    {
+      "type": "item",
+      "overlay": "none",
+      "photo_query": "Jiufen old street lanterns",
+      "photo_place": [
+        "jiufen",
+        "九份"
+      ]
+    }
+  ],
+  "caption": "\n\nphoto by Unsplash"
+}
