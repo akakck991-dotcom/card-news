@@ -18,16 +18,16 @@ exports.go = async (p, url, wait = 'networkidle') => {
 };
 
 // 스타일 주입 (한 번만)
-exports.style = p => p.evaluate((font) => {
+exports.style = (p, fs = 13) => p.evaluate(([font, fs]) => {
   if (document.getElementById('annl')) return;
   const css = document.createElement('style'); css.id = 'annl';
   css.textContent = `@font-face{font-family:AnnK;src:url(data:font/otf;base64,${font})}
   ann-u{display:inline;text-decoration:underline !important;text-decoration-color:#e1141e !important;text-decoration-thickness:3px !important;text-underline-offset:4px !important}
-  ann-l{display:inline-block;background:#e1141e;color:#fff !important;font:600 13px/1.25 AnnK,sans-serif !important;padding:5px 8px;border-radius:6px;margin:2px 0 2px 6px;white-space:normal;letter-spacing:-.2px;vertical-align:middle;text-decoration:none !important;text-transform:none !important}
+  ann-l{display:inline-block;text-indent:0 !important;text-align:left !important;background:#e1141e;color:#fff !important;font:600 ${fs}px/1.25 AnnK,sans-serif !important;padding:5px 8px;border-radius:6px;margin:2px 0 2px 6px;white-space:normal;letter-spacing:-.2px;vertical-align:middle;text-decoration:none !important;text-transform:none !important}
   ann-l.b{display:table;margin:6px 0 4px 0}
   .ann-box{outline:3px solid #e1141e !important;outline-offset:3px;border-radius:6px}`;
   document.head.appendChild(css);
-}, FONT);
+}, [FONT, fs]);
 
 // 화면 안 글자(sub)를 찾아 밑줄을 긋고, 바로 뒤에 라벨(label)을 붙인다.
 // opt.nth: 같은 글자가 여러 번이면 몇 번째(보이는 것 기준), opt.block: 라벨을 다음 줄에, opt.within: CSS 선택자 범위
@@ -65,23 +65,24 @@ exports.box = (p, sel, label, nth = 0) => p.evaluate(([sel, label, nth]) => {
 }, [sel, label, nth]);
 
 // 문서 좌표 구하기: 글자 sub 가 들어 있는 가장 작은 보이는 요소의 top/bottom
-exports.pos = (p, sub, nth = 0) => p.evaluate(([sub, nth]) => {
+exports.pos = (p, sub, nth = 0, tag = '') => p.evaluate(([sub, nth, tag]) => {
   const els = [...document.querySelectorAll('body *')].filter(e => {
     const r = e.getBoundingClientRect(); if (r.height === 0) return false;
     return (e.innerText || '').includes(sub) && ![...e.children].some(c => (c.innerText || '').includes(sub) && c.getBoundingClientRect().height > 0);
   });
   const e = els[nth]; if (!e) return null;
+  if (tag) e.setAttribute('data-ann' + tag, '1');
   const r = e.getBoundingClientRect(); return { t: r.top + scrollY, b: r.bottom + scrollY };
-}, [sub, nth]);
+}, [sub, nth, tag]);
 
 // 고정 머리글·위로가기 버튼 숨기고 영역 캡처
-exports.shot = async (p, path, top, bottom) => {
+exports.shot = async (p, path, top, bottom, x = 0, w = 0) => {
   await p.evaluate(() => document.querySelectorAll('body *').forEach(e => {
     const s = getComputedStyle(e); if (s.position === 'fixed' || s.position === 'sticky') e.style.setProperty('display', 'none', 'important');
   }));
-  const W = p.viewportSize().width;
+  const W = w || await p.evaluate(() => document.documentElement.scrollWidth);
   top = Math.max(0, Math.round(top)); const h = Math.round(bottom - top);
-  await p.screenshot({ path, fullPage: true, clip: { x: 0, y: top, width: W, height: h } });
+  await p.screenshot({ path, fullPage: true, clip: { x, y: top, width: W, height: h } });
   console.log('saved', path, h);
 };
 

@@ -1,0 +1,27 @@
+{
+  "style": "photo",
+  "size": "square",
+  "handle": "",
+  "cards": [
+    {
+      "type": "cover",
+      "overlay": "label",
+      "label": "비자 가이드 · 마카오",
+      "photo_query": "Ruins of St. Paul's Macau",
+      "photo_place": [
+        "macau",
+        "澳門"
+      ]
+    },
+    {
+      "type": "item",
+      "overlay": "none",
+      "photo_query": "Senado Square Macau",
+      "photo_place": [
+        "macau",
+        "議事亭前地"
+      ]
+    }
+  ],
+  "caption": "\n\nphoto by Unsplash"
+}

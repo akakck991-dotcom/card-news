@@ -1,0 +1,27 @@
+{
+  "style": "photo",
+  "size": "square",
+  "handle": "",
+  "cards": [
+    {
+      "type": "cover",
+      "overlay": "label",
+      "label": "비자 가이드 · 홍콩",
+      "photo_query": "Victoria Harbour Hong Kong skyline",
+      "photo_place": [
+        "hong kong",
+        "香港"
+      ]
+    },
+    {
+      "type": "item",
+      "overlay": "none",
+      "photo_query": "Tian Tan Buddha Lantau",
+      "photo_place": [
+        "lantau",
+        "大嶼山"
+      ]
+    }
+  ],
+  "caption": "\n\nphoto by Unsplash"
+}

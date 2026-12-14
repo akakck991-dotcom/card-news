@@ -47,7 +47,7 @@ async function cap(p, n, topText, botText, marks, opt = {}) {
     ['Aged 7 or above', '만 7세 이상(키 1.1m 이상)'],
     ['valid electronic travel document compliant', '전자여권', { block: true }],
     ['View a list of eligible travel documents', '한국 여권 포함(목록 44번)', { block: true }],
-  ], { tn: 1 });
+  ], { tn: 1, extra: 70 });
   await L.go(p, ECH);
   await p.selectOption('#section', 'kor'); await p.waitForTimeout(1200);
   await cap(p, '04', 'e-Channel Service for Holders of the Republic of Korea Passport', 'Enrolment is free of charge', [
@@ -55,7 +55,7 @@ async function cap(p, n, topText, botText, marks, opt = {}) {
     ['valid for at least 6 months', '여권 6개월 이상 남음', { block: true }],
     ['No adverse record', '홍콩 내 불리한 기록 없음', { block: true }],
     ['Enrolment is free of charge', '등록 무료', { block: true }],
-  ], { tn: 1 });
+  ], { tn: 1, extra: 70 });
   await L.go(p, ECH);
   await p.selectOption('#section', 'kor'); await p.waitForTimeout(1200);
   await cap(p, '05', 'The locations and opening hours of e-Channel', '10:00 a.m. – 6:00 p.m.', [
