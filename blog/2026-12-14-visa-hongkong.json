@@ -7,22 +7,44 @@
       "type": "cover",
       "overlay": "label",
       "label": "비자 가이드 · 홍콩",
-      "photo_query": "Victoria Harbour Hong Kong skyline",
+      "photo_query": "Victoria Peak Hong Kong view",
       "photo_place": [
         "hong kong",
-        "香港"
+        "香港",
+        "victoria peak",
+        "kowloon"
       ],
-      "photo_missing": true
+      "photo": "2026-12-14-visa-hongkong_photos/01.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "kCABKZBt4Gk",
+        "location": "Victoria Peak, Hong Kong",
+        "page": "https://unsplash.com/photos/aerial-view-of-city-during-day-time-kCABKZBt4Gk",
+        "author": "Ryan Mac",
+        "author_url": "https://unsplash.com/@ryanmc",
+        "desc": "aerial view of city during day time"
+      }
     },
     {
       "type": "item",
       "overlay": "none",
-      "photo_query": "Tian Tan Buddha Lantau",
+      "photo_query": "Lantau Hong Kong",
       "photo_place": [
-        "lantau",
-        "大嶼山"
+        "hong kong",
+        "香港",
+        "kowloon",
+        "lantau"
       ],
-      "photo_missing": true
+      "photo": "2026-12-14-visa-hongkong_photos/02.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "TUjwgfoNJ9s",
+        "location": "Tian Tan Buddha, Hong Kong",
+        "page": "https://unsplash.com/photos/serene-golden-deity-statue-with-lotus-flower-amidst-foggy-trees-TUjwgfoNJ9s",
+        "author": "Lex Brogan",
+        "author_url": "https://unsplash.com/@lexbrogan",
+        "desc": "Serene golden deity statue with lotus flower amidst foggy trees"
+      }
     }
   ],
   "caption": "\n\nphoto by Unsplash"

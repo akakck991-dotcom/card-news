@@ -26,10 +26,11 @@
     {
       "type": "item",
       "overlay": "none",
-      "photo_query": "Senado Square Macau",
+      "photo_query": "Macau Guia lighthouse",
       "photo_place": [
         "macau",
-        "議事亭前地"
+        "澳門",
+        "taipa"
       ],
       "photo_missing": true
     }

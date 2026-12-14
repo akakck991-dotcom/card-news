@@ -7,22 +7,44 @@
       "type": "cover",
       "overlay": "label",
       "label": "비자 가이드 · 몽골",
-      "photo_query": "Gorkhi-Terelj National Park",
+      "photo_query": "Mongolia steppe ger",
       "photo_place": [
-        "terelj",
-        "Тэрэлж"
+        "mongolia",
+        "монгол",
+        "ulaanbaatar",
+        "gobi"
       ],
-      "photo_missing": true
+      "photo": "2026-12-14-visa-mongolia_photos/01.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "mNiQ01dkNQs",
+        "location": "Karakorum, Mongolia",
+        "page": "https://unsplash.com/photos/a-group-of-buildings-sitting-on-top-of-a-lush-green-field-mNiQ01dkNQs",
+        "author": "Alexander Popovkin",
+        "author_url": "https://unsplash.com/@popovkin",
+        "desc": "a group of buildings sitting on top of a lush green field"
+      }
     },
     {
       "type": "item",
       "overlay": "none",
-      "photo_query": "Khongoryn Els sand dunes Gobi",
+      "photo_query": "Gobi desert Mongolia",
       "photo_place": [
-        "gobi",
-        "Хонгорын элс"
+        "mongolia",
+        "монгол",
+        "ulaanbaatar",
+        "gobi"
       ],
-      "photo_missing": true
+      "photo": "2026-12-14-visa-mongolia_photos/02.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "fjCihZthrAo",
+        "location": "Mongolia",
+        "page": "https://unsplash.com/photos/three-brown-camels-during-daytime-fjCihZthrAo",
+        "author": "Usukhbayar Gankhuyag",
+        "author_url": "https://unsplash.com/@usukbayer",
+        "desc": "three brown camels during daytime"
+      }
     }
   ],
   "caption": "\n\nphoto by Unsplash"
