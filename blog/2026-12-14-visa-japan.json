@@ -1,0 +1,27 @@
+{
+  "style": "photo",
+  "size": "square",
+  "handle": "",
+  "cards": [
+    {
+      "type": "cover",
+      "overlay": "label",
+      "label": "비자 가이드 · 일본",
+      "photo_query": "Fushimi Inari",
+      "photo_place": [
+        "kyoto",
+        "京都"
+      ]
+    },
+    {
+      "type": "item",
+      "overlay": "none",
+      "photo_query": "Mount Fuji Kawaguchiko",
+      "photo_place": [
+        "kawaguchiko",
+        "河口湖"
+      ]
+    }
+  ],
+  "caption": "\n\nphoto by Unsplash"
+}
