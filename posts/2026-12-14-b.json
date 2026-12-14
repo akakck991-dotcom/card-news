@@ -1,0 +1,126 @@
+{
+  "style": "photo",
+  "layout": "trend",
+  "handle": "@world_traveler_._",
+  "comment": "지금 바로 팔로우하고 매일 여행정보를 받아보세요",
+  "comment_reply": "@world_traveler_._ #월드트래블러 #오로라 #겨울여행 #해외여행 #아이슬란드",
+  "caption": "겨울밤 하늘에 초록빛 커튼이 펼쳐지는 오로라 명소 5곳을 모았습니다. 폭포와 산 너머로 빛이 번지는 아이슬란드 키르큐펠부터 숲속 오두막 위로 오로라가 흐르는 스웨덴 아비스코, 눈 덮인 침엽수 위로 보랏빛이 스미는 핀란드 레비까지 밤이 긴 북쪽 땅에서 만날 수 있는 풍경인데요. 보랏빛 오로라가 커튼처럼 쏟아지는 알래스카와 로키산맥 봉우리 위로 붉은빛이 번지는 캐나다 캔모어에서도 운이 좋으면 오로라를 볼 수 있습니다. 오로라는 구름 없이 어두운 밤에 잘 보여서 도시 불빛을 벗어난 곳에서 기다리는 게 좋은데요. 올겨울 오로라 여행을 꿈꾸고 있다면 저장해 두고 참고해 보세요. 🧳🌌\n\nphoto by Unsplash",
+  "cards": [
+    {
+      "type": "cover",
+      "photo_id": "wdV87i5NT38",
+      "title": "겨울밤 하늘이 춤추는\n오로라 명소 5곳 ..",
+      "photo": "2026-12-14-b_photos/01.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "wdV87i5NT38",
+        "location": "Abisko, Schweden",
+        "page": "https://unsplash.com/photos/aurora-borealis-over-a-snowy-road-and-starry-night-wdV87i5NT38",
+        "author": "David Becker",
+        "author_url": "https://unsplash.com/@beckerworks",
+        "desc": "Aurora borealis over a snowy road and starry night"
+      }
+    },
+    {
+      "type": "item",
+      "photo_id": "pDeagUyN-Pk",
+      "location": "아이슬란드",
+      "name": "키르큐펠",
+      "headline": "폭포와 산 너머로\n번지는 초록빛",
+      "photo": "2026-12-14-b_photos/02.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "pDeagUyN-Pk",
+        "location": "Iceland",
+        "page": "https://unsplash.com/photos/waterfalls-near-mountain-taken-under-green-sky-pDeagUyN-Pk",
+        "author": "Alexander Milo",
+        "author_url": "https://unsplash.com/@lexmilo",
+        "desc": "waterfalls near mountain taken under green sky"
+      }
+    },
+    {
+      "type": "item",
+      "photo_id": "7QXbFzNKr_k",
+      "location": "스웨덴",
+      "name": "아비스코",
+      "headline": "숲속 오두막 위로\n흐르는 오로라",
+      "photo": "2026-12-14-b_photos/03.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "7QXbFzNKr_k",
+        "location": "Abisko, Schweden",
+        "page": "https://unsplash.com/photos/northern-lights-illuminate-a-small-cabin-in-a-snowy-landscape-7QXbFzNKr_k",
+        "author": "David Becker",
+        "author_url": "https://unsplash.com/@beckerworks",
+        "desc": "Northern lights illuminate a small cabin in a snowy landscape"
+      }
+    },
+    {
+      "type": "item",
+      "photo_id": "OW97sLU0cOw",
+      "location": "핀란드",
+      "name": "레비",
+      "headline": "눈 덮인 나무 위로\n스미는 보랏빛",
+      "photo": "2026-12-14-b_photos/04.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "OW97sLU0cOw",
+        "location": "Levi, Kittilä, Finland",
+        "page": "https://unsplash.com/photos/a-green-and-purple-aurora-over-a-snow-covered-forest-OW97sLU0cOw",
+        "author": "Janosch Jost",
+        "author_url": "https://unsplash.com/@janoschphotos",
+        "desc": "A green and purple aurora over a snow covered forest"
+      }
+    },
+    {
+      "type": "item",
+      "photo_id": "lt1m3EXLtqo",
+      "location": "미국",
+      "name": "알래스카",
+      "headline": "보랏빛 커튼처럼\n쏟아지는 오로라",
+      "photo": "2026-12-14-b_photos/05.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "lt1m3EXLtqo",
+        "location": "Alaska, USA",
+        "page": "https://unsplash.com/photos/a-purple-and-green-aurora-bore-in-the-night-sky-lt1m3EXLtqo",
+        "author": "Abhi Verma",
+        "author_url": "https://unsplash.com/@abhiver",
+        "desc": "A purple and green aurora bore in the night sky"
+      }
+    },
+    {
+      "type": "item",
+      "photo_id": "vLf7OUZddSk",
+      "location": "캐나다",
+      "name": "캔모어",
+      "headline": "로키산맥 봉우리 위\n붉게 번진 오로라",
+      "photo": "2026-12-14-b_photos/06.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "vLf7OUZddSk",
+        "location": "Canmore, 알버타 캐나다",
+        "page": "https://unsplash.com/photos/a-purple-and-green-aurora-over-a-mountain-range-vLf7OUZddSk",
+        "author": "Chaewool Kim",
+        "author_url": "https://unsplash.com/@koreandirtbag",
+        "desc": "A purple and green aurora over a mountain range"
+      }
+    },
+    {
+      "type": "outro",
+      "photo_id": "GlJPFBzWdUw",
+      "title": "올겨울 오로라 여행\n저장해두고 꺼내보기 ..",
+      "text": "가고 싶은 곳을 댓글로 알려주세요",
+      "photo": "2026-12-14-b_photos/07.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "GlJPFBzWdUw",
+        "location": "Kiilopää, Sodankylä, Finland",
+        "page": "https://unsplash.com/photos/aurora-borealis-dances-in-the-night-sky-GlJPFBzWdUw",
+        "author": "Alexander Sinn",
+        "author_url": "https://unsplash.com/@swimstaralex",
+        "desc": "Aurora borealis dances in the night sky"
+      }
+    }
+  ]
+}
