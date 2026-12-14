@@ -27,12 +27,13 @@
     {
       "type": "item",
       "overlay": "none",
-      "photo_query": "Borobudur temple",
+      "photo_query": "Borobudur",
       "photo_place": [
         "borobudur",
         "magelang",
         "yogyakarta",
-        "jogja"
+        "jogja",
+        "central java"
       ],
       "photo_missing": true
     }
