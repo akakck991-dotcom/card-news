@@ -11,7 +11,8 @@
       "photo_place": [
         "terelj",
         "Тэрэлж"
-      ]
+      ],
+      "photo_missing": true
     },
     {
       "type": "item",
@@ -20,7 +21,8 @@
       "photo_place": [
         "gobi",
         "Хонгорын элс"
-      ]
+      ],
+      "photo_missing": true
     }
   ],
   "caption": "\n\nphoto by Unsplash"

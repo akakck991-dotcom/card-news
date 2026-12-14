@@ -11,7 +11,8 @@
       "photo_place": [
         "hong kong",
         "香港"
-      ]
+      ],
+      "photo_missing": true
     },
     {
       "type": "item",
@@ -20,7 +21,8 @@
       "photo_place": [
         "lantau",
         "大嶼山"
-      ]
+      ],
+      "photo_missing": true
     }
   ],
   "caption": "\n\nphoto by Unsplash"
