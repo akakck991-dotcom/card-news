@@ -1,0 +1,27 @@
+{
+  "style": "photo",
+  "size": "square",
+  "handle": "",
+  "cards": [
+    {
+      "type": "cover",
+      "overlay": "label",
+      "label": "비자 가이드 · 타지키스탄",
+      "photo_query": "Iskanderkul lake Tajikistan",
+      "photo_place": [
+        "iskanderkul",
+        "Искандаркӯл"
+      ]
+    },
+    {
+      "type": "item",
+      "overlay": "none",
+      "photo_query": "Pamir Highway Tajikistan",
+      "photo_place": [
+        "pamir",
+        "Помир"
+      ]
+    }
+  ],
+  "caption": "\n\nphoto by Unsplash"
+}

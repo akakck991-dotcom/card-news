@@ -1,0 +1,27 @@
+{
+  "style": "photo",
+  "size": "square",
+  "handle": "",
+  "cards": [
+    {
+      "type": "cover",
+      "overlay": "label",
+      "label": "비자 가이드 · 투르크메니스탄",
+      "photo_query": "Darvaza gas crater",
+      "photo_place": [
+        "darvaza",
+        "Derweze"
+      ]
+    },
+    {
+      "type": "item",
+      "overlay": "none",
+      "photo_query": "Ashgabat city",
+      "photo_place": [
+        "ashgabat",
+        "Aşgabat"
+      ]
+    }
+  ],
+  "caption": "\n\nphoto by Unsplash"
+}

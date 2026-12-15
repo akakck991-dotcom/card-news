@@ -1,0 +1,33 @@
+{
+  "style": "photo",
+  "size": "square",
+  "handle": "",
+  "cards": [
+    {
+      "type": "cover",
+      "overlay": "label",
+      "label": "비자 가이드 · 키르기스스탄",
+      "photo_query": "Issyk-Kul lake Kyrgyzstan",
+      "photo_place": [
+        "kyrgyzstan",
+        "кыргызстан",
+        "issyk-kul",
+        "ала-арча",
+        "bishkek"
+      ]
+    },
+    {
+      "type": "item",
+      "overlay": "none",
+      "photo_query": "Ala-Archa national park Kyrgyzstan",
+      "photo_place": [
+        "kyrgyzstan",
+        "кыргызстан",
+        "issyk-kul",
+        "ала-арча",
+        "bishkek"
+      ]
+    }
+  ],
+  "caption": "\n\nphoto by Unsplash"
+}

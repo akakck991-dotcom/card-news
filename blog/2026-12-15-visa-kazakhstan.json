@@ -1,0 +1,33 @@
+{
+  "style": "photo",
+  "size": "square",
+  "handle": "",
+  "cards": [
+    {
+      "type": "cover",
+      "overlay": "label",
+      "label": "비자 가이드 · 카자흐스탄",
+      "photo_query": "Big Almaty Lake Kazakhstan",
+      "photo_place": [
+        "kazakhstan",
+        "қазақстан",
+        "казахстан",
+        "almaty",
+        "charyn"
+      ]
+    },
+    {
+      "type": "item",
+      "overlay": "none",
+      "photo_query": "Charyn Canyon Kazakhstan",
+      "photo_place": [
+        "kazakhstan",
+        "қазақстан",
+        "казахстан",
+        "almaty",
+        "charyn"
+      ]
+    }
+  ],
+  "caption": "\n\nphoto by Unsplash"
+}
