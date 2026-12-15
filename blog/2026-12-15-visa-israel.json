@@ -1,0 +1,35 @@
+{
+  "style": "photo",
+  "size": "square",
+  "handle": "",
+  "cards": [
+    {
+      "type": "cover",
+      "overlay": "label",
+      "label": "비자 가이드 · 이스라엘",
+      "photo_query": "Jerusalem Old City",
+      "photo_place": [
+        "israel",
+        "ישראל",
+        "jerusalem",
+        "ירושלים",
+        "tel aviv",
+        "תל אביב"
+      ]
+    },
+    {
+      "type": "item",
+      "overlay": "none",
+      "photo_query": "Tel Aviv beach",
+      "photo_place": [
+        "israel",
+        "ישראל",
+        "jerusalem",
+        "ירושלים",
+        "tel aviv",
+        "תל אביב"
+      ]
+    }
+  ],
+  "caption": "\n\nphoto by Unsplash"
+}

@@ -1,0 +1,37 @@
+{
+  "style": "photo",
+  "size": "square",
+  "handle": "",
+  "cards": [
+    {
+      "type": "cover",
+      "overlay": "label",
+      "label": "비자 가이드 · 요르단",
+      "photo_query": "Petra Treasury Jordan",
+      "photo_place": [
+        "jordan",
+        "الأردن",
+        "petra",
+        "wadi rum",
+        "amman",
+        "ma'an",
+        "aqaba"
+      ]
+    },
+    {
+      "type": "item",
+      "overlay": "none",
+      "photo_query": "Wadi Rum desert",
+      "photo_place": [
+        "jordan",
+        "الأردن",
+        "petra",
+        "wadi rum",
+        "amman",
+        "ma'an",
+        "aqaba"
+      ]
+    }
+  ],
+  "caption": "\n\nphoto by Unsplash"
+}
