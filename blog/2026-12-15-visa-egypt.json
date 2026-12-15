@@ -1,0 +1,35 @@
+{
+  "style": "photo",
+  "size": "square",
+  "handle": "",
+  "cards": [
+    {
+      "type": "cover",
+      "overlay": "label",
+      "label": "비자 가이드 · 이집트",
+      "photo_query": "Pyramids of Giza Egypt",
+      "photo_place": [
+        "egypt",
+        "مصر",
+        "giza",
+        "cairo",
+        "luxor",
+        "aswan"
+      ]
+    },
+    {
+      "type": "item",
+      "overlay": "none",
+      "photo_query": "Luxor Karnak Temple Egypt",
+      "photo_place": [
+        "egypt",
+        "مصر",
+        "giza",
+        "cairo",
+        "luxor",
+        "aswan"
+      ]
+    }
+  ],
+  "caption": "\n\nphoto by Unsplash"
+}

@@ -1,0 +1,37 @@
+{
+  "style": "photo",
+  "size": "square",
+  "handle": "",
+  "cards": [
+    {
+      "type": "cover",
+      "overlay": "label",
+      "label": "비자 가이드 · 튀르키예",
+      "photo_query": "Cappadocia hot air balloons Turkey",
+      "photo_place": [
+        "turkey",
+        "türkiye",
+        "turkiye",
+        "istanbul",
+        "cappadocia",
+        "kapadokya",
+        "göreme"
+      ]
+    },
+    {
+      "type": "item",
+      "overlay": "none",
+      "photo_query": "Hagia Sophia Istanbul",
+      "photo_place": [
+        "turkey",
+        "türkiye",
+        "turkiye",
+        "istanbul",
+        "cappadocia",
+        "kapadokya",
+        "göreme"
+      ]
+    }
+  ],
+  "caption": "\n\nphoto by Unsplash"
+}
