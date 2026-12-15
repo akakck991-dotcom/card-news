@@ -1,0 +1,21 @@
+{
+  "style": "photo",
+  "size": "square",
+  "handle": "",
+  "cards": [
+    {
+      "type": "cover",
+      "overlay": "label",
+      "label": "비자 가이드 · 우즈베키스탄",
+      "photo_query": "Registan Samarkand",
+      "photo_place": ["uzbekistan", "o'zbekiston", "samarkand", "samarqand", "registan"]
+    },
+    {
+      "type": "item",
+      "overlay": "none",
+      "photo_query": "Khiva Itchan Kala",
+      "photo_place": ["uzbekistan", "o'zbekiston", "khiva", "xiva", "itchan kala"]
+    }
+  ],
+  "caption": "\n\nphoto by Unsplash"
+}
