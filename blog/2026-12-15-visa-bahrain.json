@@ -1,0 +1,31 @@
+{
+  "style": "photo",
+  "size": "square",
+  "handle": "",
+  "cards": [
+    {
+      "type": "cover",
+      "overlay": "label",
+      "label": "비자 가이드 · 바레인",
+      "photo_query": "Bahrain Fort Qal at al Bahrain",
+      "photo_place": [
+        "bahrain",
+        "البحرين",
+        "manama",
+        "المنامة"
+      ]
+    },
+    {
+      "type": "item",
+      "overlay": "none",
+      "photo_query": "Bab Al Bahrain Manama",
+      "photo_place": [
+        "bahrain",
+        "البحرين",
+        "manama",
+        "المنامة"
+      ]
+    }
+  ],
+  "caption": "\n\nphoto by Unsplash"
+}

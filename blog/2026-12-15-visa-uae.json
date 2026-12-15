@@ -1,0 +1,37 @@
+{
+  "style": "photo",
+  "size": "square",
+  "handle": "",
+  "cards": [
+    {
+      "type": "cover",
+      "overlay": "label",
+      "label": "비자 가이드 · 아랍에미리트",
+      "photo_query": "Sheikh Zayed Grand Mosque Abu Dhabi",
+      "photo_place": [
+        "united arab emirates",
+        "uae",
+        "الإمارات",
+        "abu dhabi",
+        "dubai",
+        "أبوظبي",
+        "دبي"
+      ]
+    },
+    {
+      "type": "item",
+      "overlay": "none",
+      "photo_query": "Dubai Creek Al Fahidi",
+      "photo_place": [
+        "united arab emirates",
+        "uae",
+        "الإمارات",
+        "abu dhabi",
+        "dubai",
+        "أبوظبي",
+        "دبي"
+      ]
+    }
+  ],
+  "caption": "\n\nphoto by Unsplash"
+}

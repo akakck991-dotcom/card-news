@@ -1,0 +1,31 @@
+{
+  "style": "photo",
+  "size": "square",
+  "handle": "",
+  "cards": [
+    {
+      "type": "cover",
+      "overlay": "label",
+      "label": "비자 가이드 · 카타르",
+      "photo_query": "Museum of Islamic Art Doha",
+      "photo_place": [
+        "qatar",
+        "قطر",
+        "doha",
+        "الدوحة"
+      ]
+    },
+    {
+      "type": "item",
+      "overlay": "none",
+      "photo_query": "Souq Waqif Doha",
+      "photo_place": [
+        "qatar",
+        "قطر",
+        "doha",
+        "الدوحة"
+      ]
+    }
+  ],
+  "caption": "\n\nphoto by Unsplash"
+}
