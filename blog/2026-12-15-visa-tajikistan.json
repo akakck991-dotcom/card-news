@@ -9,18 +9,46 @@
       "label": "비자 가이드 · 타지키스탄",
       "photo_query": "Iskanderkul lake Tajikistan",
       "photo_place": [
-        "iskanderkul",
-        "Искандаркӯл"
-      ]
+        "tajikistan",
+        "таджикистан",
+        "тоҷикистон",
+        "dushanbe",
+        "pamir",
+        "iskanderkul"
+      ],
+      "photo": "2026-12-15-visa-tajikistan_photos/01.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "kmPiFIkqGPA",
+        "location": "Iskanderkul, Tajikistan",
+        "page": "https://unsplash.com/photos/a-river-running-through-a-valley-surrounded-by-mountains-kmPiFIkqGPA",
+        "author": "Dilshod Hojiboev",
+        "author_url": "https://unsplash.com/@d1lsh0d",
+        "desc": "A river running through a valley surrounded by mountains"
+      }
     },
     {
       "type": "item",
       "overlay": "none",
       "photo_query": "Pamir Highway Tajikistan",
       "photo_place": [
+        "tajikistan",
+        "таджикистан",
+        "тоҷикистон",
+        "dushanbe",
         "pamir",
-        "Помир"
-      ]
+        "iskanderkul"
+      ],
+      "photo": "2026-12-15-visa-tajikistan_photos/02.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "lywaqpgB9sg",
+        "location": "Tajikistan, Tajikistan",
+        "page": "https://unsplash.com/photos/brown-and-white-mountain-under-blue-sky-during-daytime-lywaqpgB9sg",
+        "author": "EJ Wolfson",
+        "author_url": "https://unsplash.com/@ejwolfson",
+        "desc": "brown and white mountain under blue sky during daytime"
+      }
     }
   ],
   "caption": "\n\nphoto by Unsplash"

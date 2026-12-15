@@ -9,18 +9,46 @@
       "label": "비자 가이드 · 투르크메니스탄",
       "photo_query": "Darvaza gas crater",
       "photo_place": [
+        "turkmenistan",
+        "туркменистан",
+        "türkmenistan",
+        "ashgabat",
         "darvaza",
-        "Derweze"
-      ]
+        "ahal"
+      ],
+      "photo": "2026-12-15-visa-turkmenistan_photos/01.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "eiwVOa9zb10",
+        "location": "Turkmenistan",
+        "page": "https://unsplash.com/photos/photography-of-people-near-cave-at-night-time-eiwVOa9zb10",
+        "author": "Ybrayym Esenov",
+        "author_url": "https://unsplash.com/@ibrhyme",
+        "desc": "photography of people near cave at night time"
+      }
     },
     {
       "type": "item",
       "overlay": "none",
       "photo_query": "Ashgabat city",
       "photo_place": [
+        "turkmenistan",
+        "туркменистан",
+        "türkmenistan",
         "ashgabat",
-        "Aşgabat"
-      ]
+        "darvaza",
+        "ahal"
+      ],
+      "photo": "2026-12-15-visa-turkmenistan_photos/02.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "jUoz_IPINaM",
+        "location": "Ashgabat, Turkmenistan",
+        "page": "https://unsplash.com/photos/sprawling-city-skyline-with-many-apartment-buildings-jUoz_IPINaM",
+        "author": "Nikolai Kolosov",
+        "author_url": "https://unsplash.com/@nikolaikolosov",
+        "desc": "Sprawling city skyline with many apartment buildings"
+      }
     }
   ],
   "caption": "\n\nphoto by Unsplash"
