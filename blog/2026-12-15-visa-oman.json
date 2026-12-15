@@ -1,0 +1,32 @@
+{
+  "style": "photo",
+  "size": "square",
+  "handle": "",
+  "cards": [
+    {
+      "type": "cover",
+      "overlay": "label",
+      "label": "비자 가이드 · 오만",
+      "photo_query": "Sultan Qaboos Grand Mosque Muscat",
+      "photo_place": [
+        "oman",
+        "عمان",
+        "muscat",
+        "مسقط"
+      ]
+    },
+    {
+      "type": "item",
+      "overlay": "none",
+      "photo_query": "Wahiba Sands Oman desert",
+      "photo_place": [
+        "oman",
+        "عمان",
+        "wahiba",
+        "sharqiya",
+        "الشرقية"
+      ]
+    }
+  ],
+  "caption": "\n\nphoto by Unsplash"
+}

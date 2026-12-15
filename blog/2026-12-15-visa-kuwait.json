@@ -1,0 +1,29 @@
+{
+  "style": "photo",
+  "size": "square",
+  "handle": "",
+  "cards": [
+    {
+      "type": "cover",
+      "overlay": "label",
+      "label": "비자 가이드 · 쿠웨이트",
+      "photo_query": "Kuwait Towers",
+      "photo_place": [
+        "kuwait",
+        "الكويت",
+        "kuwait city"
+      ]
+    },
+    {
+      "type": "item",
+      "overlay": "none",
+      "photo_query": "Kuwait City skyline Liberation Tower",
+      "photo_place": [
+        "kuwait",
+        "الكويت",
+        "kuwait city"
+      ]
+    }
+  ],
+  "caption": "\n\nphoto by Unsplash"
+}

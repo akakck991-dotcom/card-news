@@ -1,0 +1,32 @@
+{
+  "style": "photo",
+  "size": "square",
+  "handle": "",
+  "cards": [
+    {
+      "type": "cover",
+      "overlay": "label",
+      "label": "비자 가이드 · 사우디아라비아",
+      "photo_query": "Hegra AlUla Saudi Arabia",
+      "photo_place": [
+        "saudi arabia",
+        "السعودية",
+        "alula",
+        "hegra",
+        "العلا"
+      ]
+    },
+    {
+      "type": "item",
+      "overlay": "none",
+      "photo_query": "Riyadh skyline Kingdom Centre",
+      "photo_place": [
+        "saudi arabia",
+        "السعودية",
+        "riyadh",
+        "الرياض"
+      ]
+    }
+  ],
+  "caption": "\n\nphoto by Unsplash"
+}
