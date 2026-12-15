@@ -1,0 +1,126 @@
+{
+  "style": "photo",
+  "layout": "trend",
+  "handle": "@world_traveler_._",
+  "comment": "지금 바로 팔로우하고 매일 여행정보를 받아보세요",
+  "comment_reply": "@world_traveler_._ #월드트래블러 #해외여행 #스키여행 #니세코 #휘슬러",
+  "caption": "이번 겨울 스키 여행을 계획 중이라면 눈여겨볼 해외 스키 여행지 5곳을 모았습니다. 요테이산을 바라보며 파우더 스노를 즐기는 일본 니세코부터 곤돌라를 타고 설산을 오르는 캐나다 휘슬러, 몽블랑 아래 자리한 프랑스 샤모니까지 스키어라면 한 번쯤 꿈꾸는 곳들인데요. 동계올림픽을 두 번 연 스위스 생모리츠와 2026 동계올림픽 개최지였던 이탈리아 코르티나담페초는 슬로프 밖 마을 풍경도 아름다운 곳입니다. 리조트마다 시즌과 리프트 운영 기간이 다르니 공식 사이트에서 미리 확인하는 것이 좋은데요. 올겨울 스키 여행을 떠난다면 저장해 두고 참고해 보세요. 🧳⛷️\n\nphoto by Unsplash",
+  "cards": [
+    {
+      "type": "cover",
+      "photo_id": "YvUT4BtBbn8",
+      "title": "올겨울 한 번쯤\n떠나보고 싶은 스키 여행지 ..",
+      "photo": "2026-12-15-b_photos/01.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "YvUT4BtBbn8",
+        "location": "Blackcomb Mountain, Canada",
+        "page": "https://unsplash.com/photos/aerial-photography-of-person-skiing-on-snow-mountain-YvUT4BtBbn8",
+        "author": "Nic Y-C",
+        "author_url": "https://unsplash.com/@themcny",
+        "desc": "aerial photography of person skiing on snow mountain\\"
+      }
+    },
+    {
+      "type": "item",
+      "photo_id": "HfRi_D2fVDs",
+      "location": "일본",
+      "name": "니세코",
+      "headline": "요테이산을 바라보며\n타는 파우더 스노",
+      "photo": "2026-12-15-b_photos/02.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "HfRi_D2fVDs",
+        "location": "Grand HIRAFU, 倶知安町, 虻田郡, 日本",
+        "page": "https://unsplash.com/photos/a-snow-covered-mountain-under-a-blue-sky-HfRi_D2fVDs",
+        "author": "Luis Reid",
+        "author_url": "https://unsplash.com/@ljreid",
+        "desc": "a snow covered mountain under a blue sky"
+      }
+    },
+    {
+      "type": "item",
+      "photo_id": "zDlr_XsXymo",
+      "location": "캐나다",
+      "name": "휘슬러",
+      "headline": "구름 사이를 지나는\n곤돌라와 설산",
+      "photo": "2026-12-15-b_photos/03.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "zDlr_XsXymo",
+        "location": "Whistler, BC, Canada",
+        "page": "https://unsplash.com/photos/a-gondola-in-the-middle-of-a-snowy-mountain-zDlr_XsXymo",
+        "author": "Kyle Thacker",
+        "author_url": "https://unsplash.com/@kylethacker",
+        "desc": "a gondola in the middle of a snowy mountain"
+      }
+    },
+    {
+      "type": "item",
+      "photo_id": "iSd5OBIqw5k",
+      "location": "프랑스",
+      "name": "샤모니",
+      "headline": "몽블랑 아래\n끝없이 이어진 설산 능선",
+      "photo": "2026-12-15-b_photos/04.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "iSd5OBIqw5k",
+        "location": "French Alps, Chamonix, France",
+        "page": "https://unsplash.com/photos/a-group-of-people-standing-on-top-of-a-snow-covered-mountain-iSd5OBIqw5k",
+        "author": "Hongbin",
+        "author_url": "https://unsplash.com/@hbsun2013",
+        "desc": "A group of people standing on top of a snow covered mountain"
+      }
+    },
+    {
+      "type": "item",
+      "photo_id": "cZi0MJksDlk",
+      "location": "스위스",
+      "name": "생모리츠",
+      "headline": "호숫가 마을에서\n즐기는 알프스 스키",
+      "photo": "2026-12-15-b_photos/05.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "cZi0MJksDlk",
+        "location": "St. Moritz, St. Moritz, Switzerland",
+        "page": "https://unsplash.com/photos/green-pine-tree-near-snow-covered-mountain-during-daytime-cZi0MJksDlk",
+        "author": "Syra Mettier",
+        "author_url": "https://unsplash.com/@mettier",
+        "desc": "green pine tree near snow covered mountain during daytime"
+      }
+    },
+    {
+      "type": "item",
+      "photo_id": "IDrV7viyp6w",
+      "location": "이탈리아",
+      "name": "코르티나담페초",
+      "headline": "돌로미티 봉우리가\n감싸는 산악 마을",
+      "photo": "2026-12-15-b_photos/06.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "IDrV7viyp6w",
+        "location": "Cortina d'Ampezzo, Province of Belluno, Italy",
+        "page": "https://unsplash.com/photos/snowy-mountains-rise-behind-a-quaint-village-IDrV7viyp6w",
+        "author": "Mattia Revelant",
+        "author_url": "https://unsplash.com/@vez02",
+        "desc": "Snowy mountains rise behind a quaint village"
+      }
+    },
+    {
+      "type": "outro",
+      "photo_id": "kySFn9H0ioc",
+      "title": "올겨울 스키 여행지\n저장해두고 꺼내보기 ..",
+      "text": "가고 싶은 곳을 댓글로 알려주세요",
+      "photo": "2026-12-15-b_photos/07.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "kySFn9H0ioc",
+        "location": "Chamonix, France",
+        "page": "https://unsplash.com/photos/a-building-with-a-mountain-in-the-background-kySFn9H0ioc",
+        "author": "Meizhi Lang",
+        "author_url": "https://unsplash.com/@meizhilang",
+        "desc": "a building with a mountain in the background"
+      }
+    }
+  ]
+}
