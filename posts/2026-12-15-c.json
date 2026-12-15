@@ -1,0 +1,126 @@
+{
+  "style": "photo",
+  "layout": "trend",
+  "handle": "@world_traveler_._",
+  "comment": "지금 바로 팔로우하고 매일 여행정보를 받아보세요",
+  "comment_reply": "@world_traveler_._ #월드트래블러 #해외여행 #기차여행 #유럽여행 #뉴욕여행",
+  "caption": "기차를 타지 않아도 들러볼 만한 세계의 아름다운 기차역 5곳을 모았습니다. 철도의 대성당이라 불리는 벨기에 안트베르펜 중앙역부터 별자리 천장과 황금 시계로 유명한 뉴욕 그랜드 센트럴 터미널, 유로스타가 드나드는 거대한 유리 지붕의 런던 세인트 판크라스역까지 역 자체가 명소가 된 곳들인데요. 유네스코 세계유산으로 지정된 인도 뭄바이의 차트라파티 시바지 마하라지 터미너스와 산티아고 칼라트라바가 설계한 벨기에 리에주 기유맹역도 건축을 좋아한다면 꼭 볼 만한 곳입니다. 대부분 운영 중인 역이라 출퇴근 시간을 피하면 더 여유롭게 둘러볼 수 있는데요. 다음 여행에서 들러보고 싶은 역이 있다면 저장해 두고 참고해 보세요. 🧳🚉\n\nphoto by Unsplash",
+  "cards": [
+    {
+      "type": "cover",
+      "photo_id": "9FBzWmbfvEU",
+      "title": "기차를 안 타도\n가보고 싶은 기차역 5곳 ..",
+      "photo": "2026-12-15-c_photos/01.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "9FBzWmbfvEU",
+        "location": "Centraal Station Antwerpen, Koningin Astridplein, Antwerp, Belgium",
+        "page": "https://unsplash.com/photos/a-large-ornate-building-with-a-clock-9FBzWmbfvEU",
+        "author": "Manu",
+        "author_url": "https://unsplash.com/@r_manu",
+        "desc": "a large ornate building with a clock"
+      }
+    },
+    {
+      "type": "item",
+      "photo_id": "MdfUtJuoX-Q",
+      "location": "벨기에",
+      "name": "안트베르펜 중앙역",
+      "headline": "철도의 대성당이라\n불리는 기차역",
+      "photo": "2026-12-15-c_photos/02.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "MdfUtJuoX-Q",
+        "location": "Antwerpen-Centraal, Koningin Astridplein, Antwerp, Belgium",
+        "page": "https://unsplash.com/photos/a-statue-in-front-of-a-building-MdfUtJuoX-Q",
+        "author": "Patrick Robert Doyle",
+        "author_url": "https://unsplash.com/@teapowered",
+        "desc": "a statue in front of a building"
+      }
+    },
+    {
+      "type": "item",
+      "photo_id": "Ug8Bo17PHhw",
+      "location": "미국",
+      "name": "그랜드 센트럴 터미널",
+      "headline": "별자리 천장 아래\n펼쳐진 대합실",
+      "photo": "2026-12-15-c_photos/03.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "Ug8Bo17PHhw",
+        "location": null,
+        "page": "https://unsplash.com/photos/brown-concrete-building-with-blue-glass-windows-Ug8Bo17PHhw",
+        "author": "Yucel M",
+        "author_url": "https://unsplash.com/@ymoran",
+        "desc": "brown concrete building with blue glass windows"
+      }
+    },
+    {
+      "type": "item",
+      "photo_id": "-VfY8VQUFrs",
+      "location": "영국",
+      "name": "세인트 판크라스역",
+      "headline": "유로스타가 드나드는\n거대한 유리 지붕",
+      "photo": "2026-12-15-c_photos/04.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "-VfY8VQUFrs",
+        "location": "St Pancras International, Euston Road, London, UK",
+        "page": "https://unsplash.com/photos/a-large-glass-ceiling-with-many-windows--VfY8VQUFrs",
+        "author": "Percy Smith",
+        "author_url": "https://unsplash.com/@percysmith",
+        "desc": "a large glass ceiling with many windows"
+      }
+    },
+    {
+      "type": "item",
+      "photo_id": "fUpkmwItdUk",
+      "location": "인도",
+      "name": "차트라파티 시바지 마하라지 터미너스",
+      "headline": "세계유산으로 지정된\n고딕 양식 기차역",
+      "photo": "2026-12-15-c_photos/05.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "fUpkmwItdUk",
+        "location": "Mumbai, Maharashtra, India",
+        "page": "https://unsplash.com/photos/a-large-building-with-a-clock-on-the-front-of-it-fUpkmwItdUk",
+        "author": "Aayudh Bhattacharya",
+        "author_url": "https://unsplash.com/@aayudh",
+        "desc": "a large building with a clock on the front of it"
+      }
+    },
+    {
+      "type": "item",
+      "photo_id": "0PK8gx9ZQIM",
+      "location": "벨기에",
+      "name": "리에주 기유맹역",
+      "headline": "하얀 곡선 지붕이\n물결치는 기차역",
+      "photo": "2026-12-15-c_photos/06.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "0PK8gx9ZQIM",
+        "location": null,
+        "page": "https://unsplash.com/photos/modern-architectural-design-with-curved-white-roof-0PK8gx9ZQIM",
+        "author": "Ingrid Martinussen",
+        "author_url": "https://unsplash.com/@ingridmartinussen",
+        "desc": "Modern architectural design with curved white roof"
+      }
+    },
+    {
+      "type": "outro",
+      "photo_id": "sm5Puo5h69U",
+      "title": "가보고 싶은 기차역\n저장해두고 꺼내보기 ..",
+      "text": "가고 싶은 곳을 댓글로 알려주세요",
+      "photo": "2026-12-15-c_photos/07.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "sm5Puo5h69U",
+        "location": "Grand Central Station, New York, United States",
+        "page": "https://unsplash.com/photos/gold-framed-clock-at-345-display-sm5Puo5h69U",
+        "author": "Mateus Maia",
+        "author_url": "https://unsplash.com/@mateusmaia",
+        "desc": "gold framed clock at 3:45 display"
+      }
+    }
+  ]
+}
