@@ -168,19 +168,19 @@ function trendBand(c, page, total) {
 <div class="rt">${br(r.routes)}</div>
 <div class="pr"><span class="old">${esc(c.label_before)} ${esc(r.before)}</span><span class="ar">→</span><span class="nl">${esc(c.label_after)}</span><span class="new">${esc(r.after)}</span></div>
 <div class="df">${esc(r.diff)}</div></div>`).join('');
-  return `${TREND_CSS}<style>body{background:#0e1726}.bg,.sh{display:none}
-.bd{position:absolute;left:76px;right:76px;top:84px;bottom:84px;display:flex;flex-direction:column}
-.bd .top{display:flex;justify-content:space-between;font-size:28px;font-weight:600;opacity:.7;margin-bottom:24px}
-.blk{flex:1;display:flex;flex-direction:column;justify-content:center;border-top:2px solid rgba(255,255,255,.16);padding:30px 0}
-.rg{font-size:30px;font-weight:600;color:#9fb6d9}
-.rg b{font-size:60px;font-weight:800;color:#fff;letter-spacing:-1.5px;margin-left:10px}
-.rt{margin-top:18px;font-size:27px;font-weight:500;line-height:1.55;opacity:.82}
-.pr{margin-top:28px;display:flex;align-items:baseline;gap:16px}
-.old{font-size:34px;font-weight:600;opacity:.55;text-decoration:line-through}
-.ar{font-size:34px;opacity:.6}
-.nl{font-size:34px;font-weight:600;opacity:.85;margin-left:6px}
-.new{font-size:76px;font-weight:800;letter-spacing:-2px;color:#ffd66b}
-.df{margin-top:6px;font-size:32px;font-weight:700;color:#8fe3b0}
+  return `${TREND_CSS}<style>body{background:#eef2f8;color:#13263d}.bg,.sh{display:none}
+.bd{position:absolute;left:64px;right:64px;top:72px;bottom:72px;display:flex;flex-direction:column;gap:28px}
+.bd .top{display:flex;justify-content:space-between;font-size:28px;font-weight:700;color:#5b6b7f}
+.blk{flex:1;display:flex;flex-direction:column;justify-content:center;background:#fff;border-radius:36px;padding:40px 48px;box-shadow:0 6px 24px rgba(19,38,61,.08)}
+.rg{font-size:30px;font-weight:700;color:#2f6fdc}
+.rg b{font-size:64px;font-weight:800;color:#13263d;letter-spacing:-1.5px;margin-left:12px}
+.rt{margin-top:18px;font-size:30px;font-weight:500;line-height:1.55;color:#3d4c60}
+.pr{margin-top:30px;display:flex;align-items:baseline;gap:16px}
+.old{font-size:34px;font-weight:600;color:#9aa6b5;text-decoration:line-through}
+.ar{font-size:34px;color:#9aa6b5}
+.nl{font-size:36px;font-weight:700;color:#13263d;margin-left:6px}
+.new{font-size:80px;font-weight:900;letter-spacing:-2px;color:#2f6fdc}
+.df{margin-top:8px;font-size:34px;font-weight:800;color:#e0453a}
 </style><div class="bd"><div class="top"><span>World Traveler</span><span>${page} / ${total - 2}</span></div>${rows}</div>`;
 }
 
