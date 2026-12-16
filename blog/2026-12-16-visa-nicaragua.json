@@ -1,0 +1,35 @@
+{
+  "style": "photo",
+  "size": "square",
+  "handle": "",
+  "cards": [
+    {
+      "type": "cover",
+      "overlay": "label",
+      "label": "비자 가이드 · 니카라과",
+      "photo_query": "Granada Nicaragua colonial cathedral",
+      "photo_place": [
+        "nicaragua",
+        "granada",
+        "ometepe",
+        "leon",
+        "león",
+        "isla de ometepe"
+      ]
+    },
+    {
+      "type": "item",
+      "overlay": "none",
+      "photo_query": "Ometepe island volcano Nicaragua",
+      "photo_place": [
+        "nicaragua",
+        "granada",
+        "ometepe",
+        "leon",
+        "león",
+        "isla de ometepe"
+      ]
+    }
+  ],
+  "caption": "\n\nphoto by Unsplash"
+}

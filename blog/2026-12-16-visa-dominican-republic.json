@@ -1,0 +1,33 @@
+{
+  "style": "photo",
+  "size": "square",
+  "handle": "",
+  "cards": [
+    {
+      "type": "cover",
+      "overlay": "label",
+      "label": "비자 가이드 · 도미니카공화국",
+      "photo_query": "Zona Colonial Santo Domingo",
+      "photo_place": [
+        "dominican republic",
+        "república dominicana",
+        "santo domingo",
+        "punta cana",
+        "zona colonial"
+      ]
+    },
+    {
+      "type": "item",
+      "overlay": "none",
+      "photo_query": "Punta Cana beach palm trees",
+      "photo_place": [
+        "dominican republic",
+        "república dominicana",
+        "santo domingo",
+        "punta cana",
+        "zona colonial"
+      ]
+    }
+  ],
+  "caption": "\n\nphoto by Unsplash"
+}

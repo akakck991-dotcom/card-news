@@ -1,0 +1,33 @@
+{
+  "style": "photo",
+  "size": "square",
+  "handle": "",
+  "cards": [
+    {
+      "type": "cover",
+      "overlay": "label",
+      "label": "비자 가이드 · 자메이카",
+      "photo_query": "Dunn's River Falls Ocho Rios",
+      "photo_place": [
+        "jamaica",
+        "ocho rios",
+        "negril",
+        "montego bay",
+        "kingston"
+      ]
+    },
+    {
+      "type": "item",
+      "overlay": "none",
+      "photo_query": "Negril Seven Mile Beach Jamaica",
+      "photo_place": [
+        "jamaica",
+        "ocho rios",
+        "negril",
+        "montego bay",
+        "kingston"
+      ]
+    }
+  ],
+  "caption": "\n\nphoto by Unsplash"
+}

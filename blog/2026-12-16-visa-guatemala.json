@@ -1,0 +1,35 @@
+{
+  "style": "photo",
+  "size": "square",
+  "handle": "",
+  "cards": [
+    {
+      "type": "cover",
+      "overlay": "label",
+      "label": "비자 가이드 · 과테말라",
+      "photo_query": "Tikal Temple Guatemala",
+      "photo_place": [
+        "guatemala",
+        "tikal",
+        "petén",
+        "antigua guatemala",
+        "sacatepéquez",
+        "atitlan"
+      ]
+    },
+    {
+      "type": "item",
+      "overlay": "none",
+      "photo_query": "Antigua Guatemala Santa Catalina Arch",
+      "photo_place": [
+        "guatemala",
+        "tikal",
+        "petén",
+        "antigua guatemala",
+        "sacatepéquez",
+        "atitlan"
+      ]
+    }
+  ],
+  "caption": "\n\nphoto by Unsplash"
+}

@@ -1,0 +1,35 @@
+{
+  "style": "photo",
+  "size": "square",
+  "handle": "",
+  "cards": [
+    {
+      "type": "cover",
+      "overlay": "label",
+      "label": "비자 가이드 · 파나마",
+      "photo_query": "Panama Canal Miraflores Locks",
+      "photo_place": [
+        "panama",
+        "panamá",
+        "panama city",
+        "ciudad de panamá",
+        "casco viejo",
+        "miraflores"
+      ]
+    },
+    {
+      "type": "item",
+      "overlay": "none",
+      "photo_query": "Casco Viejo Panama City",
+      "photo_place": [
+        "panama",
+        "panamá",
+        "panama city",
+        "ciudad de panamá",
+        "casco viejo",
+        "miraflores"
+      ]
+    }
+  ],
+  "caption": "\n\nphoto by Unsplash"
+}

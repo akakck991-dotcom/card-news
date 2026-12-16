@@ -1,0 +1,33 @@
+{
+  "style": "photo",
+  "size": "square",
+  "handle": "",
+  "cards": [
+    {
+      "type": "cover",
+      "overlay": "label",
+      "label": "비자 가이드 · 엘살바도르",
+      "photo_query": "Santa Ana volcano El Salvador",
+      "photo_place": [
+        "el salvador",
+        "santa ana",
+        "suchitoto",
+        "cerro verde",
+        "san salvador"
+      ]
+    },
+    {
+      "type": "item",
+      "overlay": "none",
+      "photo_query": "Suchitoto El Salvador colonial street",
+      "photo_place": [
+        "el salvador",
+        "santa ana",
+        "suchitoto",
+        "cerro verde",
+        "san salvador"
+      ]
+    }
+  ],
+  "caption": "\n\nphoto by Unsplash"
+}

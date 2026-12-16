@@ -1,0 +1,39 @@
+{
+  "style": "photo",
+  "size": "square",
+  "handle": "",
+  "cards": [
+    {
+      "type": "cover",
+      "overlay": "label",
+      "label": "비자 가이드 · 온두라스",
+      "photo_query": "Copan Ruinas Maya ruins",
+      "photo_place": [
+        "honduras",
+        "copan",
+        "copán",
+        "copan ruinas",
+        "roatan",
+        "roatán",
+        "bay islands",
+        "islas de la bahia"
+      ]
+    },
+    {
+      "type": "item",
+      "overlay": "none",
+      "photo_query": "Roatan Honduras beach",
+      "photo_place": [
+        "honduras",
+        "copan",
+        "copán",
+        "copan ruinas",
+        "roatan",
+        "roatán",
+        "bay islands",
+        "islas de la bahia"
+      ]
+    }
+  ],
+  "caption": "\n\nphoto by Unsplash"
+}

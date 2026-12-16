@@ -1,0 +1,35 @@
+{
+  "style": "photo",
+  "size": "square",
+  "handle": "",
+  "cards": [
+    {
+      "type": "cover",
+      "overlay": "label",
+      "label": "비자 가이드 · 벨리즈",
+      "photo_query": "Great Blue Hole Belize",
+      "photo_place": [
+        "belize",
+        "blue hole",
+        "lighthouse reef",
+        "caye caulker",
+        "ambergris caye",
+        "san pedro"
+      ]
+    },
+    {
+      "type": "item",
+      "overlay": "none",
+      "photo_query": "Caye Caulker Belize",
+      "photo_place": [
+        "belize",
+        "blue hole",
+        "lighthouse reef",
+        "caye caulker",
+        "ambergris caye",
+        "san pedro"
+      ]
+    }
+  ],
+  "caption": "\n\nphoto by Unsplash"
+}

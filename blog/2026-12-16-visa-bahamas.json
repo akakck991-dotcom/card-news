@@ -1,0 +1,33 @@
+{
+  "style": "photo",
+  "size": "square",
+  "handle": "",
+  "cards": [
+    {
+      "type": "cover",
+      "overlay": "label",
+      "label": "비자 가이드 · 바하마",
+      "photo_query": "Nassau Bahamas harbour colorful buildings",
+      "photo_place": [
+        "bahamas",
+        "nassau",
+        "exuma",
+        "eleuthera",
+        "paradise island"
+      ]
+    },
+    {
+      "type": "item",
+      "overlay": "none",
+      "photo_query": "Exuma Bahamas turquoise water",
+      "photo_place": [
+        "bahamas",
+        "nassau",
+        "exuma",
+        "eleuthera",
+        "paradise island"
+      ]
+    }
+  ],
+  "caption": "\n\nphoto by Unsplash"
+}

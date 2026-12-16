@@ -1,0 +1,35 @@
+{
+  "style": "photo",
+  "size": "square",
+  "handle": "",
+  "cards": [
+    {
+      "type": "cover",
+      "overlay": "label",
+      "label": "비자 가이드 · 코스타리카",
+      "photo_query": "Arenal Volcano Costa Rica",
+      "photo_place": [
+        "costa rica",
+        "arenal",
+        "la fortuna",
+        "manuel antonio",
+        "quepos",
+        "puntarenas"
+      ]
+    },
+    {
+      "type": "item",
+      "overlay": "none",
+      "photo_query": "Manuel Antonio beach Costa Rica",
+      "photo_place": [
+        "costa rica",
+        "arenal",
+        "la fortuna",
+        "manuel antonio",
+        "quepos",
+        "puntarenas"
+      ]
+    }
+  ],
+  "caption": "\n\nphoto by Unsplash"
+}

@@ -1,0 +1,31 @@
+{
+  "style": "photo",
+  "size": "square",
+  "handle": "",
+  "cards": [
+    {
+      "type": "cover",
+      "overlay": "label",
+      "label": "비자 가이드 · 푸에르토리코",
+      "photo_query": "Old San Juan colorful street",
+      "photo_place": [
+        "puerto rico",
+        "san juan",
+        "old san juan",
+        "viejo san juan"
+      ]
+    },
+    {
+      "type": "item",
+      "overlay": "none",
+      "photo_query": "Castillo San Felipe del Morro San Juan",
+      "photo_place": [
+        "puerto rico",
+        "san juan",
+        "old san juan",
+        "viejo san juan"
+      ]
+    }
+  ],
+  "caption": "\n\nphoto by Unsplash"
+}
