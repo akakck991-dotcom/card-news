@@ -5,7 +5,7 @@
   "cards": [
     {
       "type": "cover",
-      "overlay": "label",
+      "overlay": "title",
       "label": "비자 가이드 · 카타르",
       "photo_query": "Museum of Islamic Art Doha",
       "photo_place": [
@@ -23,7 +23,11 @@
         "author": "Hongbin",
         "author_url": "https://unsplash.com/@hbsun2013",
         "desc": "Traditional dhow boats on the water near the Museum of Islamic Art in Doha"
-      }
+      },
+      "kicker": "중동 여행 준비",
+      "title": "카타르 *도착비자*\n건강보험 정리",
+      "badge": "2026년 12월 기준",
+      "title_size": 92
     },
     {
       "type": "item",

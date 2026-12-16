@@ -5,7 +5,7 @@
   "cards": [
     {
       "type": "cover",
-      "overlay": "label",
+      "overlay": "title",
       "label": "비자 가이드 · 이스라엘",
       "photo_query": "Jerusalem Old City",
       "photo_place": [
@@ -25,7 +25,11 @@
         "author": "Johannes Schenk",
         "author_url": "https://unsplash.com/@joboschenk",
         "desc": "a couple of cars parked in front of a stone building"
-      }
+      },
+      "kicker": "중동 여행 준비",
+      "title": "이스라엘 *ETA-IL*\n신청방법 정리",
+      "badge": "2026년 12월 기준",
+      "title_size": 92
     },
     {
       "type": "item",

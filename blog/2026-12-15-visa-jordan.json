@@ -5,7 +5,7 @@
   "cards": [
     {
       "type": "cover",
-      "overlay": "label",
+      "overlay": "title",
       "label": "비자 가이드 · 요르단",
       "photo_query": "Petra Treasury Jordan",
       "photo_place": [
@@ -26,7 +26,11 @@
         "author": "Samina Musharraf",
         "author_url": "https://unsplash.com/@thehonestlens",
         "desc": "An ancient rock-cut tomb with columns carved into a sandstone cliff in Petra, Jordan"
-      }
+      },
+      "kicker": "중동 여행 준비",
+      "title": "요르단 *도착비자*\n요르단 패스 정리",
+      "badge": "2026년 12월 기준",
+      "title_size": 92
     },
     {
       "type": "item",

@@ -5,7 +5,7 @@
   "cards": [
     {
       "type": "cover",
-      "overlay": "label",
+      "overlay": "title",
       "label": "비자 가이드 · 바레인",
       "photo_query": "Bahrain Fort Qal at al Bahrain",
       "photo_place": [
@@ -23,7 +23,11 @@
         "author": "raeda Alkhalaifat",
         "author_url": "https://unsplash.com/@raeda99",
         "desc": "a tall tower with a flag on top of it"
-      }
+      },
+      "kicker": "중동 여행 준비",
+      "title": "바레인 *도착비자*\n전자비자 비용",
+      "badge": "2026년 12월 기준",
+      "title_size": 92
     },
     {
       "type": "item",

@@ -5,7 +5,7 @@
   "cards": [
     {
       "type": "cover",
-      "overlay": "label",
+      "overlay": "title",
       "label": "비자 가이드 · 쿠웨이트",
       "photo_query": "Kuwait skyline",
       "photo_place": [
@@ -22,7 +22,11 @@
         "author": "Shashi Ghosh",
         "author_url": "https://unsplash.com/@shashishankarghosh",
         "desc": "City skyline illuminated at night with water reflections"
-      }
+      },
+      "kicker": "중동 여행 준비",
+      "title": "쿠웨이트 *전자비자*\n신청방법 정리",
+      "badge": "2026년 12월 기준",
+      "title_size": 92
     },
     {
       "type": "item",
