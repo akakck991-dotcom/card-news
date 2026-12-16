@@ -1,0 +1,27 @@
+{
+  "style": "photo",
+  "size": "square",
+  "handle": "",
+  "cards": [
+    {
+      "type": "cover",
+      "overlay": "label",
+      "label": "비자 가이드 · 스페인",
+      "photo_query": "Sagrada Familia Barcelona",
+      "photo_place": [
+        "barcelona",
+        "Barcelona"
+      ]
+    },
+    {
+      "type": "item",
+      "overlay": "none",
+      "photo_query": "Plaza de Espana Seville",
+      "photo_place": [
+        "seville",
+        "Sevilla"
+      ]
+    }
+  ],
+  "caption": "\n\nphoto by Unsplash"
+}

@@ -1,0 +1,37 @@
+{
+  "style": "photo",
+  "size": "square",
+  "handle": "",
+  "cards": [
+    {
+      "type": "cover",
+      "overlay": "label",
+      "label": "비자 가이드 · 아일랜드",
+      "photo_query": "Cliffs of Moher Ireland",
+      "photo_place": [
+        "ireland",
+        "éire",
+        "eire",
+        "dublin",
+        "baile átha cliath",
+        "cliffs of moher",
+        "clare"
+      ]
+    },
+    {
+      "type": "item",
+      "overlay": "none",
+      "photo_query": "Temple Bar Dublin",
+      "photo_place": [
+        "ireland",
+        "éire",
+        "eire",
+        "dublin",
+        "baile átha cliath",
+        "cliffs of moher",
+        "clare"
+      ]
+    }
+  ],
+  "caption": "\n\nphoto by Unsplash"
+}

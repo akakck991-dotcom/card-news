@@ -1,0 +1,27 @@
+{
+  "style": "photo",
+  "size": "square",
+  "handle": "",
+  "cards": [
+    {
+      "type": "cover",
+      "overlay": "label",
+      "label": "비자 가이드 · 크로아티아",
+      "photo_query": "Dubrovnik old town",
+      "photo_place": [
+        "dubrovnik",
+        "Dubrovnik"
+      ]
+    },
+    {
+      "type": "item",
+      "overlay": "none",
+      "photo_query": "Plitvice Lakes",
+      "photo_place": [
+        "plitvice",
+        "Plitvička jezera"
+      ]
+    }
+  ],
+  "caption": "\n\nphoto by Unsplash"
+}

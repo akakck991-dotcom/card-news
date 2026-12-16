@@ -1,0 +1,33 @@
+{
+  "style": "photo",
+  "size": "square",
+  "handle": "",
+  "cards": [
+    {
+      "type": "cover",
+      "overlay": "label",
+      "label": "비자 가이드 · 솅겐",
+      "photo_query": "Eiffel Tower Paris",
+      "photo_place": [
+        "paris",
+        "france",
+        "prague",
+        "praha",
+        "czech"
+      ]
+    },
+    {
+      "type": "item",
+      "overlay": "none",
+      "photo_query": "Charles Bridge Prague",
+      "photo_place": [
+        "paris",
+        "france",
+        "prague",
+        "praha",
+        "czech"
+      ]
+    }
+  ],
+  "caption": "\n\nphoto by Unsplash"
+}

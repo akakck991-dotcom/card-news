@@ -1,0 +1,35 @@
+{
+  "style": "photo",
+  "size": "square",
+  "handle": "",
+  "cards": [
+    {
+      "type": "cover",
+      "overlay": "label",
+      "label": "비자 가이드 · 스위스",
+      "photo_query": "Matterhorn Zermatt Switzerland",
+      "photo_place": [
+        "switzerland",
+        "schweiz",
+        "suisse",
+        "zermatt",
+        "lauterbrunnen",
+        "matterhorn"
+      ]
+    },
+    {
+      "type": "item",
+      "overlay": "none",
+      "photo_query": "Lauterbrunnen valley Switzerland",
+      "photo_place": [
+        "switzerland",
+        "schweiz",
+        "suisse",
+        "zermatt",
+        "lauterbrunnen",
+        "matterhorn"
+      ]
+    }
+  ],
+  "caption": "\n\nphoto by Unsplash"
+}

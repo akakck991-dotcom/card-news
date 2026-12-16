@@ -1,0 +1,27 @@
+{
+  "style": "photo",
+  "size": "square",
+  "handle": "",
+  "cards": [
+    {
+      "type": "cover",
+      "overlay": "label",
+      "label": "비자 가이드 · 그리스",
+      "photo_query": "Acropolis Athens",
+      "photo_place": [
+        "athens",
+        "Αθήνα"
+      ]
+    },
+    {
+      "type": "item",
+      "overlay": "none",
+      "photo_query": "Santorini Oia",
+      "photo_place": [
+        "santorini",
+        "Σαντορίνη"
+      ]
+    }
+  ],
+  "caption": "\n\nphoto by Unsplash"
+}

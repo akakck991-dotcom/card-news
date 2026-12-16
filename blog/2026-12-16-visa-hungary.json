@@ -1,0 +1,27 @@
+{
+  "style": "photo",
+  "size": "square",
+  "handle": "",
+  "cards": [
+    {
+      "type": "cover",
+      "overlay": "label",
+      "label": "비자 가이드 · 헝가리",
+      "photo_query": "Budapest Parliament Danube",
+      "photo_place": [
+        "budapest",
+        "Budapest"
+      ]
+    },
+    {
+      "type": "item",
+      "overlay": "none",
+      "photo_query": "Fisherman's Bastion Budapest",
+      "photo_place": [
+        "budapest",
+        "Halászbástya"
+      ]
+    }
+  ],
+  "caption": "\n\nphoto by Unsplash"
+}

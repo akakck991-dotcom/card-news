@@ -1,0 +1,37 @@
+{
+  "style": "photo",
+  "size": "square",
+  "handle": "",
+  "cards": [
+    {
+      "type": "cover",
+      "overlay": "label",
+      "label": "비자 가이드 · 영국",
+      "photo_query": "Tower Bridge London",
+      "photo_place": [
+        "united kingdom",
+        "uk",
+        "england",
+        "london",
+        "scotland",
+        "edinburgh",
+        "britain"
+      ]
+    },
+    {
+      "type": "item",
+      "overlay": "none",
+      "photo_query": "Edinburgh Old Town Scotland",
+      "photo_place": [
+        "united kingdom",
+        "uk",
+        "england",
+        "london",
+        "scotland",
+        "edinburgh",
+        "britain"
+      ]
+    }
+  ],
+  "caption": "\n\nphoto by Unsplash"
+}

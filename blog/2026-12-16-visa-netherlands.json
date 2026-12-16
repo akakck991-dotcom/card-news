@@ -1,0 +1,27 @@
+{
+  "style": "photo",
+  "size": "square",
+  "handle": "",
+  "cards": [
+    {
+      "type": "cover",
+      "overlay": "label",
+      "label": "비자 가이드 · 네덜란드",
+      "photo_query": "Amsterdam canal houses",
+      "photo_place": [
+        "amsterdam",
+        "Amsterdam"
+      ]
+    },
+    {
+      "type": "item",
+      "overlay": "none",
+      "photo_query": "Kinderdijk windmills",
+      "photo_place": [
+        "kinderdijk",
+        "Kinderdijk"
+      ]
+    }
+  ],
+  "caption": "\n\nphoto by Unsplash"
+}

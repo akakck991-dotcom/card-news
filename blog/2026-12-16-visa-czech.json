@@ -1,0 +1,27 @@
+{
+  "style": "photo",
+  "size": "square",
+  "handle": "",
+  "cards": [
+    {
+      "type": "cover",
+      "overlay": "label",
+      "label": "비자 가이드 · 체코",
+      "photo_query": "Prague Charles Bridge",
+      "photo_place": [
+        "prague",
+        "Praha"
+      ]
+    },
+    {
+      "type": "item",
+      "overlay": "none",
+      "photo_query": "Cesky Krumlov",
+      "photo_place": [
+        "cesky krumlov",
+        "Český Krumlov"
+      ]
+    }
+  ],
+  "caption": "\n\nphoto by Unsplash"
+}

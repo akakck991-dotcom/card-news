@@ -1,0 +1,27 @@
+{
+  "style": "photo",
+  "size": "square",
+  "handle": "",
+  "cards": [
+    {
+      "type": "cover",
+      "overlay": "label",
+      "label": "비자 가이드 · 오스트리아",
+      "photo_query": "Vienna Schonbrunn Palace",
+      "photo_place": [
+        "vienna",
+        "Wien"
+      ]
+    },
+    {
+      "type": "item",
+      "overlay": "none",
+      "photo_query": "Hallstatt lake",
+      "photo_place": [
+        "hallstatt",
+        "Hallstatt"
+      ]
+    }
+  ],
+  "caption": "\n\nphoto by Unsplash"
+}

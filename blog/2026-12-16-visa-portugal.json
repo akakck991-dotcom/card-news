@@ -1,0 +1,27 @@
+{
+  "style": "photo",
+  "size": "square",
+  "handle": "",
+  "cards": [
+    {
+      "type": "cover",
+      "overlay": "label",
+      "label": "비자 가이드 · 포르투갈",
+      "photo_query": "Lisbon tram Alfama",
+      "photo_place": [
+        "lisbon",
+        "Lisboa"
+      ]
+    },
+    {
+      "type": "item",
+      "overlay": "none",
+      "photo_query": "Porto Ribeira Douro",
+      "photo_place": [
+        "porto",
+        "Porto"
+      ]
+    }
+  ],
+  "caption": "\n\nphoto by Unsplash"
+}
