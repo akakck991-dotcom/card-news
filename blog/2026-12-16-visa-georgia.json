@@ -46,9 +46,18 @@
         "gergeti",
         "sakartvelo",
         "საქართველო"
-      ]
+      ],
+      "photo": "2026-12-16-visa-georgia_photos/02.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "5iQWgow3_S0",
+        "location": "Trinity Gergeti Church, Kazbegi, Georgia",
+        "page": "https://unsplash.com/photos/gergeti-trinity-church-in-georgia-mountains-5iQWgow3_S0",
+        "author": "Iman Gozal",
+        "author_url": "https://unsplash.com/@imangm",
+        "desc": "Gergeti Trinity Church on a green hill before a snow-capped mountain in Georgia"
+      }
     }
   ],
-  "caption": "\n\nphoto by Unsplash",
-  "_quota_stop": true
+  "caption": "\n\nphoto by Unsplash"
 }

@@ -36,7 +36,17 @@
         "pristina",
         "kosovo",
         "kosova"
-      ]
+      ],
+      "photo": "2026-12-16-visa-kosovo_photos/02.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "wgYOeNDC35k",
+        "location": "Prishtinë, Prishtinë",
+        "page": "https://unsplash.com/photos/a-view-of-a-city-with-tall-buildings-wgYOeNDC35k",
+        "author": "Besart Ademi",
+        "author_url": "https://unsplash.com/@besartademi",
+        "desc": "a view of a city with tall buildings"
+      }
     }
   ],
   "caption": "\n\nphoto by Unsplash"

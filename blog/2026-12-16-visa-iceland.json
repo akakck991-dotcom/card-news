@@ -40,7 +40,16 @@
       "photo_reject": [
         "rcqXtIUYCSg",
         "YQb3bbYhdbQ"
-      ]
+      ],
+      "photo": "2026-12-16-visa-iceland_photos/02.jpg",
+      "photo_meta": {
+        "id": "KbF5K6yDfH4",
+        "location": "Reykjavík, Iceland",
+        "page": "https://unsplash.com/photos/an-aerial-view-of-a-city-with-mountains-in-the-background-KbF5K6yDfH4",
+        "author": "Einar H. Reynis",
+        "author_url": "https://unsplash.com/@einarr05",
+        "desc": "an aerial view of a city with mountains in the background"
+      }
     }
   ],
   "caption": "\n\nphoto by Unsplash"

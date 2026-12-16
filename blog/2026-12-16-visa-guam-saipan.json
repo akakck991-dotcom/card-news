@@ -7,15 +7,11 @@
       "type": "cover",
       "overlay": "title",
       "label": "비자 가이드 · 괌·사이판",
-      "photo_query": "Tumon Bay Guam beach",
+      "photo_query": "Guam beach",
       "photo_place": [
         "guam",
         "tumon",
-        "hagatna",
         "saipan",
-        "managaha",
-        "northern mariana islands",
-        "cnmi",
         "mariana"
       ],
       "kicker": "괌·사이판 여행 준비",
@@ -39,5 +35,6 @@
       ]
     }
   ],
-  "caption": "\n\nphoto by Unsplash"
+  "caption": "\n\nphoto by Unsplash",
+  "_quota_stop": true
 }
