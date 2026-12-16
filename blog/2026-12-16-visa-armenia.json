@@ -1,0 +1,37 @@
+{
+  "style": "photo",
+  "size": "square",
+  "handle": "",
+  "cards": [
+    {
+      "type": "cover",
+      "overlay": "label",
+      "label": "비자 가이드 · 아르메니아",
+      "photo_query": "Yerevan Cascade Mount Ararat",
+      "photo_place": [
+        "armenia",
+        "yerevan",
+        "երևան",
+        "tatev",
+        "syunik",
+        "hayastan",
+        "հայաստան"
+      ]
+    },
+    {
+      "type": "item",
+      "overlay": "none",
+      "photo_query": "Tatev Monastery Armenia",
+      "photo_place": [
+        "armenia",
+        "yerevan",
+        "երևան",
+        "tatev",
+        "syunik",
+        "hayastan",
+        "հայաստան"
+      ]
+    }
+  ],
+  "caption": "\n\nphoto by Unsplash"
+}

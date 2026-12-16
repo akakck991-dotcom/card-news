@@ -1,0 +1,39 @@
+{
+  "style": "photo",
+  "size": "square",
+  "handle": "",
+  "cards": [
+    {
+      "type": "cover",
+      "overlay": "label",
+      "label": "비자 가이드 · 조지아",
+      "photo_query": "Tbilisi Old Town Narikala",
+      "photo_place": [
+        "georgia",
+        "tbilisi",
+        "თბილისი",
+        "kazbegi",
+        "stepantsminda",
+        "gergeti",
+        "sakartvelo",
+        "საქართველო"
+      ]
+    },
+    {
+      "type": "item",
+      "overlay": "none",
+      "photo_query": "Gergeti Trinity Church Kazbegi",
+      "photo_place": [
+        "georgia",
+        "tbilisi",
+        "თბილისი",
+        "kazbegi",
+        "stepantsminda",
+        "gergeti",
+        "sakartvelo",
+        "საქართველო"
+      ]
+    }
+  ],
+  "caption": "\n\nphoto by Unsplash"
+}

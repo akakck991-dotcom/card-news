@@ -1,0 +1,27 @@
+{
+  "style": "photo",
+  "size": "square",
+  "handle": "",
+  "cards": [
+    {
+      "type": "cover",
+      "overlay": "label",
+      "label": "비자 가이드 · 코소보",
+      "photo_query": "Prizren old town Kosovo",
+      "photo_place": [
+        "prizren",
+        "Prizren"
+      ]
+    },
+    {
+      "type": "item",
+      "overlay": "none",
+      "photo_query": "Rugova Canyon Kosovo",
+      "photo_place": [
+        "rugova",
+        "Rugovë"
+      ]
+    }
+  ],
+  "caption": "\n\nphoto by Unsplash"
+}

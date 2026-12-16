@@ -1,0 +1,27 @@
+{
+  "style": "photo",
+  "size": "square",
+  "handle": "",
+  "cards": [
+    {
+      "type": "cover",
+      "overlay": "label",
+      "label": "비자 가이드 · 북마케도니아",
+      "photo_query": "Lake Ohrid Church of St John at Kaneo",
+      "photo_place": [
+        "ohrid",
+        "Охрид"
+      ]
+    },
+    {
+      "type": "item",
+      "overlay": "none",
+      "photo_query": "Skopje Stone Bridge",
+      "photo_place": [
+        "skopje",
+        "Скопје"
+      ]
+    }
+  ],
+  "caption": "\n\nphoto by Unsplash"
+}

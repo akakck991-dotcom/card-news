@@ -1,0 +1,27 @@
+{
+  "style": "photo",
+  "size": "square",
+  "handle": "",
+  "cards": [
+    {
+      "type": "cover",
+      "overlay": "label",
+      "label": "비자 가이드 · 알바니아",
+      "photo_query": "Berat old town Albania",
+      "photo_place": [
+        "berat",
+        "Berat"
+      ]
+    },
+    {
+      "type": "item",
+      "overlay": "none",
+      "photo_query": "Ksamil beach Albania",
+      "photo_place": [
+        "ksamil",
+        "Ksamil"
+      ]
+    }
+  ],
+  "caption": "\n\nphoto by Unsplash"
+}

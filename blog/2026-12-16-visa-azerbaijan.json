@@ -1,0 +1,35 @@
+{
+  "style": "photo",
+  "size": "square",
+  "handle": "",
+  "cards": [
+    {
+      "type": "cover",
+      "overlay": "label",
+      "label": "비자 가이드 · 아제르바이잔",
+      "photo_query": "Baku Flame Towers",
+      "photo_place": [
+        "azerbaijan",
+        "baku",
+        "bakı",
+        "sheki",
+        "şəki",
+        "azərbaycan"
+      ]
+    },
+    {
+      "type": "item",
+      "overlay": "none",
+      "photo_query": "Sheki Khan Palace Azerbaijan",
+      "photo_place": [
+        "azerbaijan",
+        "baku",
+        "bakı",
+        "sheki",
+        "şəki",
+        "azərbaycan"
+      ]
+    }
+  ],
+  "caption": "\n\nphoto by Unsplash"
+}
