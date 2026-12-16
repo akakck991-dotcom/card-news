@@ -7,9 +7,14 @@
       "type": "cover",
       "overlay": "title",
       "label": "비자 가이드 · 독일",
-      "photo_query": "Brandenburg Gate Berlin",
+      "photo_query": "Neuschwanstein Castle",
       "photo_place": [
-        "berlin"
+        "schwangau",
+        "neuschwanstein",
+        "füssen",
+        "fussen",
+        "bayern",
+        "bavaria"
       ],
       "kicker": "유럽 여행 준비",
       "title": "독일 *무비자 입국*\n조건·준비물 정리",
@@ -17,7 +22,8 @@
       "title_size": 92,
       "credit": "Photo: Unsplash",
       "photo_reject": [
-        "7iXKMPl5E3Q"
+        "7iXKMPl5E3Q",
+        "k-toVTW__9w"
       ]
     },
     {

@@ -38,7 +38,16 @@
       "credit": "Photo: Unsplash",
       "photo_reject": [
         "TdUbjGOB5R4"
-      ]
+      ],
+      "photo": "2026-12-16-visa-poland_photos/02.jpg",
+      "photo_meta": {
+        "id": "Xw3d5hMTk84",
+        "location": "Warsaw, Poland",
+        "page": "https://unsplash.com/photos/birds-flying-beside-concrete-building-Xw3d5hMTk84",
+        "author": "Alexey Soucho",
+        "author_url": "https://unsplash.com/@souhoho",
+        "desc": "birds flying beside concrete building"
+      }
     }
   ],
   "caption": "\n\nphoto by Unsplash"

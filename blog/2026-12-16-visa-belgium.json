@@ -7,10 +7,11 @@
       "type": "cover",
       "overlay": "title",
       "label": "비자 가이드 · 벨기에",
-      "photo_query": "Grand Place Brussels night",
+      "photo_query": "Grand Place Brussels",
       "photo_place": [
         "brussel",
-        "bruxelles"
+        "bruxelles",
+        "brussels"
       ],
       "kicker": "유럽 여행 준비",
       "title": "벨기에 *무비자 입국*\n조건·준비물 정리",

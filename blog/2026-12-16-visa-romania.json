@@ -34,9 +34,18 @@
       "photo_place": [
         "bran",
         "Bran"
-      ]
+      ],
+      "photo": "2026-12-16-visa-romania_photos/02.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "Z4mZvNp6xqs",
+        "location": "Bran, Romania",
+        "page": "https://unsplash.com/photos/autumn-foliage-frames-the-historic-bran-castle-and-a-statue-Z4mZvNp6xqs",
+        "author": "Pure Brasov",
+        "author_url": "https://unsplash.com/@purebrasov",
+        "desc": "Autumn foliage frames the historic bran castle and a statue"
+      }
     }
   ],
-  "caption": "\n\nphoto by Unsplash",
-  "_quota_stop": true
+  "caption": "\n\nphoto by Unsplash"
 }
