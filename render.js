@@ -105,11 +105,13 @@ body{width:${W}px;height:${H}px;font-family:P,sans-serif;color:#fff;word-break:k
 .pg{background:rgba(0,0,0,.35);padding:8px 22px;border-radius:30px;font-size:28px}
 .cr{position:absolute;right:72px;bottom:40px;font-size:20px;opacity:.7}
 .ts{text-shadow:0 1px 8px rgba(0,0,0,.35)}
+.wm{position:absolute;right:28px;bottom:24px;font-size:22px;font-weight:600;letter-spacing:.2px;opacity:.75;text-shadow:0 1px 6px rgba(0,0,0,.55)}
 </style></head><body><div class="bg"></div>${minimal ? '' : `<div class="sh"></div>
 <div class="hd"><span>${esc(handle)}</span>${page > 0 && page < total - 1 ? `<span class="pg">${page} / ${total - 2}</span>` : ''}</div>
 `}
 ${inner}
 ${!minimal && c.credit ? `<div class="cr">${esc(c.credit)}</div>` : ''}
+${c.watermark ? `<div class="wm">${esc(c.watermark)}</div>` : ''}
 </body></html>`;
 }
 
