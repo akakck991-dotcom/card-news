@@ -1,0 +1,140 @@
+{
+  "style": "photo",
+  "layout": "trend",
+  "handle": "@world_traveler_._",
+  "comment": "지금 바로 팔로우하고 매일 여행정보를 받아보세요",
+  "comment_reply": "@world_traveler_._ #월드트래블러 #유류할증료 #대한항공 #해외여행 #항공권",
+  "source": "대한항공 공지 https://www.koreanair.com/contents/footer/customer-support/notice/2027/2701-infuel?pageNum=1 (사용자 제공 캡처로 금액 확인)",
+  "caption": "대한항공이 2027년 1월 국제선 유류할증료를 공지했습니다. 후쿠오카·칭다오 같은 가까운 노선 34,600원부터 방콕·싱가포르 등 동남아 노선 102,500원, 뉴욕·토론토 등 미주 노선 256,900원까지 12월보다 모든 구간이 낮아지는데요. 가장 많이 내려가는 곳은 뉴욕·워싱턴 등이 포함된 대권거리 6,500~9,999 구간으로 12월보다 120,900원이 줄어듭니다. 노선마다 금액이 다르니 정확한 적용 기준과 노선은 대한항공 공지에서 확인해 보시는 것이 좋은데요. 1월 해외여행 항공권을 알아보고 있다면 저장해 두고 참고해 보세요. 🧳✈️\n\nphoto by Unsplash · 출처: 대한항공",
+  "cards": [
+    {
+      "type": "cover",
+      "photo_id": "-Kc1bY5BsAk",
+      "title": "1월 대한항공 유류할증료\n모든 구간 내려가요 ..",
+      "photo": "2026-12-16-b_photos/01.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "-Kc1bY5BsAk",
+        "location": null,
+        "page": "https://unsplash.com/photos/an-airplane-window-with-a-view-of-the-clouds-below--Kc1bY5BsAk",
+        "author": "Mick Haupt",
+        "author_url": "https://unsplash.com/@rocinante_11",
+        "desc": "an airplane window with a view of the clouds below"
+      }
+    },
+    {
+      "type": "band",
+      "label_before": "12월",
+      "label_after": "1월",
+      "rows": [
+        {
+          "band": "~ 499",
+          "routes": "인천-선양, 칭다오, 다롄, 옌지, 창춘, 옌청, 후쿠오카, 미야자키\n부산-후쿠오카, 상하이 푸동",
+          "before": "50,800원",
+          "after": "34,600원",
+          "diff": "16,200원 인하"
+        },
+        {
+          "band": "500 ~ 999",
+          "routes": "인천-상하이 푸동, 베이징, 톈진, 창사, 난징, 하얼빈, 나고야, 나리타, 오사카, 센다이, 타이베이, 삿포로, 오키나와\n김포-하네다 / 부산-나리타, 타이베이",
+          "before": "69,500원",
+          "after": "46,600원",
+          "diff": "22,900원 인하"
+        }
+      ]
+    },
+    {
+      "type": "band",
+      "label_before": "12월",
+      "label_after": "1월",
+      "rows": [
+        {
+          "band": "1,000 ~ 1,499",
+          "routes": "인천-광저우, 시안, 선전, 샤먼, 충칭, 청두, 홍콩, 울란바타르, 마카오",
+          "before": "97,500원",
+          "after": "65,300원",
+          "diff": "32,200원 인하"
+        },
+        {
+          "band": "1,500 ~ 1,999",
+          "routes": "인천-마닐라, 하노이, 세부, 다낭, 클락",
+          "before": "120,200원",
+          "after": "81,200원",
+          "diff": "39,000원 인하"
+        }
+      ]
+    },
+    {
+      "type": "band",
+      "label_before": "12월",
+      "label_after": "1월",
+      "rows": [
+        {
+          "band": "2,000 ~ 2,999",
+          "routes": "인천-방콕, 싱가포르, 양곤, 쿠알라룸푸르, 프놈펜, 호찌민, 괌, 델리, 카트만두, 치앙마이, 푸껫, 나트랑, 푸꾸옥, 알마티",
+          "before": "169,600원",
+          "after": "102,500원",
+          "diff": "67,100원 인하"
+        },
+        {
+          "band": "3,000 ~ 3,999",
+          "routes": "인천-자카르타, 덴파사르",
+          "before": "172,200원",
+          "after": "103,800원",
+          "diff": "68,400원 인하"
+        }
+      ]
+    },
+    {
+      "type": "band",
+      "label_before": "12월",
+      "label_after": "1월",
+      "rows": [
+        {
+          "band": "4,000 ~ 4,999",
+          "routes": "인천-모스크바, 두바이, 호놀룰루, 브리즈번, 이스탄불",
+          "before": "231,000원",
+          "after": "171,700원",
+          "diff": "59,300원 인하"
+        },
+        {
+          "band": "5,000 ~ 6,499",
+          "routes": "인천-런던, 로스앤젤레스, 라스베이거스, 밴쿠버, 샌프란시스코, 시드니, 시애틀, 암스테르담, 오클랜드, 파리, 프랑크푸르트, 밀라노, 비엔나, 로마, 부다페스트, 프라하, 취리히, 마드리드, 바르셀로나, 리스본",
+          "before": "336,400원",
+          "after": "232,900원",
+          "diff": "103,500원 인하"
+        }
+      ]
+    },
+    {
+      "type": "band",
+      "label_before": "12월",
+      "label_after": "1월",
+      "rows": [
+        {
+          "band": "6,500 ~ 9,999",
+          "routes": "인천-뉴욕, 댈러스, 보스턴, 시카고, 애틀랜타, 워싱턴, 토론토",
+          "before": "377,800원",
+          "after": "256,900원",
+          "diff": "120,900원 인하"
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "photo_id": "0T676ueJneE",
+      "title": "항공권 사기 전에\n저장해두고 꺼내보기 ..",
+      "text": "출처: 대한항공 국제선 유류할증료 공지",
+      "photo": "2026-12-16-b_photos/07.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "0T676ueJneE",
+        "location": null,
+        "page": "https://unsplash.com/photos/a-view-of-the-wing-of-an-airplane-through-a-window-0T676ueJneE",
+        "author": "Jozsef Hocza",
+        "author_url": "https://unsplash.com/@hocza",
+        "desc": "a view of the wing of an airplane through a window"
+      }
+    }
+  ]
+}

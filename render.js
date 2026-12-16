@@ -161,6 +161,29 @@ function trendOutro(c) {
   return `${TREND_CSS}<div class="tr ts"><div class="wm">World Traveler</div><h2>${br(c.title)}</h2>${c.text ? `<p>${br(c.text)}</p>` : ''}</div>`;
 }
 
+// 정보형 구간 카드 (사진 없이 단색 배경): rows=[{band, routes, before, after, diff}], label_before, label_after
+function trendBand(c, page, total) {
+  const rows = (c.rows || []).map(r => `<div class="blk">
+<div class="rg">대권거리 <b>${esc(r.band)}</b></div>
+<div class="rt">${br(r.routes)}</div>
+<div class="pr"><span class="old">${esc(c.label_before)} ${esc(r.before)}</span><span class="ar">→</span><span class="nl">${esc(c.label_after)}</span><span class="new">${esc(r.after)}</span></div>
+<div class="df">${esc(r.diff)}</div></div>`).join('');
+  return `${TREND_CSS}<style>body{background:#0e1726}.bg,.sh{display:none}
+.bd{position:absolute;left:76px;right:76px;top:84px;bottom:84px;display:flex;flex-direction:column}
+.bd .top{display:flex;justify-content:space-between;font-size:28px;font-weight:600;opacity:.7;margin-bottom:24px}
+.blk{flex:1;display:flex;flex-direction:column;justify-content:center;border-top:2px solid rgba(255,255,255,.16);padding:30px 0}
+.rg{font-size:30px;font-weight:600;color:#9fb6d9}
+.rg b{font-size:60px;font-weight:800;color:#fff;letter-spacing:-1.5px;margin-left:10px}
+.rt{margin-top:18px;font-size:27px;font-weight:500;line-height:1.55;opacity:.82}
+.pr{margin-top:28px;display:flex;align-items:baseline;gap:16px}
+.old{font-size:34px;font-weight:600;opacity:.55;text-decoration:line-through}
+.ar{font-size:34px;opacity:.6}
+.nl{font-size:34px;font-weight:600;opacity:.85;margin-left:6px}
+.new{font-size:76px;font-weight:800;letter-spacing:-2px;color:#ffd66b}
+.df{margin-top:6px;font-size:32px;font-weight:700;color:#8fe3b0}
+</style><div class="bd"><div class="top"><span>World Traveler</span><span>${page} / ${total - 2}</span></div>${rows}</div>`;
+}
+
 async function main() {
   const src = process.argv[2];
   if (!src) { console.error('usage: node render.js <post.json> [outdir]'); process.exit(1); }
@@ -179,7 +202,7 @@ async function main() {
     let html;
     if (post.style === 'photo') {
       const inner = post.layout === 'trend'
-        ? (c.type === 'cover' ? trendCover(c) : c.type === 'outro' ? trendOutro(c) : trendItem(c))
+        ? (c.type === 'cover' ? trendCover(c) : c.type === 'outro' ? trendOutro(c) : c.type === 'band' ? trendBand(c, i, total) : trendItem(c))
         : (c.type === 'cover' ? photoCover(c) : c.type === 'outro' ? photoOutro(c, handle) : photoItem(c));
       html = photoShell(c, inner, i, total, handle, path.dirname(path.resolve(src)));
     } else {
