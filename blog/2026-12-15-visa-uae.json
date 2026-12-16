@@ -16,7 +16,17 @@
         "dubai",
         "أبوظبي",
         "دبي"
-      ]
+      ],
+      "photo": "2026-12-15-visa-uae_photos/01.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "4Lv1iaqnwLM",
+        "location": "Sheikh Zayed Grand Mosque Center, Abu Dhabi, United Arab Emirates",
+        "page": "https://unsplash.com/photos/white-and-brown-mosque-illustration-4Lv1iaqnwLM",
+        "author": "Imtiyaz Ali",
+        "author_url": "https://unsplash.com/@imtiiiyaazz",
+        "desc": "white and brown mosque illustration"
+      }
     },
     {
       "type": "item",
@@ -30,7 +40,17 @@
         "dubai",
         "أبوظبي",
         "دبي"
-      ]
+      ],
+      "photo": "2026-12-15-visa-uae_photos/02.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "KsWA1OqxBX0",
+        "location": "Dubai - United Arab Emirates",
+        "page": "https://unsplash.com/photos/a-view-of-a-city-from-the-water-KsWA1OqxBX0",
+        "author": "Amir Mortezaie",
+        "author_url": "https://unsplash.com/@gekkopower",
+        "desc": "a view of a city from the water"
+      }
     }
   ],
   "caption": "\n\nphoto by Unsplash"

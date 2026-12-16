@@ -16,7 +16,17 @@
         "amman",
         "ma'an",
         "aqaba"
-      ]
+      ],
+      "photo": "2026-12-15-visa-jordan_photos/01.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "3g_RxhW31xM",
+        "location": "Petra, Jordan",
+        "page": "https://unsplash.com/photos/rock-cut-tomb-in-petra-sandstone-cliff-3g_RxhW31xM",
+        "author": "Samina Musharraf",
+        "author_url": "https://unsplash.com/@thehonestlens",
+        "desc": "An ancient rock-cut tomb with columns carved into a sandstone cliff in Petra, Jordan"
+      }
     },
     {
       "type": "item",
@@ -30,7 +40,17 @@
         "amman",
         "ma'an",
         "aqaba"
-      ]
+      ],
+      "photo": "2026-12-15-visa-jordan_photos/02.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "lC5avwunFpY",
+        "location": "Wadi Rum Village, Jordan",
+        "page": "https://unsplash.com/photos/a-camel-walking-across-a-desert-with-a-mountain-in-the-background-lC5avwunFpY",
+        "author": "Sam King",
+        "author_url": "https://unsplash.com/@samhlking",
+        "desc": "A camel walking across a desert with a mountain in the background"
+      }
     }
   ],
   "caption": "\n\nphoto by Unsplash"

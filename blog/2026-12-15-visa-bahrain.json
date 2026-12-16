@@ -13,7 +13,17 @@
         "البحرين",
         "manama",
         "المنامة"
-      ]
+      ],
+      "photo": "2026-12-15-visa-bahrain_photos/01.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "1ZlK1m7Y2l0",
+        "location": "Riffa, Riffa, Bahrain",
+        "page": "https://unsplash.com/photos/a-tall-tower-with-a-flag-on-top-of-it-1ZlK1m7Y2l0",
+        "author": "raeda Alkhalaifat",
+        "author_url": "https://unsplash.com/@raeda99",
+        "desc": "a tall tower with a flag on top of it"
+      }
     },
     {
       "type": "item",
@@ -24,7 +34,17 @@
         "البحرين",
         "manama",
         "المنامة"
-      ]
+      ],
+      "photo": "2026-12-15-visa-bahrain_photos/02.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "S7FEiLILEuM",
+        "location": "Bahrain World Trade Center, Manama, Bahrain",
+        "page": "https://unsplash.com/photos/triangular-shape-tower-near-body-of-water-S7FEiLILEuM",
+        "author": "Todd Gardner",
+        "author_url": "https://unsplash.com/@todd_g",
+        "desc": "triangular-shape tower near body of water"
+      }
     }
   ],
   "caption": "\n\nphoto by Unsplash"

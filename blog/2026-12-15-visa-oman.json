@@ -13,7 +13,17 @@
         "عمان",
         "muscat",
         "مسقط"
-      ]
+      ],
+      "photo": "2026-12-15-visa-oman_photos/01.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "c-ijf9BpvgE",
+        "location": "Muscat, Oman",
+        "page": "https://unsplash.com/photos/white-and-green-dome-building-under-blue-sky-during-daytime-c-ijf9BpvgE",
+        "author": "Saj Shafique",
+        "author_url": "https://unsplash.com/@saj_shafique",
+        "desc": "white and green dome building under blue sky during daytime"
+      }
     },
     {
       "type": "item",
@@ -25,7 +35,17 @@
         "wahiba",
         "sharqiya",
         "الشرقية"
-      ]
+      ],
+      "photo": "2026-12-15-visa-oman_photos/02.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "x0D-ZLg_eFg",
+        "location": "Rub al-Khali, Oman",
+        "page": "https://unsplash.com/photos/brown-desert-during-daytime-x0D-ZLg_eFg",
+        "author": "Tanja Cotoaga",
+        "author_url": "https://unsplash.com/@tarafuco",
+        "desc": "brown desert during daytime"
+      }
     }
   ],
   "caption": "\n\nphoto by Unsplash"

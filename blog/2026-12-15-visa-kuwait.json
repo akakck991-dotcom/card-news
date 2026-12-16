@@ -12,7 +12,8 @@
         "kuwait",
         "الكويت",
         "kuwait city"
-      ]
+      ],
+      "photo_missing": true
     },
     {
       "type": "item",
@@ -22,7 +23,17 @@
         "kuwait",
         "الكويت",
         "kuwait city"
-      ]
+      ],
+      "photo": "2026-12-15-visa-kuwait_photos/02.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "ByJftaXQLfg",
+        "location": "Kuwait, Kuwait",
+        "page": "https://unsplash.com/photos/white-and-brown-concrete-building-under-blue-sky-during-daytime-ByJftaXQLfg",
+        "author": "Ahmed Nader",
+        "author_url": "https://unsplash.com/@ahmed_q8",
+        "desc": "white and brown concrete building under blue sky during daytime"
+      }
     }
   ],
   "caption": "\n\nphoto by Unsplash"

@@ -13,7 +13,17 @@
         "قطر",
         "doha",
         "الدوحة"
-      ]
+      ],
+      "photo": "2026-12-15-visa-qatar_photos/01.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "1UF8ddEalwk",
+        "location": "Doha, Doha, Qatar",
+        "page": "https://unsplash.com/photos/dhow-boats-near-museum-of-islamic-art-1UF8ddEalwk",
+        "author": "Hongbin",
+        "author_url": "https://unsplash.com/@hbsun2013",
+        "desc": "Traditional dhow boats on the water near the Museum of Islamic Art in Doha"
+      }
     },
     {
       "type": "item",
@@ -24,7 +34,17 @@
         "قطر",
         "doha",
         "الدوحة"
-      ]
+      ],
+      "photo": "2026-12-15-visa-qatar_photos/02.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "CkoR1Qsb79I",
+        "location": "Souq Waqif, Doha, Qatar",
+        "page": "https://unsplash.com/photos/a-group-of-people-in-a-city-CkoR1Qsb79I",
+        "author": "Emre",
+        "author_url": "https://unsplash.com/@reo",
+        "desc": "a group of people in a city"
+      }
     }
   ],
   "caption": "\n\nphoto by Unsplash"
