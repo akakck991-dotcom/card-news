@@ -1,0 +1,39 @@
+{
+  "style": "photo",
+  "size": "square",
+  "handle": "",
+  "cards": [
+    {
+      "type": "cover",
+      "overlay": "label",
+      "label": "비자 가이드 · 멕시코",
+      "photo_query": "Chichen Itza Yucatan",
+      "photo_place": [
+        "mexico",
+        "méxico",
+        "yucatan",
+        "yucatán",
+        "cancun",
+        "cancún",
+        "ciudad de méxico",
+        "mexico city"
+      ]
+    },
+    {
+      "type": "item",
+      "overlay": "none",
+      "photo_query": "Mexico City Palacio de Bellas Artes",
+      "photo_place": [
+        "mexico",
+        "méxico",
+        "yucatan",
+        "yucatán",
+        "cancun",
+        "cancún",
+        "ciudad de méxico",
+        "mexico city"
+      ]
+    }
+  ],
+  "caption": "\n\nphoto by Unsplash"
+}

@@ -1,0 +1,35 @@
+{
+  "style": "photo",
+  "size": "square",
+  "handle": "",
+  "cards": [
+    {
+      "type": "cover",
+      "overlay": "label",
+      "label": "비자 가이드 · 콜롬비아",
+      "photo_query": "Cartagena Walled City Colombia",
+      "photo_place": [
+        "colombia",
+        "cartagena",
+        "salento",
+        "quindio",
+        "bogota",
+        "medellin"
+      ]
+    },
+    {
+      "type": "item",
+      "overlay": "none",
+      "photo_query": "Cocora Valley wax palms Salento",
+      "photo_place": [
+        "colombia",
+        "cartagena",
+        "salento",
+        "quindio",
+        "bogota",
+        "medellin"
+      ]
+    }
+  ],
+  "caption": "\n\nphoto by Unsplash"
+}

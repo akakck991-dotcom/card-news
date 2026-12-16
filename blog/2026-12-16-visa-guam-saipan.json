@@ -1,0 +1,39 @@
+{
+  "style": "photo",
+  "size": "square",
+  "handle": "",
+  "cards": [
+    {
+      "type": "cover",
+      "overlay": "label",
+      "label": "비자 가이드 · 괌·사이판",
+      "photo_query": "Tumon Bay Guam beach",
+      "photo_place": [
+        "guam",
+        "tumon",
+        "hagatna",
+        "saipan",
+        "managaha",
+        "northern mariana islands",
+        "cnmi",
+        "mariana"
+      ]
+    },
+    {
+      "type": "item",
+      "overlay": "none",
+      "photo_query": "Managaha Island Saipan",
+      "photo_place": [
+        "guam",
+        "tumon",
+        "hagatna",
+        "saipan",
+        "managaha",
+        "northern mariana islands",
+        "cnmi",
+        "mariana"
+      ]
+    }
+  ],
+  "caption": "\n\nphoto by Unsplash"
+}

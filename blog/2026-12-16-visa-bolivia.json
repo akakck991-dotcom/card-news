@@ -1,0 +1,35 @@
+{
+  "style": "photo",
+  "size": "square",
+  "handle": "",
+  "cards": [
+    {
+      "type": "cover",
+      "overlay": "label",
+      "label": "비자 가이드 · 볼리비아",
+      "photo_query": "Salar de Uyuni salt flat reflection",
+      "photo_place": [
+        "bolivia",
+        "uyuni",
+        "salar de uyuni",
+        "potosi",
+        "potosí",
+        "laguna colorada"
+      ]
+    },
+    {
+      "type": "item",
+      "overlay": "none",
+      "photo_query": "Laguna Colorada Bolivia flamingos",
+      "photo_place": [
+        "bolivia",
+        "uyuni",
+        "salar de uyuni",
+        "potosi",
+        "potosí",
+        "laguna colorada"
+      ]
+    }
+  ],
+  "caption": "\n\nphoto by Unsplash"
+}

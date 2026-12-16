@@ -1,0 +1,35 @@
+{
+  "style": "photo",
+  "size": "square",
+  "handle": "",
+  "cards": [
+    {
+      "type": "cover",
+      "overlay": "label",
+      "label": "비자 가이드 · 쿠바",
+      "photo_query": "Old Havana colorful street",
+      "photo_place": [
+        "cuba",
+        "havana",
+        "habana",
+        "la habana",
+        "trinidad",
+        "sancti spiritus"
+      ]
+    },
+    {
+      "type": "item",
+      "overlay": "none",
+      "photo_query": "Trinidad Cuba colonial street",
+      "photo_place": [
+        "cuba",
+        "havana",
+        "habana",
+        "la habana",
+        "trinidad",
+        "sancti spiritus"
+      ]
+    }
+  ],
+  "caption": "\n\nphoto by Unsplash"
+}

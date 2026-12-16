@@ -1,0 +1,37 @@
+{
+  "style": "photo",
+  "size": "square",
+  "handle": "",
+  "cards": [
+    {
+      "type": "cover",
+      "overlay": "label",
+      "label": "비자 가이드 · 미국",
+      "photo_query": "Golden Gate Bridge San Francisco",
+      "photo_place": [
+        "united states",
+        "usa",
+        "america",
+        "san francisco",
+        "california",
+        "grand canyon",
+        "arizona"
+      ]
+    },
+    {
+      "type": "item",
+      "overlay": "none",
+      "photo_query": "Grand Canyon South Rim Arizona",
+      "photo_place": [
+        "united states",
+        "usa",
+        "america",
+        "san francisco",
+        "california",
+        "grand canyon",
+        "arizona"
+      ]
+    }
+  ],
+  "caption": "\n\nphoto by Unsplash"
+}

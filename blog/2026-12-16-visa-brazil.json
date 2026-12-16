@@ -1,0 +1,35 @@
+{
+  "style": "photo",
+  "size": "square",
+  "handle": "",
+  "cards": [
+    {
+      "type": "cover",
+      "overlay": "label",
+      "label": "비자 가이드 · 브라질",
+      "photo_query": "Christ the Redeemer Rio de Janeiro",
+      "photo_place": [
+        "brazil",
+        "brasil",
+        "rio de janeiro",
+        "foz do iguaçu",
+        "iguazu",
+        "iguaçu"
+      ]
+    },
+    {
+      "type": "item",
+      "overlay": "none",
+      "photo_query": "Iguazu Falls Brazil",
+      "photo_place": [
+        "brazil",
+        "brasil",
+        "rio de janeiro",
+        "foz do iguaçu",
+        "iguazu",
+        "iguaçu"
+      ]
+    }
+  ],
+  "caption": "\n\nphoto by Unsplash"
+}

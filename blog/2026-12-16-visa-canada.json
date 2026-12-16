@@ -1,0 +1,37 @@
+{
+  "style": "photo",
+  "size": "square",
+  "handle": "",
+  "cards": [
+    {
+      "type": "cover",
+      "overlay": "label",
+      "label": "비자 가이드 · 캐나다",
+      "photo_query": "Moraine Lake Banff",
+      "photo_place": [
+        "canada",
+        "banff",
+        "alberta",
+        "quebec",
+        "toronto",
+        "vancouver",
+        "québec"
+      ]
+    },
+    {
+      "type": "item",
+      "overlay": "none",
+      "photo_query": "Quebec City Old Town",
+      "photo_place": [
+        "canada",
+        "banff",
+        "alberta",
+        "quebec",
+        "toronto",
+        "vancouver",
+        "québec"
+      ]
+    }
+  ],
+  "caption": "\n\nphoto by Unsplash"
+}

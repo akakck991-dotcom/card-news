@@ -1,0 +1,35 @@
+{
+  "style": "photo",
+  "size": "square",
+  "handle": "",
+  "cards": [
+    {
+      "type": "cover",
+      "overlay": "label",
+      "label": "비자 가이드 · 칠레",
+      "photo_query": "Torres del Paine Chile",
+      "photo_place": [
+        "chile",
+        "torres del paine",
+        "patagonia",
+        "atacama",
+        "san pedro de atacama",
+        "santiago"
+      ]
+    },
+    {
+      "type": "item",
+      "overlay": "none",
+      "photo_query": "Valle de la Luna San Pedro de Atacama",
+      "photo_place": [
+        "chile",
+        "torres del paine",
+        "patagonia",
+        "atacama",
+        "san pedro de atacama",
+        "santiago"
+      ]
+    }
+  ],
+  "caption": "\n\nphoto by Unsplash"
+}

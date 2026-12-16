@@ -1,0 +1,35 @@
+{
+  "style": "photo",
+  "size": "square",
+  "handle": "",
+  "cards": [
+    {
+      "type": "cover",
+      "overlay": "label",
+      "label": "비자 가이드 · 에콰도르",
+      "photo_query": "Galapagos Islands sea lion beach",
+      "photo_place": [
+        "ecuador",
+        "galapagos",
+        "galápagos",
+        "quito",
+        "santa cruz",
+        "san cristobal"
+      ]
+    },
+    {
+      "type": "item",
+      "overlay": "none",
+      "photo_query": "Quito Basilica Ecuador",
+      "photo_place": [
+        "ecuador",
+        "galapagos",
+        "galápagos",
+        "quito",
+        "santa cruz",
+        "san cristobal"
+      ]
+    }
+  ],
+  "caption": "\n\nphoto by Unsplash"
+}

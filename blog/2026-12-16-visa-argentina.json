@@ -1,0 +1,35 @@
+{
+  "style": "photo",
+  "size": "square",
+  "handle": "",
+  "cards": [
+    {
+      "type": "cover",
+      "overlay": "label",
+      "label": "비자 가이드 · 아르헨티나",
+      "photo_query": "Perito Moreno Glacier Argentina",
+      "photo_place": [
+        "argentina",
+        "buenos aires",
+        "el calafate",
+        "patagonia",
+        "perito moreno",
+        "la boca"
+      ]
+    },
+    {
+      "type": "item",
+      "overlay": "none",
+      "photo_query": "Caminito La Boca Buenos Aires",
+      "photo_place": [
+        "argentina",
+        "buenos aires",
+        "el calafate",
+        "patagonia",
+        "perito moreno",
+        "la boca"
+      ]
+    }
+  ],
+  "caption": "\n\nphoto by Unsplash"
+}

@@ -1,0 +1,35 @@
+{
+  "style": "photo",
+  "size": "square",
+  "handle": "",
+  "cards": [
+    {
+      "type": "cover",
+      "overlay": "label",
+      "label": "비자 가이드 · 페루",
+      "photo_query": "Machu Picchu Peru",
+      "photo_place": [
+        "peru",
+        "perú",
+        "machu picchu",
+        "cusco",
+        "cuzco",
+        "vinicunca"
+      ]
+    },
+    {
+      "type": "item",
+      "overlay": "none",
+      "photo_query": "Vinicunca Rainbow Mountain Peru",
+      "photo_place": [
+        "peru",
+        "perú",
+        "machu picchu",
+        "cusco",
+        "cuzco",
+        "vinicunca"
+      ]
+    }
+  ],
+  "caption": "\n\nphoto by Unsplash"
+}
