@@ -38,9 +38,18 @@
         "venezia",
         "italy",
         "italia"
-      ]
+      ],
+      "photo": "2026-12-16-visa-italy_photos/02.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "mZQnvfPqg3o",
+        "location": "Venice, Metropolitan City of Venice, Italy",
+        "page": "https://unsplash.com/photos/white-and-brown-concrete-building-near-body-of-water-during-daytime-mZQnvfPqg3o",
+        "author": "Alana Harris",
+        "author_url": "https://unsplash.com/@alanaharris",
+        "desc": "white and brown concrete building near body of water during daytime"
+      }
     }
   ],
-  "caption": "\n\nphoto by Unsplash",
-  "_quota_stop": true
+  "caption": "\n\nphoto by Unsplash"
 }

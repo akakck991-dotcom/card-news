@@ -7,11 +7,11 @@
       "type": "cover",
       "overlay": "title",
       "label": "비자 가이드 · 독일",
-      "photo_query": "Brandenburg Gate",
+      "photo_query": "Brandenburger Tor",
       "photo_place": [
-        "brandenburg",
-        "pariser platz",
-        "berlin"
+        "brandenburger tor",
+        "brandenburg gate",
+        "pariser platz"
       ],
       "kicker": "유럽 여행 준비",
       "title": "독일 *입국 준비물*\n무비자 90일 정리",
