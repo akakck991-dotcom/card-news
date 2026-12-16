@@ -1,0 +1,39 @@
+{
+  "style": "photo",
+  "size": "square",
+  "handle": "",
+  "cards": [
+    {
+      "type": "cover",
+      "overlay": "label",
+      "label": "비자 가이드 · 피지",
+      "photo_query": "Cloud 9 Fiji floating bar",
+      "photo_place": [
+        "fiji",
+        "nadi",
+        "viti levu",
+        "mamanuca",
+        "yasawa",
+        "denarau",
+        "suva",
+        "sabeto"
+      ]
+    },
+    {
+      "type": "item",
+      "overlay": "none",
+      "photo_query": "Sabeto Mud Pool Nadi Fiji",
+      "photo_place": [
+        "fiji",
+        "nadi",
+        "viti levu",
+        "mamanuca",
+        "yasawa",
+        "denarau",
+        "suva",
+        "sabeto"
+      ]
+    }
+  ],
+  "caption": "\n\nphoto by Unsplash"
+}

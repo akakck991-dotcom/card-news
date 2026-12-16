@@ -1,0 +1,37 @@
+{
+  "style": "photo",
+  "size": "square",
+  "handle": "",
+  "cards": [
+    {
+      "type": "cover",
+      "overlay": "label",
+      "label": "비자 가이드 · 바누아투",
+      "photo_query": "Mount Yasur volcano Tanna Vanuatu",
+      "photo_place": [
+        "vanuatu",
+        "port vila",
+        "efate",
+        "tanna",
+        "yasur",
+        "espiritu santo",
+        "luganville"
+      ]
+    },
+    {
+      "type": "item",
+      "overlay": "none",
+      "photo_query": "Champagne Beach Espiritu Santo Vanuatu",
+      "photo_place": [
+        "vanuatu",
+        "port vila",
+        "efate",
+        "tanna",
+        "yasur",
+        "espiritu santo",
+        "luganville"
+      ]
+    }
+  ],
+  "caption": "\n\nphoto by Unsplash"
+}

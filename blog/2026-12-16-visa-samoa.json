@@ -1,0 +1,41 @@
+{
+  "style": "photo",
+  "size": "square",
+  "handle": "",
+  "cards": [
+    {
+      "type": "cover",
+      "overlay": "label",
+      "label": "비자 가이드 · 사모아",
+      "photo_query": "To Sua Ocean Trench Samoa",
+      "photo_place": [
+        "samoa",
+        "upolu",
+        "savaii",
+        "savai'i",
+        "apia",
+        "lalomanu",
+        "to sua",
+        "lotofaga",
+        "manono"
+      ]
+    },
+    {
+      "type": "item",
+      "overlay": "none",
+      "photo_query": "Lalomanu beach Samoa",
+      "photo_place": [
+        "samoa",
+        "upolu",
+        "savaii",
+        "savai'i",
+        "apia",
+        "lalomanu",
+        "to sua",
+        "lotofaga",
+        "manono"
+      ]
+    }
+  ],
+  "caption": "\n\nphoto by Unsplash"
+}

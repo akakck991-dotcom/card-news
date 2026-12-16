@@ -1,0 +1,43 @@
+{
+  "style": "photo",
+  "size": "square",
+  "handle": "",
+  "cards": [
+    {
+      "type": "cover",
+      "overlay": "label",
+      "label": "비자 가이드 · 뉴칼레도니아",
+      "photo_query": "Ile des Pins New Caledonia lagoon",
+      "photo_place": [
+        "new caledonia",
+        "nouvelle-caledonie",
+        "noumea",
+        "nouméa",
+        "ile des pins",
+        "île des pins",
+        "isle of pines",
+        "lifou",
+        "ouvea",
+        "grande terre"
+      ]
+    },
+    {
+      "type": "item",
+      "overlay": "none",
+      "photo_query": "Noumea Anse Vata beach",
+      "photo_place": [
+        "new caledonia",
+        "nouvelle-caledonie",
+        "noumea",
+        "nouméa",
+        "ile des pins",
+        "île des pins",
+        "isle of pines",
+        "lifou",
+        "ouvea",
+        "grande terre"
+      ]
+    }
+  ],
+  "caption": "\n\nphoto by Unsplash"
+}

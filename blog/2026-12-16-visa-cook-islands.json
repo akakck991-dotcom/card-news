@@ -1,0 +1,37 @@
+{
+  "style": "photo",
+  "size": "square",
+  "handle": "",
+  "cards": [
+    {
+      "type": "cover",
+      "overlay": "label",
+      "label": "비자 가이드 · 쿡제도",
+      "photo_query": "Aitutaki lagoon Cook Islands",
+      "photo_place": [
+        "cook islands",
+        "rarotonga",
+        "aitutaki",
+        "muri",
+        "avarua",
+        "atiu",
+        "one foot island"
+      ]
+    },
+    {
+      "type": "item",
+      "overlay": "none",
+      "photo_query": "Muri beach Rarotonga",
+      "photo_place": [
+        "cook islands",
+        "rarotonga",
+        "aitutaki",
+        "muri",
+        "avarua",
+        "atiu",
+        "one foot island"
+      ]
+    }
+  ],
+  "caption": "\n\nphoto by Unsplash"
+}

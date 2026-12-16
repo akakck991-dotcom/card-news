@@ -1,0 +1,33 @@
+{
+  "style": "photo",
+  "size": "square",
+  "handle": "",
+  "cards": [
+    {
+      "type": "cover",
+      "overlay": "label",
+      "label": "비자 가이드 · 호주",
+      "photo_query": "Sydney Opera House harbour",
+      "photo_place": [
+        "australia",
+        "sydney",
+        "new south wales",
+        "victoria",
+        "melbourne"
+      ]
+    },
+    {
+      "type": "item",
+      "overlay": "none",
+      "photo_query": "Twelve Apostles Great Ocean Road",
+      "photo_place": [
+        "australia",
+        "sydney",
+        "new south wales",
+        "victoria",
+        "melbourne"
+      ]
+    }
+  ],
+  "caption": "\n\nphoto by Unsplash"
+}

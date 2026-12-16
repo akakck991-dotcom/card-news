@@ -1,0 +1,37 @@
+{
+  "style": "photo",
+  "size": "square",
+  "handle": "",
+  "cards": [
+    {
+      "type": "cover",
+      "overlay": "label",
+      "label": "비자 가이드 · 팔라우",
+      "photo_query": "Rock Islands Palau aerial",
+      "photo_place": [
+        "palau",
+        "koror",
+        "rock islands",
+        "jellyfish lake",
+        "belau",
+        "peleliu",
+        "babeldaob"
+      ]
+    },
+    {
+      "type": "item",
+      "overlay": "none",
+      "photo_query": "Jellyfish Lake Palau",
+      "photo_place": [
+        "palau",
+        "koror",
+        "rock islands",
+        "jellyfish lake",
+        "belau",
+        "peleliu",
+        "babeldaob"
+      ]
+    }
+  ],
+  "caption": "\n\nphoto by Unsplash"
+}

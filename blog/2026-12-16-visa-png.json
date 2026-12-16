@@ -1,0 +1,37 @@
+{
+  "style": "photo",
+  "size": "square",
+  "handle": "",
+  "cards": [
+    {
+      "type": "cover",
+      "overlay": "label",
+      "label": "비자 가이드 · 파푸아뉴기니",
+      "photo_query": "Port Moresby Papua New Guinea",
+      "photo_place": [
+        "papua new guinea",
+        "png",
+        "port moresby",
+        "rabaul",
+        "kokopo",
+        "madang",
+        "east new britain"
+      ]
+    },
+    {
+      "type": "item",
+      "overlay": "none",
+      "photo_query": "Rabaul Tavurvur volcano Papua New Guinea",
+      "photo_place": [
+        "papua new guinea",
+        "png",
+        "port moresby",
+        "rabaul",
+        "kokopo",
+        "madang",
+        "east new britain"
+      ]
+    }
+  ],
+  "caption": "\n\nphoto by Unsplash"
+}

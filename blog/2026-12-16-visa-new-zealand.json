@@ -1,0 +1,35 @@
+{
+  "style": "photo",
+  "size": "square",
+  "handle": "",
+  "cards": [
+    {
+      "type": "cover",
+      "overlay": "label",
+      "label": "비자 가이드 · 뉴질랜드",
+      "photo_query": "Milford Sound Fiordland",
+      "photo_place": [
+        "new zealand",
+        "aotearoa",
+        "fiordland",
+        "milford sound",
+        "tekapo",
+        "canterbury"
+      ]
+    },
+    {
+      "type": "item",
+      "overlay": "none",
+      "photo_query": "Lake Tekapo church of the good shepherd",
+      "photo_place": [
+        "new zealand",
+        "aotearoa",
+        "fiordland",
+        "milford sound",
+        "tekapo",
+        "canterbury"
+      ]
+    }
+  ],
+  "caption": "\n\nphoto by Unsplash"
+}

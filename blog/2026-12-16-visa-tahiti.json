@@ -1,0 +1,43 @@
+{
+  "style": "photo",
+  "size": "square",
+  "handle": "",
+  "cards": [
+    {
+      "type": "cover",
+      "overlay": "label",
+      "label": "비자 가이드 · 타히티",
+      "photo_query": "Bora Bora lagoon overwater",
+      "photo_place": [
+        "french polynesia",
+        "polynésie française",
+        "tahiti",
+        "papeete",
+        "bora bora",
+        "moorea",
+        "mo'orea",
+        "rangiroa",
+        "huahine",
+        "raiatea"
+      ]
+    },
+    {
+      "type": "item",
+      "overlay": "none",
+      "photo_query": "Moorea mountains Tahiti",
+      "photo_place": [
+        "french polynesia",
+        "polynésie française",
+        "tahiti",
+        "papeete",
+        "bora bora",
+        "moorea",
+        "mo'orea",
+        "rangiroa",
+        "huahine",
+        "raiatea"
+      ]
+    }
+  ],
+  "caption": "\n\nphoto by Unsplash"
+}
