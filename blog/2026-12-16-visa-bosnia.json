@@ -37,7 +37,16 @@
       "credit": "Photo: Unsplash",
       "photo_reject": [
         "ZVwP01HBOwU"
-      ]
+      ],
+      "photo": "2026-12-16-visa-bosnia_photos/02.jpg",
+      "photo_meta": {
+        "id": "KPxUxUyYYnQ",
+        "location": "Sarajevo, Bosnia and Herzegovina",
+        "page": "https://unsplash.com/photos/a-couple-of-people-sitting-on-top-of-a-lush-green-hillside-KPxUxUyYYnQ",
+        "author": "Just SANIC",
+        "author_url": "https://unsplash.com/@sanicable",
+        "desc": "A couple of people sitting on top of a lush green hillside"
+      }
     }
   ],
   "caption": "\n\nphoto by Unsplash"

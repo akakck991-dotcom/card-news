@@ -24,7 +24,16 @@
       "photo_reject": [
         "7iXKMPl5E3Q",
         "k-toVTW__9w"
-      ]
+      ],
+      "photo": "2026-12-16-visa-germany_photos/01.jpg",
+      "photo_meta": {
+        "id": "ul9dyLkkjbU",
+        "location": "Füssen, Deutschland",
+        "page": "https://unsplash.com/photos/white-concrete-building-near-trees-and-mountain-under-white-clouds-and-blue-sky-during-daytime-ul9dyLkkjbU",
+        "author": "Marcel Strauß",
+        "author_url": "https://unsplash.com/@martzzl",
+        "desc": "white concrete building near trees and mountain under white clouds and blue sky during daytime"
+      }
     },
     {
       "type": "item",

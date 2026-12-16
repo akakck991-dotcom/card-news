@@ -34,9 +34,18 @@
       "photo_place": [
         "ksamil",
         "Ksamil"
-      ]
+      ],
+      "photo": "2026-12-16-visa-albania_photos/02.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "4VBZJ2JV54U",
+        "location": "Ksamil Beach, Ksamil, Albania",
+        "page": "https://unsplash.com/photos/beautiful-beachside-resort-on-a-sunny-day-4VBZJ2JV54U",
+        "author": "Adventure Albania",
+        "author_url": "https://unsplash.com/@adventurealbania",
+        "desc": "Beautiful beachside resort on a sunny day"
+      }
     }
   ],
-  "caption": "\n\nphoto by Unsplash",
-  "_quota_stop": true
+  "caption": "\n\nphoto by Unsplash"
 }

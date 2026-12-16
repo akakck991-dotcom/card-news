@@ -20,7 +20,16 @@
       "credit": "Photo: Unsplash",
       "photo_reject": [
         "0QtqFOIsneA"
-      ]
+      ],
+      "photo": "2026-12-16-visa-belgium_photos/01.jpg",
+      "photo_meta": {
+        "id": "4H4sQiQZsZ8",
+        "location": "Bruxelles, Belgique.",
+        "page": "https://unsplash.com/photos/people-walking-on-red-and-brown-carpet-4H4sQiQZsZ8",
+        "author": "Denis LORAIN",
+        "author_url": "https://unsplash.com/@starfoto",
+        "desc": "people walking on red and brown carpet"
+      }
     },
     {
       "type": "item",

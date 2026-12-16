@@ -1,0 +1,38 @@
+{
+  "style": "photo",
+  "size": "square",
+  "handle": "",
+  "cards": [
+    {
+      "type": "item",
+      "overlay": "none",
+      "photo_query": "airport runway airplane takeoff silhouette",
+      "photo": "2026-12-16-news-fuel-alt_photos/01.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "UnFzzzhRdjM",
+        "location": null,
+        "page": "https://unsplash.com/photos/an-empty-airport-runway-stretching-into-the-distance-UnFzzzhRdjM",
+        "author": "Jens Darup",
+        "author_url": "https://unsplash.com/@beezebugz",
+        "desc": "An empty airport runway stretching into the distance"
+      }
+    },
+    {
+      "type": "item",
+      "overlay": "none",
+      "photo_query": "view above clouds from airplane window blue sky",
+      "photo": "2026-12-16-news-fuel-alt_photos/02.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "rvXVeOvHoPI",
+        "location": null,
+        "page": "https://unsplash.com/photos/clouds-through-airplane-window-rvXVeOvHoPI",
+        "author": "Maria Lupan",
+        "author_url": "https://unsplash.com/@luandmario",
+        "desc": "A view of white clouds and blue sky through an airplane window"
+      }
+    }
+  ],
+  "caption": "\n\nphoto by Unsplash"
+}

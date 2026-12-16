@@ -33,7 +33,17 @@
       "photo_query": "Budva old town",
       "photo_place": [
         "budva"
-      ]
+      ],
+      "photo": "2026-12-16-visa-montenegro_photos/02.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "tdBZTM9qQTk",
+        "location": "Budva, Montenegro",
+        "page": "https://unsplash.com/photos/a-small-town-on-the-shore-of-a-body-of-water-tdBZTM9qQTk",
+        "author": "Siret Jakšić",
+        "author_url": "https://unsplash.com/@siret",
+        "desc": "A small town on the shore of a body of water"
+      }
     }
   ],
   "caption": "\n\nphoto by Unsplash"
