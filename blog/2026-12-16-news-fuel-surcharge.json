@@ -1,0 +1,27 @@
+{
+  "style": "photo",
+  "size": "square",
+  "handle": "",
+  "cards": [
+    {
+      "type": "cover",
+      "overlay": "title",
+      "kicker": "항공권 살 때 체크",
+      "title": "*1월 유류할증료*\n인하 총정리",
+      "badge": "2027년 1월 발권 기준",
+      "title_size": 92,
+      "photo_query": "airplane wing above clouds",
+      "credit": "Photo: Unsplash",
+      "photo": "2026-12-16-news-fuel-surcharge_photos/01.jpg",
+      "photo_meta": {
+        "id": "H7ZY2V-GCGM",
+        "location": null,
+        "page": "https://unsplash.com/photos/the-wing-of-an-airplane-flying-above-the-clouds-H7ZY2V-GCGM",
+        "author": "Ch Photography",
+        "author_url": "https://unsplash.com/@ch_photography",
+        "desc": "the wing of an airplane flying above the clouds"
+      }
+    }
+  ],
+  "caption": "\n\nphoto by Unsplash"
+}
