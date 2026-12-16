@@ -34,9 +34,18 @@
       "photo_place": [
         "kinderdijk",
         "Kinderdijk"
-      ]
+      ],
+      "photo": "2026-12-16-visa-netherlands_photos/02.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "vRYAZ7_Ld9Y",
+        "location": "Kinderdijk, Netherlands",
+        "page": "https://unsplash.com/photos/a-windmill-in-the-middle-of-a-grassy-field-vRYAZ7_Ld9Y",
+        "author": "Untitled Photo",
+        "author_url": "https://unsplash.com/@untitledphoto",
+        "desc": "a windmill in the middle of a grassy field"
+      }
     }
   ],
-  "caption": "\n\nphoto by Unsplash",
-  "_quota_stop": true
+  "caption": "\n\nphoto by Unsplash"
 }

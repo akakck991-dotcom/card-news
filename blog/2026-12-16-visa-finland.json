@@ -7,12 +7,10 @@
       "type": "cover",
       "overlay": "title",
       "label": "비자 가이드 · 핀란드",
-      "photo_query": "Helsinki Cathedral Senate Square",
+      "photo_query": "Helsinki Cathedral",
       "photo_place": [
         "helsinki",
-        "helsingfors",
-        "finland",
-        "suomi"
+        "helsingfors"
       ],
       "kicker": "유럽 여행 준비",
       "title": "핀란드 *입국 준비물*\n자동출입국 정리",
@@ -32,5 +30,6 @@
       ]
     }
   ],
-  "caption": "\n\nphoto by Unsplash"
+  "caption": "\n\nphoto by Unsplash",
+  "_quota_stop": true
 }

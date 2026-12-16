@@ -64,7 +64,7 @@ def run(post, src):
             if not res:
                 qs = urllib.parse.urlencode({"query": q, "per_page": 10, "content_filter": "high"})
                 res = get(f"{API}/search/photos?{qs}")["results"]
-            res = [r for r in res if r["id"] not in used]
+            res = [r for r in res if r["id"] not in used and r["id"] not in c.get("photo_reject", [])]
             place = [w.lower() for w in c.get("photo_place", [])]
             p = None
             if place:  # 촬영 위치가 실제 장소와 맞는 사진만 사용 (최대 5장 확인)

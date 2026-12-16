@@ -15,7 +15,17 @@
       "kicker": "유럽 여행 준비",
       "title": "헝가리 *입국 준비물*\n고속도로 통행권",
       "badge": "2026년 12월 기준",
-      "title_size": 92
+      "title_size": 92,
+      "photo": "2026-12-16-visa-hungary_photos/01.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "JUbXJpKr_1k",
+        "location": "Budapest, Hungary",
+        "page": "https://unsplash.com/photos/hungarian-parliament-building-and-chain-bridge-over-danube-at-night-JUbXJpKr_1k",
+        "author": "Lok Kwan",
+        "author_url": "https://unsplash.com/@lok_kwan",
+        "desc": "Hungarian parliament building and chain bridge over danube at night"
+      }
     },
     {
       "type": "item",
@@ -24,7 +34,17 @@
       "photo_place": [
         "budapest",
         "Halászbástya"
-      ]
+      ],
+      "photo": "2026-12-16-visa-hungary_photos/02.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "nxEQJzHQMJ0",
+        "location": "Budapest, Wekerle Sándor utca 1, 1051 Hungary, Hungary",
+        "page": "https://unsplash.com/photos/helsinki-cathedral-at-night-time-nxEQJzHQMJ0",
+        "author": "Alana Harris",
+        "author_url": "https://unsplash.com/@alanaharris",
+        "desc": "Helsinki Cathedral at night time"
+      }
     }
   ],
   "caption": "\n\nphoto by Unsplash"
