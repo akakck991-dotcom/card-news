@@ -43,7 +43,16 @@
       "credit": "Photo: Unsplash",
       "photo_reject": [
         "vnN1gVD8jIA"
-      ]
+      ],
+      "photo": "2026-12-16-visa-sweden_photos/02.jpg",
+      "photo_meta": {
+        "id": "qYXmOe0ok8k",
+        "location": "Abisko, Sweden",
+        "page": "https://unsplash.com/photos/green-lights-in-the-sky-qYXmOe0ok8k",
+        "author": "Jian Liu",
+        "author_url": "https://unsplash.com/@jian_leo",
+        "desc": "green lights in the sky"
+      }
     }
   ],
   "caption": "\n\nphoto by Unsplash"

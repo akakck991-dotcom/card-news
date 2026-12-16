@@ -5,7 +5,7 @@
   "cards": [
     {
       "type": "cover",
-      "overlay": "label",
+      "overlay": "title",
       "label": "비자 가이드 · 태국",
       "photo_query": "Wat Arun Bangkok",
       "photo_place": [
@@ -21,7 +21,11 @@
         "author": "Wanghao SANG",
         "author_url": "https://unsplash.com/@starsang",
         "desc": "A majestic temple stands tall under a cloudy sky"
-      }
+      },
+      "kicker": "태국 여행 준비",
+      "title": "*TDAC 입국신고서*\n작성법 총정리",
+      "badge": "2026년 12월 기준",
+      "title_size": 92
     },
     {
       "type": "item",

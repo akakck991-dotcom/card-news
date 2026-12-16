@@ -7,11 +7,9 @@
       "type": "cover",
       "overlay": "title",
       "label": "비자 가이드 · 독일",
-      "photo_query": "Brandenburger Tor",
+      "photo_query": "Brandenburg Gate Berlin",
       "photo_place": [
-        "brandenburger tor",
-        "brandenburg gate",
-        "pariser platz"
+        "berlin"
       ],
       "kicker": "유럽 여행 준비",
       "title": "독일 *무비자 입국*\n조건·준비물 정리",
