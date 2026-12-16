@@ -1,0 +1,27 @@
+{
+  "style": "photo",
+  "size": "square",
+  "handle": "",
+  "cards": [
+    {
+      "type": "cover",
+      "overlay": "label",
+      "label": "비자 가이드 · 세르비아",
+      "photo_query": "Belgrade Fortress Kalemegdan",
+      "photo_place": [
+        "belgrade",
+        "Beograd"
+      ]
+    },
+    {
+      "type": "item",
+      "overlay": "none",
+      "photo_query": "Novi Sad Petrovaradin Fortress",
+      "photo_place": [
+        "novi sad",
+        "Нови Сад"
+      ]
+    }
+  ],
+  "caption": "\n\nphoto by Unsplash"
+}

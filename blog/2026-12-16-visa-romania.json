@@ -1,0 +1,27 @@
+{
+  "style": "photo",
+  "size": "square",
+  "handle": "",
+  "cards": [
+    {
+      "type": "cover",
+      "overlay": "label",
+      "label": "비자 가이드 · 루마니아",
+      "photo_query": "Bucharest Palace of the Parliament",
+      "photo_place": [
+        "bucharest",
+        "București"
+      ]
+    },
+    {
+      "type": "item",
+      "overlay": "none",
+      "photo_query": "Bran Castle Transylvania",
+      "photo_place": [
+        "bran",
+        "Bran"
+      ]
+    }
+  ],
+  "caption": "\n\nphoto by Unsplash"
+}

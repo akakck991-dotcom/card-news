@@ -1,0 +1,27 @@
+{
+  "style": "photo",
+  "size": "square",
+  "handle": "",
+  "cards": [
+    {
+      "type": "cover",
+      "overlay": "label",
+      "label": "비자 가이드 · 폴란드",
+      "photo_query": "Krakow Main Square",
+      "photo_place": [
+        "krakow",
+        "Kraków"
+      ]
+    },
+    {
+      "type": "item",
+      "overlay": "none",
+      "photo_query": "Warsaw Old Town",
+      "photo_place": [
+        "warsaw",
+        "Warszawa"
+      ]
+    }
+  ],
+  "caption": "\n\nphoto by Unsplash"
+}

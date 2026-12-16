@@ -1,0 +1,32 @@
+{
+  "style": "photo",
+  "size": "square",
+  "handle": "",
+  "cards": [
+    {
+      "type": "cover",
+      "overlay": "label",
+      "label": "비자 가이드 · 핀란드",
+      "photo_query": "Helsinki Cathedral Senate Square",
+      "photo_place": [
+        "helsinki",
+        "helsingfors",
+        "finland",
+        "suomi"
+      ]
+    },
+    {
+      "type": "item",
+      "overlay": "none",
+      "photo_query": "Rovaniemi Lapland snow",
+      "photo_place": [
+        "rovaniemi",
+        "lapland",
+        "lappi",
+        "finland",
+        "suomi"
+      ]
+    }
+  ],
+  "caption": "\n\nphoto by Unsplash"
+}

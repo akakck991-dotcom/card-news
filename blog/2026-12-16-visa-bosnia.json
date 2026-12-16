@@ -1,0 +1,27 @@
+{
+  "style": "photo",
+  "size": "square",
+  "handle": "",
+  "cards": [
+    {
+      "type": "cover",
+      "overlay": "label",
+      "label": "비자 가이드 · 보스니아 헤르체고비나",
+      "photo_query": "Mostar Old Bridge Stari Most",
+      "photo_place": [
+        "mostar",
+        "Mostar"
+      ]
+    },
+    {
+      "type": "item",
+      "overlay": "none",
+      "photo_query": "Sarajevo Bascarsija",
+      "photo_place": [
+        "sarajevo",
+        "Sarajevo"
+      ]
+    }
+  ],
+  "caption": "\n\nphoto by Unsplash"
+}

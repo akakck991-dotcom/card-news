@@ -1,0 +1,33 @@
+{
+  "style": "photo",
+  "size": "square",
+  "handle": "",
+  "cards": [
+    {
+      "type": "cover",
+      "overlay": "label",
+      "label": "비자 가이드 · 덴마크",
+      "photo_query": "Nyhavn Copenhagen",
+      "photo_place": [
+        "nyhavn",
+        "copenhagen",
+        "københavn",
+        "denmark",
+        "danmark"
+      ]
+    },
+    {
+      "type": "item",
+      "overlay": "none",
+      "photo_query": "Frederiksborg Castle Hillerød",
+      "photo_place": [
+        "frederiksborg",
+        "hillerød",
+        "hillerod",
+        "denmark",
+        "danmark"
+      ]
+    }
+  ],
+  "caption": "\n\nphoto by Unsplash"
+}

@@ -1,0 +1,27 @@
+{
+  "style": "photo",
+  "size": "square",
+  "handle": "",
+  "cards": [
+    {
+      "type": "cover",
+      "overlay": "label",
+      "label": "비자 가이드 · 몬테네그로",
+      "photo_query": "Kotor Bay old town",
+      "photo_place": [
+        "kotor",
+        "Kotor"
+      ]
+    },
+    {
+      "type": "item",
+      "overlay": "none",
+      "photo_query": "Sveti Stefan Budva",
+      "photo_place": [
+        "budva",
+        "Budva"
+      ]
+    }
+  ],
+  "caption": "\n\nphoto by Unsplash"
+}

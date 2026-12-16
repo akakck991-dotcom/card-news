@@ -1,0 +1,32 @@
+{
+  "style": "photo",
+  "size": "square",
+  "handle": "",
+  "cards": [
+    {
+      "type": "cover",
+      "overlay": "label",
+      "label": "비자 가이드 · 스웨덴",
+      "photo_query": "Gamla Stan Stockholm",
+      "photo_place": [
+        "gamla stan",
+        "stockholm",
+        "sweden",
+        "sverige"
+      ]
+    },
+    {
+      "type": "item",
+      "overlay": "none",
+      "photo_query": "Kiruna Abisko northern lights",
+      "photo_place": [
+        "abisko",
+        "kiruna",
+        "lapland",
+        "sweden",
+        "sverige"
+      ]
+    }
+  ],
+  "caption": "\n\nphoto by Unsplash"
+}

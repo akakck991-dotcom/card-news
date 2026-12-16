@@ -1,0 +1,27 @@
+{
+  "style": "photo",
+  "size": "square",
+  "handle": "",
+  "cards": [
+    {
+      "type": "cover",
+      "overlay": "label",
+      "label": "비자 가이드 · 불가리아",
+      "photo_query": "Sofia Alexander Nevsky Cathedral",
+      "photo_place": [
+        "sofia",
+        "София"
+      ]
+    },
+    {
+      "type": "item",
+      "overlay": "none",
+      "photo_query": "Rila Monastery",
+      "photo_place": [
+        "rila",
+        "Рилски манастир"
+      ]
+    }
+  ],
+  "caption": "\n\nphoto by Unsplash"
+}

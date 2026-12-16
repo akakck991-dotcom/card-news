@@ -1,0 +1,27 @@
+{
+  "style": "photo",
+  "size": "square",
+  "handle": "",
+  "cards": [
+    {
+      "type": "cover",
+      "overlay": "label",
+      "label": "비자 가이드 · 벨기에",
+      "photo_query": "Brussels Grand Place",
+      "photo_place": [
+        "brussels",
+        "Bruxelles"
+      ]
+    },
+    {
+      "type": "item",
+      "overlay": "none",
+      "photo_query": "Bruges canal",
+      "photo_place": [
+        "bruges",
+        "Brugge"
+      ]
+    }
+  ],
+  "caption": "\n\nphoto by Unsplash"
+}

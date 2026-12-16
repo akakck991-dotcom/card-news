@@ -1,0 +1,33 @@
+{
+  "style": "photo",
+  "size": "square",
+  "handle": "",
+  "cards": [
+    {
+      "type": "cover",
+      "overlay": "label",
+      "label": "비자 가이드 · 노르웨이",
+      "photo_query": "Geirangerfjord Norway",
+      "photo_place": [
+        "geiranger",
+        "geirangerfjord",
+        "stranda",
+        "norway",
+        "norge"
+      ]
+    },
+    {
+      "type": "item",
+      "overlay": "none",
+      "photo_query": "Reine Lofoten Norway",
+      "photo_place": [
+        "reine",
+        "lofoten",
+        "moskenes",
+        "norway",
+        "norge"
+      ]
+    }
+  ],
+  "caption": "\n\nphoto by Unsplash"
+}

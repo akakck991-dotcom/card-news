@@ -1,0 +1,33 @@
+{
+  "style": "photo",
+  "size": "square",
+  "handle": "",
+  "cards": [
+    {
+      "type": "cover",
+      "overlay": "label",
+      "label": "비자 가이드 · 아이슬란드",
+      "photo_query": "Skogafoss waterfall Iceland",
+      "photo_place": [
+        "skógafoss",
+        "skogafoss",
+        "iceland",
+        "ísland"
+      ]
+    },
+    {
+      "type": "item",
+      "overlay": "none",
+      "photo_query": "Hallgrimskirkja Reykjavik",
+      "photo_place": [
+        "hallgrímskirkja",
+        "hallgrimskirkja",
+        "reykjavík",
+        "reykjavik",
+        "iceland",
+        "ísland"
+      ]
+    }
+  ],
+  "caption": "\n\nphoto by Unsplash"
+}
