@@ -1,0 +1,27 @@
+{
+  "style": "photo",
+  "size": "square",
+  "handle": "",
+  "cards": [
+    {
+      "type": "cover",
+      "overlay": "label",
+      "label": "비자 가이드 · 우간다",
+      "photo_query": "Murchison Falls Uganda",
+      "photo_place": [
+        "murchison",
+        "Murchison Falls"
+      ]
+    },
+    {
+      "type": "item",
+      "overlay": "none",
+      "photo_query": "Bwindi Impenetrable Forest Uganda",
+      "photo_place": [
+        "bwindi",
+        "Bwindi"
+      ]
+    }
+  ],
+  "caption": "\n\nphoto by Unsplash"
+}

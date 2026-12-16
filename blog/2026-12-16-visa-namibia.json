@@ -1,0 +1,33 @@
+{
+  "style": "photo",
+  "size": "square",
+  "handle": "",
+  "cards": [
+    {
+      "type": "cover",
+      "overlay": "label",
+      "label": "비자 가이드 · 나미비아",
+      "photo_query": "Sossusvlei dunes Namibia",
+      "photo_place": [
+        "namibia",
+        "sossusvlei",
+        "deadvlei",
+        "namib",
+        "swakopmund"
+      ]
+    },
+    {
+      "type": "item",
+      "overlay": "none",
+      "photo_query": "Deadvlei Namib desert",
+      "photo_place": [
+        "namibia",
+        "sossusvlei",
+        "deadvlei",
+        "namib",
+        "swakopmund"
+      ]
+    }
+  ],
+  "caption": "\n\nphoto by Unsplash"
+}

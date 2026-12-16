@@ -1,0 +1,27 @@
+{
+  "style": "photo",
+  "size": "square",
+  "handle": "",
+  "cards": [
+    {
+      "type": "cover",
+      "overlay": "label",
+      "label": "비자 가이드 · 탄자니아",
+      "photo_query": "Mount Kilimanjaro Tanzania",
+      "photo_place": [
+        "kilimanjaro",
+        "Kilimanjaro"
+      ]
+    },
+    {
+      "type": "item",
+      "overlay": "none",
+      "photo_query": "Stone Town Zanzibar",
+      "photo_place": [
+        "zanzibar",
+        "Zanzibar"
+      ]
+    }
+  ],
+  "caption": "\n\nphoto by Unsplash"
+}

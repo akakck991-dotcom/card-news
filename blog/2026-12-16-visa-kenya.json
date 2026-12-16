@@ -1,0 +1,27 @@
+{
+  "style": "photo",
+  "size": "square",
+  "handle": "",
+  "cards": [
+    {
+      "type": "cover",
+      "overlay": "label",
+      "label": "비자 가이드 · 케냐",
+      "photo_query": "Maasai Mara savanna Kenya",
+      "photo_place": [
+        "maasai mara",
+        "Maasai Mara"
+      ]
+    },
+    {
+      "type": "item",
+      "overlay": "none",
+      "photo_query": "Mount Kenya landscape",
+      "photo_place": [
+        "mount kenya",
+        "Mount Kenya"
+      ]
+    }
+  ],
+  "caption": "\n\nphoto by Unsplash"
+}

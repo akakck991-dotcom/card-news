@@ -1,0 +1,33 @@
+{
+  "style": "photo",
+  "size": "square",
+  "handle": "",
+  "cards": [
+    {
+      "type": "cover",
+      "overlay": "label",
+      "label": "비자 가이드 · 보츠와나",
+      "photo_query": "Okavango Delta Botswana",
+      "photo_place": [
+        "botswana",
+        "okavango",
+        "chobe",
+        "kasane",
+        "maun"
+      ]
+    },
+    {
+      "type": "item",
+      "overlay": "none",
+      "photo_query": "Chobe River elephants Botswana",
+      "photo_place": [
+        "botswana",
+        "okavango",
+        "chobe",
+        "kasane",
+        "maun"
+      ]
+    }
+  ],
+  "caption": "\n\nphoto by Unsplash"
+}

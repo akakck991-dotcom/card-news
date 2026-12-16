@@ -1,0 +1,27 @@
+{
+  "style": "photo",
+  "size": "square",
+  "handle": "",
+  "cards": [
+    {
+      "type": "cover",
+      "overlay": "label",
+      "label": "비자 가이드 · 르완다",
+      "photo_query": "Volcanoes National Park Rwanda",
+      "photo_place": [
+        "volcanoes",
+        "Musanze"
+      ]
+    },
+    {
+      "type": "item",
+      "overlay": "none",
+      "photo_query": "Lake Kivu Rwanda",
+      "photo_place": [
+        "kivu",
+        "Lake Kivu"
+      ]
+    }
+  ],
+  "caption": "\n\nphoto by Unsplash"
+}

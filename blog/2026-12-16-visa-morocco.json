@@ -1,0 +1,27 @@
+{
+  "style": "photo",
+  "size": "square",
+  "handle": "",
+  "cards": [
+    {
+      "type": "cover",
+      "overlay": "label",
+      "label": "비자 가이드 · 모로코",
+      "photo_query": "Chefchaouen blue city Morocco",
+      "photo_place": [
+        "chefchaouen",
+        "شفشاون"
+      ]
+    },
+    {
+      "type": "item",
+      "overlay": "none",
+      "photo_query": "Ait Benhaddou kasbah Morocco",
+      "photo_place": [
+        "ait benhaddou",
+        "آيت بن حدو"
+      ]
+    }
+  ],
+  "caption": "\n\nphoto by Unsplash"
+}

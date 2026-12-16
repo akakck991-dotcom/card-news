@@ -1,0 +1,33 @@
+{
+  "style": "photo",
+  "size": "square",
+  "handle": "",
+  "cards": [
+    {
+      "type": "cover",
+      "overlay": "label",
+      "label": "비자 가이드 · 짐바브웨",
+      "photo_query": "Victoria Falls Zimbabwe",
+      "photo_place": [
+        "zimbabwe",
+        "victoria falls",
+        "great zimbabwe",
+        "masvingo",
+        "hwange"
+      ]
+    },
+    {
+      "type": "item",
+      "overlay": "none",
+      "photo_query": "Great Zimbabwe ruins",
+      "photo_place": [
+        "zimbabwe",
+        "victoria falls",
+        "great zimbabwe",
+        "masvingo",
+        "hwange"
+      ]
+    }
+  ],
+  "caption": "\n\nphoto by Unsplash"
+}

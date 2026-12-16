@@ -1,0 +1,33 @@
+{
+  "style": "photo",
+  "size": "square",
+  "handle": "",
+  "cards": [
+    {
+      "type": "cover",
+      "overlay": "label",
+      "label": "비자 가이드 · 남아프리카공화국",
+      "photo_query": "Table Mountain Cape Town",
+      "photo_place": [
+        "south africa",
+        "cape town",
+        "table mountain",
+        "cape point",
+        "western cape"
+      ]
+    },
+    {
+      "type": "item",
+      "overlay": "none",
+      "photo_query": "Cape of Good Hope Cape Point",
+      "photo_place": [
+        "south africa",
+        "cape town",
+        "table mountain",
+        "cape point",
+        "western cape"
+      ]
+    }
+  ],
+  "caption": "\n\nphoto by Unsplash"
+}

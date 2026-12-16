@@ -1,0 +1,33 @@
+{
+  "style": "photo",
+  "size": "square",
+  "handle": "",
+  "cards": [
+    {
+      "type": "cover",
+      "overlay": "label",
+      "label": "비자 가이드 · 잠비아",
+      "photo_query": "Victoria Falls Zambia Livingstone",
+      "photo_place": [
+        "zambia",
+        "livingstone",
+        "victoria falls",
+        "luangwa",
+        "mosi-oa-tunya"
+      ]
+    },
+    {
+      "type": "item",
+      "overlay": "none",
+      "photo_query": "South Luangwa National Park Zambia",
+      "photo_place": [
+        "zambia",
+        "livingstone",
+        "victoria falls",
+        "luangwa",
+        "mosi-oa-tunya"
+      ]
+    }
+  ],
+  "caption": "\n\nphoto by Unsplash"
+}

@@ -1,0 +1,37 @@
+{
+  "style": "photo",
+  "size": "square",
+  "handle": "",
+  "cards": [
+    {
+      "type": "cover",
+      "overlay": "label",
+      "label": "비자 가이드 · 모리셔스",
+      "photo_query": "Le Morne Brabant Mauritius",
+      "photo_place": [
+        "mauritius",
+        "maurice",
+        "le morne",
+        "chamarel",
+        "port louis",
+        "black river",
+        "rivière noire"
+      ]
+    },
+    {
+      "type": "item",
+      "overlay": "none",
+      "photo_query": "Chamarel Seven Coloured Earth Mauritius",
+      "photo_place": [
+        "mauritius",
+        "maurice",
+        "le morne",
+        "chamarel",
+        "port louis",
+        "black river",
+        "rivière noire"
+      ]
+    }
+  ],
+  "caption": "\n\nphoto by Unsplash"
+}

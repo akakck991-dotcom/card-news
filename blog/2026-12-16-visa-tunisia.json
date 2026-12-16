@@ -1,0 +1,27 @@
+{
+  "style": "photo",
+  "size": "square",
+  "handle": "",
+  "cards": [
+    {
+      "type": "cover",
+      "overlay": "label",
+      "label": "비자 가이드 · 튀니지",
+      "photo_query": "Sidi Bou Said Tunisia",
+      "photo_place": [
+        "sidi bou said",
+        "سيدي بو سعيد"
+      ]
+    },
+    {
+      "type": "item",
+      "overlay": "none",
+      "photo_query": "Amphitheatre of El Jem Tunisia",
+      "photo_place": [
+        "el jem",
+        "الجم"
+      ]
+    }
+  ],
+  "caption": "\n\nphoto by Unsplash"
+}

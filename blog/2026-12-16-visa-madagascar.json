@@ -1,0 +1,35 @@
+{
+  "style": "photo",
+  "size": "square",
+  "handle": "",
+  "cards": [
+    {
+      "type": "cover",
+      "overlay": "label",
+      "label": "비자 가이드 · 마다가스카르",
+      "photo_query": "Avenue of the Baobabs Morondava Madagascar",
+      "photo_place": [
+        "madagascar",
+        "morondava",
+        "menabe",
+        "bemaraha",
+        "antananarivo",
+        "madagasikara"
+      ]
+    },
+    {
+      "type": "item",
+      "overlay": "none",
+      "photo_query": "Tsingy de Bemaraha Madagascar",
+      "photo_place": [
+        "madagascar",
+        "morondava",
+        "menabe",
+        "bemaraha",
+        "antananarivo",
+        "madagasikara"
+      ]
+    }
+  ],
+  "caption": "\n\nphoto by Unsplash"
+}

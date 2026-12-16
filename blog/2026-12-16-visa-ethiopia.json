@@ -1,0 +1,33 @@
+{
+  "style": "photo",
+  "size": "square",
+  "handle": "",
+  "cards": [
+    {
+      "type": "cover",
+      "overlay": "label",
+      "label": "비자 가이드 · 에티오피아",
+      "photo_query": "Addis Ababa Holy Trinity Cathedral Ethiopia",
+      "photo_place": [
+        "ethiopia",
+        "addis ababa",
+        "entoto",
+        "አዲስ አበባ",
+        "ኢትዮጵያ"
+      ]
+    },
+    {
+      "type": "item",
+      "overlay": "none",
+      "photo_query": "Entoto Addis Ababa Ethiopia",
+      "photo_place": [
+        "ethiopia",
+        "addis ababa",
+        "entoto",
+        "አዲስ አበባ",
+        "ኢትዮጵያ"
+      ]
+    }
+  ],
+  "caption": "\n\nphoto by Unsplash"
+}

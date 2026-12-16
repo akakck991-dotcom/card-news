@@ -1,0 +1,37 @@
+{
+  "style": "photo",
+  "size": "square",
+  "handle": "",
+  "cards": [
+    {
+      "type": "cover",
+      "overlay": "label",
+      "label": "비자 가이드 · 세이셸",
+      "photo_query": "Anse Source d'Argent La Digue Seychelles",
+      "photo_place": [
+        "seychelles",
+        "la digue",
+        "praslin",
+        "mahé",
+        "mahe",
+        "victoria",
+        "sesel"
+      ]
+    },
+    {
+      "type": "item",
+      "overlay": "none",
+      "photo_query": "Vallee de Mai Praslin Seychelles",
+      "photo_place": [
+        "seychelles",
+        "la digue",
+        "praslin",
+        "mahé",
+        "mahe",
+        "victoria",
+        "sesel"
+      ]
+    }
+  ],
+  "caption": "\n\nphoto by Unsplash"
+}
