@@ -30,12 +30,13 @@
     {
       "type": "item",
       "overlay": "none",
-      "photo_query": "Rugova Canyon Kosovo",
+      "photo_query": "Pristina Kosovo",
       "photo_place": [
-        "rugova",
-        "Rugovë"
-      ],
-      "photo_missing": true
+        "prishtin",
+        "pristina",
+        "kosovo",
+        "kosova"
+      ]
     }
   ],
   "caption": "\n\nphoto by Unsplash"
