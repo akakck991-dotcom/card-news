@@ -7,19 +7,22 @@
       "type": "cover",
       "overlay": "title",
       "kicker": "항공권 살 때 체크",
-      "title": "*1월 유류할증료*\n인하 총정리",
+      "title": "대한항공 *유류할증료*\n1월 인하 정리",
       "badge": "2027년 1월 발권 기준",
       "title_size": 92,
-      "photo_query": "airplane wing above clouds",
+      "photo_query": "clouds sunset view from airplane window",
       "credit": "Photo: Unsplash",
+      "photo_reject": [
+        "H7ZY2V-GCGM"
+      ],
       "photo": "2026-12-16-news-fuel-surcharge_photos/01.jpg",
       "photo_meta": {
-        "id": "H7ZY2V-GCGM",
+        "id": "ACr71_KSTAU",
         "location": null,
-        "page": "https://unsplash.com/photos/the-wing-of-an-airplane-flying-above-the-clouds-H7ZY2V-GCGM",
-        "author": "Ch Photography",
-        "author_url": "https://unsplash.com/@ch_photography",
-        "desc": "the wing of an airplane flying above the clouds"
+        "page": "https://unsplash.com/photos/an-airplane-window-with-a-view-of-the-sky-ACr71_KSTAU",
+        "author": "Nils Mahler",
+        "author_url": "https://unsplash.com/@sir_locke",
+        "desc": "an airplane window with a view of the sky"
       }
     }
   ],
