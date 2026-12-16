@@ -19,7 +19,17 @@
       "kicker": "남미 여행 준비",
       "title": "브라질 *무비자 입국*\n조건·준비물 정리",
       "badge": "2026년 12월 기준",
-      "title_size": 92
+      "title_size": 92,
+      "photo": "2026-12-16-visa-brazil_photos/01.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "K24XEiGfjvk",
+        "location": "Rio de Janeiro, Rio de Janeiro, Brazil",
+        "page": "https://unsplash.com/photos/a-statue-of-a-person-K24XEiGfjvk",
+        "author": "Gineton Rodrigues",
+        "author_url": "https://unsplash.com/@gineton",
+        "desc": "a statue of a person"
+      }
     },
     {
       "type": "item",
@@ -32,7 +42,17 @@
         "foz do iguaçu",
         "iguazu",
         "iguaçu"
-      ]
+      ],
+      "photo": "2026-12-16-visa-brazil_photos/02.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "6l2S5R4TUnc",
+        "location": "Iguazu Falls",
+        "page": "https://unsplash.com/photos/iguazu-falls-with-trees-and-bushes-6l2S5R4TUnc",
+        "author": "Nadine Marfurt",
+        "author_url": "https://unsplash.com/@nadine3",
+        "desc": "Iguazu Falls with trees and bushes"
+      }
     }
   ],
   "caption": "\n\nphoto by Unsplash"

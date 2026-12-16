@@ -41,7 +41,17 @@
         "azerbaijan",
         "azərbaycan",
         "icheri"
-      ]
+      ],
+      "photo": "2026-12-16-visa-azerbaijan_photos/02.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "AOWi0OXBUQo",
+        "location": "Icherisheher st., İstiqlaliyyət, Baku, Azerbaijan",
+        "page": "https://unsplash.com/photos/brown-brick-building-during-daytime-AOWi0OXBUQo",
+        "author": "Azar Kazimli",
+        "author_url": "https://unsplash.com/@kazzimli",
+        "desc": "brown brick building during daytime"
+      }
     }
   ],
   "caption": "\n\nphoto by Unsplash"

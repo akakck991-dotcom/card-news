@@ -41,7 +41,17 @@
         "arizona",
         "united states",
         "usa"
-      ]
+      ],
+      "photo": "2026-12-16-visa-usa_photos/02.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "ZH9k1VWdbfg",
+        "location": "Grand Canyon, Grand Canyon, United States",
+        "page": "https://unsplash.com/photos/a-view-of-the-grand-canyon-of-the-grand-canyon-ZH9k1VWdbfg",
+        "author": "merritt",
+        "author_url": "https://unsplash.com/@merrittebrown",
+        "desc": "a view of the grand canyon of the grand canyon"
+      }
     }
   ],
   "caption": "\n\nphoto by Unsplash"
