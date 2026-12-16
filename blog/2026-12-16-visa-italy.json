@@ -1,0 +1,31 @@
+{
+  "style": "photo",
+  "size": "square",
+  "handle": "",
+  "cards": [
+    {
+      "type": "cover",
+      "overlay": "label",
+      "label": "비자 가이드 · 이탈리아",
+      "photo_query": "Colosseum Rome",
+      "photo_place": [
+        "rome",
+        "roma",
+        "italy",
+        "italia"
+      ]
+    },
+    {
+      "type": "item",
+      "overlay": "none",
+      "photo_query": "Grand Canal Venice",
+      "photo_place": [
+        "venice",
+        "venezia",
+        "italy",
+        "italia"
+      ]
+    }
+  ],
+  "caption": "\n\nphoto by Unsplash"
+}

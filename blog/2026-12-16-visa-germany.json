@@ -1,0 +1,32 @@
+{
+  "style": "photo",
+  "size": "square",
+  "handle": "",
+  "cards": [
+    {
+      "type": "cover",
+      "overlay": "label",
+      "label": "비자 가이드 · 독일",
+      "photo_query": "Brandenburg Gate Berlin",
+      "photo_place": [
+        "berlin",
+        "germany",
+        "deutschland"
+      ]
+    },
+    {
+      "type": "item",
+      "overlay": "none",
+      "photo_query": "Neuschwanstein Castle Bavaria",
+      "photo_place": [
+        "neuschwanstein",
+        "schwangau",
+        "bavaria",
+        "bayern",
+        "germany",
+        "deutschland"
+      ]
+    }
+  ],
+  "caption": "\n\nphoto by Unsplash"
+}

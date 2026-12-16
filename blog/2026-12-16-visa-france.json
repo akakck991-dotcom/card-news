@@ -1,0 +1,30 @@
+{
+  "style": "photo",
+  "size": "square",
+  "handle": "",
+  "cards": [
+    {
+      "type": "cover",
+      "overlay": "label",
+      "label": "비자 가이드 · 프랑스",
+      "photo_query": "Eiffel Tower Paris",
+      "photo_place": [
+        "paris",
+        "france",
+        "french"
+      ]
+    },
+    {
+      "type": "item",
+      "overlay": "none",
+      "photo_query": "Mont Saint-Michel Normandy",
+      "photo_place": [
+        "mont saint-michel",
+        "normandy",
+        "normandie",
+        "france"
+      ]
+    }
+  ],
+  "caption": "\n\nphoto by Unsplash"
+}
