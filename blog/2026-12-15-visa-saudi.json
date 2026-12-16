@@ -7,14 +7,24 @@
       "type": "cover",
       "overlay": "label",
       "label": "비자 가이드 · 사우디아라비아",
-      "photo_query": "Hegra AlUla Saudi Arabia",
+      "photo_query": "Jeddah corniche",
       "photo_place": [
         "saudi arabia",
         "السعودية",
-        "alula",
-        "hegra",
-        "العلا"
-      ]
+        "jeddah",
+        "jiddah",
+        "جدة"
+      ],
+      "credit": "Photo: Unsplash",
+      "photo": "2026-12-15-visa-saudi_photos/01.jpg",
+      "photo_meta": {
+        "id": "Zfk19D5hmGc",
+        "location": "Al Shati, Jeddah, Saudi Arabia",
+        "page": "https://unsplash.com/photos/a-beach-next-to-a-city-with-tall-buildings-Zfk19D5hmGc",
+        "author": "Suhrid",
+        "author_url": "https://unsplash.com/@suhriid",
+        "desc": "a beach next to a city with tall buildings"
+      }
     },
     {
       "type": "item",
@@ -25,7 +35,17 @@
         "السعودية",
         "riyadh",
         "الرياض"
-      ]
+      ],
+      "photo": "2026-12-15-visa-saudi_photos/02.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "zIw7tdxFtUw",
+        "location": "Riyadh",
+        "page": "https://unsplash.com/photos/modern-skyscraper-dominates-city-skyline-with-palm-trees-and-cars-zIw7tdxFtUw",
+        "author": "Ameer Albahouth",
+        "author_url": "https://unsplash.com/@ameeralbahouth",
+        "desc": "Modern skyscraper dominates city skyline with palm trees and cars"
+      }
     }
   ],
   "caption": "\n\nphoto by Unsplash"

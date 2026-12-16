@@ -15,12 +15,22 @@
         "ירושלים",
         "tel aviv",
         "תל אביב"
-      ]
+      ],
+      "photo": "2026-12-15-visa-israel_photos/01.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "ZhxLP8x2YAc",
+        "location": "Old City, Jerusalem",
+        "page": "https://unsplash.com/photos/a-couple-of-cars-parked-in-front-of-a-stone-building-ZhxLP8x2YAc",
+        "author": "Johannes Schenk",
+        "author_url": "https://unsplash.com/@joboschenk",
+        "desc": "a couple of cars parked in front of a stone building"
+      }
     },
     {
       "type": "item",
       "overlay": "none",
-      "photo_query": "Tel Aviv beach",
+      "photo_query": "Tel Aviv",
       "photo_place": [
         "israel",
         "ישראל",
@@ -28,7 +38,17 @@
         "ירושלים",
         "tel aviv",
         "תל אביב"
-      ]
+      ],
+      "photo": "2026-12-15-visa-israel_photos/02.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "odFXUbTGhU4",
+        "location": "Tel Aviv, Israel",
+        "page": "https://unsplash.com/photos/people-standing-on-escalators-during-day-odFXUbTGhU4",
+        "author": "Magnus S",
+        "author_url": "https://unsplash.com/@ms73",
+        "desc": "people standing on escalators during day"
+      }
     }
   ],
   "caption": "\n\nphoto by Unsplash"

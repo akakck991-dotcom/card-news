@@ -7,13 +7,22 @@
       "type": "cover",
       "overlay": "label",
       "label": "비자 가이드 · 쿠웨이트",
-      "photo_query": "Kuwait Towers",
+      "photo_query": "Kuwait skyline",
       "photo_place": [
         "kuwait",
         "الكويت",
         "kuwait city"
       ],
-      "photo_missing": true
+      "credit": "Photo: Unsplash",
+      "photo": "2026-12-15-visa-kuwait_photos/01.jpg",
+      "photo_meta": {
+        "id": "litWRL7byks",
+        "location": "Kuwait City, Kuwait",
+        "page": "https://unsplash.com/photos/city-skyline-illuminated-at-night-with-water-reflections-litWRL7byks",
+        "author": "Shashi Ghosh",
+        "author_url": "https://unsplash.com/@shashishankarghosh",
+        "desc": "City skyline illuminated at night with water reflections"
+      }
     },
     {
       "type": "item",
