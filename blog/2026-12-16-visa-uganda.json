@@ -5,13 +5,17 @@
   "cards": [
     {
       "type": "cover",
-      "overlay": "label",
+      "overlay": "title",
       "label": "비자 가이드 · 우간다",
       "photo_query": "Murchison Falls Uganda",
       "photo_place": [
         "murchison",
         "Murchison Falls"
-      ]
+      ],
+      "kicker": "아프리카 여행 준비",
+      "title": "우간다 *전자비자*\n신청방법 정리",
+      "badge": "2026년 12월 기준",
+      "title_size": 92
     },
     {
       "type": "item",

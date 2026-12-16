@@ -5,7 +5,7 @@
   "cards": [
     {
       "type": "cover",
-      "overlay": "label",
+      "overlay": "title",
       "label": "비자 가이드 · 아일랜드",
       "photo_query": "Cliffs of Moher Ireland",
       "photo_place": [
@@ -16,7 +16,21 @@
         "baile átha cliath",
         "cliffs of moher",
         "clare"
-      ]
+      ],
+      "photo": "2026-12-16-visa-ireland_photos/01.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "ev9JMj6yMsQ",
+        "location": "Cliffs of Moher, County Clare, Irlanda",
+        "page": "https://unsplash.com/photos/a-grassy-hill-next-to-a-body-of-water-ev9JMj6yMsQ",
+        "author": "Serena Panato",
+        "author_url": "https://unsplash.com/@serenapanato",
+        "desc": "A grassy hill next to a body of water"
+      },
+      "kicker": "유럽 여행 준비",
+      "title": "아일랜드 무비자 입국\n*영국 ETA* 필요할까",
+      "badge": "2026년 12월 기준",
+      "title_size": 92
     },
     {
       "type": "item",
@@ -30,7 +44,17 @@
         "baile átha cliath",
         "cliffs of moher",
         "clare"
-      ]
+      ],
+      "photo": "2026-12-16-visa-ireland_photos/02.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "YR9S8WqR-DM",
+        "location": "Temple Bar, Dublin, Ireland",
+        "page": "https://unsplash.com/photos/a-person-walking-down-a-street-with-flags-on-the-side-YR9S8WqR-DM",
+        "author": "David Jones",
+        "author_url": "https://unsplash.com/@davidjones",
+        "desc": "a person walking down a street with flags on the side"
+      }
     }
   ],
   "caption": "\n\nphoto by Unsplash"

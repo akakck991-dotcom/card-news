@@ -5,13 +5,17 @@
   "cards": [
     {
       "type": "cover",
-      "overlay": "label",
+      "overlay": "title",
       "label": "비자 가이드 · 모로코",
       "photo_query": "Chefchaouen blue city Morocco",
       "photo_place": [
         "chefchaouen",
         "شفشاون"
-      ]
+      ],
+      "kicker": "아프리카 여행 준비",
+      "title": "모로코 *입국 준비물*\n무비자 90일 정리",
+      "badge": "2026년 12월 기준",
+      "title_size": 92
     },
     {
       "type": "item",

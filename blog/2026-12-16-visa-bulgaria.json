@@ -5,13 +5,17 @@
   "cards": [
     {
       "type": "cover",
-      "overlay": "label",
+      "overlay": "title",
       "label": "비자 가이드 · 불가리아",
       "photo_query": "Sofia Alexander Nevsky Cathedral",
       "photo_place": [
         "sofia",
         "София"
-      ]
+      ],
+      "kicker": "유럽 여행 준비",
+      "title": "불가리아 *입국 준비물*\n전자 비녜트 구매",
+      "badge": "2026년 12월 기준",
+      "title_size": 92
     },
     {
       "type": "item",

@@ -5,13 +5,17 @@
   "cards": [
     {
       "type": "cover",
-      "overlay": "label",
+      "overlay": "title",
       "label": "비자 가이드 · 폴란드",
       "photo_query": "Krakow Main Square",
       "photo_place": [
         "krakow",
         "Kraków"
-      ]
+      ],
+      "kicker": "유럽 여행 준비",
+      "title": "폴란드 *입국 준비물*\n무비자 90일 정리",
+      "badge": "2026년 12월 기준",
+      "title_size": 92
     },
     {
       "type": "item",

@@ -5,7 +5,7 @@
   "cards": [
     {
       "type": "cover",
-      "overlay": "label",
+      "overlay": "title",
       "label": "비자 가이드 · 조지아",
       "photo_query": "Tbilisi Old Town Narikala",
       "photo_place": [
@@ -17,7 +17,11 @@
         "gergeti",
         "sakartvelo",
         "საქართველო"
-      ]
+      ],
+      "kicker": "코카서스 여행 준비",
+      "title": "조지아 무비자 1년\n*여행자보험* 의무",
+      "badge": "2026년 12월 기준",
+      "title_size": 92
     },
     {
       "type": "item",

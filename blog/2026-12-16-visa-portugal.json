@@ -5,13 +5,17 @@
   "cards": [
     {
       "type": "cover",
-      "overlay": "label",
+      "overlay": "title",
       "label": "비자 가이드 · 포르투갈",
       "photo_query": "Lisbon tram Alfama",
       "photo_place": [
         "lisbon",
         "Lisboa"
-      ]
+      ],
+      "kicker": "유럽 여행 준비",
+      "title": "포르투갈 *입국 준비물*\n관광세 정리",
+      "badge": "2026년 12월 기준",
+      "title_size": 92
     },
     {
       "type": "item",

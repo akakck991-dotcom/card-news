@@ -5,13 +5,17 @@
   "cards": [
     {
       "type": "cover",
-      "overlay": "label",
+      "overlay": "title",
       "label": "비자 가이드 · 헝가리",
       "photo_query": "Budapest Parliament Danube",
       "photo_place": [
         "budapest",
         "Budapest"
-      ]
+      ],
+      "kicker": "유럽 여행 준비",
+      "title": "헝가리 *입국 준비물*\n고속도로 통행권",
+      "badge": "2026년 12월 기준",
+      "title_size": 92
     },
     {
       "type": "item",

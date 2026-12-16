@@ -5,7 +5,7 @@
   "cards": [
     {
       "type": "cover",
-      "overlay": "label",
+      "overlay": "title",
       "label": "비자 가이드 · 뉴질랜드",
       "photo_query": "Milford Sound Fiordland",
       "photo_place": [
@@ -15,7 +15,11 @@
         "milford sound",
         "tekapo",
         "canterbury"
-      ]
+      ],
+      "kicker": "오세아니아 여행 준비",
+      "title": "뉴질랜드 *NZeTA*\n신청방법·관광세",
+      "badge": "2026년 12월 기준",
+      "title_size": 92
     },
     {
       "type": "item",

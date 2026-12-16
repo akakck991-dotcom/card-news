@@ -5,7 +5,7 @@
   "cards": [
     {
       "type": "cover",
-      "overlay": "label",
+      "overlay": "title",
       "label": "비자 가이드 · 페루",
       "photo_query": "Machu Picchu Peru",
       "photo_place": [
@@ -15,7 +15,11 @@
         "cusco",
         "cuzco",
         "vinicunca"
-      ]
+      ],
+      "kicker": "남미 여행 준비",
+      "title": "페루 *입국 준비물*\n세관 신고 정리",
+      "badge": "2026년 12월 기준",
+      "title_size": 92
     },
     {
       "type": "item",

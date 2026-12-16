@@ -5,7 +5,7 @@
   "cards": [
     {
       "type": "cover",
-      "overlay": "label",
+      "overlay": "title",
       "label": "비자 가이드 · 자메이카",
       "photo_query": "Dunn's River Falls Ocho Rios",
       "photo_place": [
@@ -14,7 +14,11 @@
         "negril",
         "montego bay",
         "kingston"
-      ]
+      ],
+      "kicker": "카리브 여행 준비",
+      "title": "자메이카 *C5 신고서*\n작성법 정리",
+      "badge": "2026년 12월 기준",
+      "title_size": 92
     },
     {
       "type": "item",

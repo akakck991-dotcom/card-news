@@ -5,7 +5,7 @@
   "cards": [
     {
       "type": "cover",
-      "overlay": "label",
+      "overlay": "title",
       "label": "비자 가이드 · 마다가스카르",
       "photo_query": "Avenue of the Baobabs Morondava Madagascar",
       "photo_place": [
@@ -15,7 +15,11 @@
         "bemaraha",
         "antananarivo",
         "madagasikara"
-      ]
+      ],
+      "kicker": "아프리카 여행 준비",
+      "title": "마다가스카르\n*도착비자* 비용 정리",
+      "badge": "2026년 12월 기준",
+      "title_size": 92
     },
     {
       "type": "item",

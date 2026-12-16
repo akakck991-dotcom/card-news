@@ -5,7 +5,7 @@
   "cards": [
     {
       "type": "cover",
-      "overlay": "label",
+      "overlay": "title",
       "label": "비자 가이드 · 파푸아뉴기니",
       "photo_query": "Port Moresby Papua New Guinea",
       "photo_place": [
@@ -16,7 +16,11 @@
         "kokopo",
         "madang",
         "east new britain"
-      ]
+      ],
+      "kicker": "오세아니아 여행 준비",
+      "title": "파푸아뉴기니\n*전자비자* 신청방법",
+      "badge": "2026년 12월 기준",
+      "title_size": 92
     },
     {
       "type": "item",

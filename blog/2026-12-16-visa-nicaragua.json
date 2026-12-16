@@ -5,7 +5,7 @@
   "cards": [
     {
       "type": "cover",
-      "overlay": "label",
+      "overlay": "title",
       "label": "비자 가이드 · 니카라과",
       "photo_query": "Granada Nicaragua colonial cathedral",
       "photo_place": [
@@ -15,7 +15,11 @@
         "leon",
         "león",
         "isla de ometepe"
-      ]
+      ],
+      "kicker": "중미 여행 준비",
+      "title": "니카라과 *사전 입국 신청*\n관광카드 10달러",
+      "badge": "2026년 12월 기준",
+      "title_size": 92
     },
     {
       "type": "item",

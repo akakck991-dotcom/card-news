@@ -5,13 +5,17 @@
   "cards": [
     {
       "type": "cover",
-      "overlay": "label",
+      "overlay": "title",
       "label": "비자 가이드 · 몬테네그로",
       "photo_query": "Kotor Bay old town",
       "photo_place": [
         "kotor",
         "Kotor"
-      ]
+      ],
+      "kicker": "유럽 여행 준비",
+      "title": "몬테네그로 *입국 준비물*\n체류 신고·관광세",
+      "badge": "2026년 12월 기준",
+      "title_size": 92
     },
     {
       "type": "item",

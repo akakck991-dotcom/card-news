@@ -5,7 +5,7 @@
   "cards": [
     {
       "type": "cover",
-      "overlay": "label",
+      "overlay": "title",
       "label": "비자 가이드 · 엘살바도르",
       "photo_query": "Santa Ana volcano El Salvador",
       "photo_place": [
@@ -14,7 +14,11 @@
         "suchitoto",
         "cerro verde",
         "san salvador"
-      ]
+      ],
+      "kicker": "중미 여행 준비",
+      "title": "엘살바도르\n*입국 준비물* 정리",
+      "badge": "2026년 12월 기준",
+      "title_size": 92
     },
     {
       "type": "item",

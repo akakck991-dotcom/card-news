@@ -5,7 +5,7 @@
   "cards": [
     {
       "type": "cover",
-      "overlay": "label",
+      "overlay": "title",
       "label": "비자 가이드 · 파나마",
       "photo_query": "Panama Canal Miraflores Locks",
       "photo_place": [
@@ -15,7 +15,11 @@
         "ciudad de panamá",
         "casco viejo",
         "miraflores"
-      ]
+      ],
+      "kicker": "중미 여행 준비",
+      "title": "파나마 *입국 준비물*\n500달러 증빙",
+      "badge": "2026년 12월 기준",
+      "title_size": 92
     },
     {
       "type": "item",

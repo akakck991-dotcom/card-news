@@ -5,7 +5,7 @@
   "cards": [
     {
       "type": "cover",
-      "overlay": "label",
+      "overlay": "title",
       "label": "비자 가이드 · 피지",
       "photo_query": "Cloud 9 Fiji floating bar",
       "photo_place": [
@@ -17,7 +17,11 @@
         "denarau",
         "suva",
         "sabeto"
-      ]
+      ],
+      "kicker": "오세아니아 여행 준비",
+      "title": "피지 *입국 준비물*\n입국카드 작성법",
+      "badge": "2026년 12월 기준",
+      "title_size": 92
     },
     {
       "type": "item",

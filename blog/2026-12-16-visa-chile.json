@@ -5,7 +5,7 @@
   "cards": [
     {
       "type": "cover",
-      "overlay": "label",
+      "overlay": "title",
       "label": "비자 가이드 · 칠레",
       "photo_query": "Torres del Paine Chile",
       "photo_place": [
@@ -15,7 +15,11 @@
         "atacama",
         "san pedro de atacama",
         "santiago"
-      ]
+      ],
+      "kicker": "남미 여행 준비",
+      "title": "칠레 *입국 준비물*\nSAG 검역 신고",
+      "badge": "2026년 12월 기준",
+      "title_size": 92
     },
     {
       "type": "item",

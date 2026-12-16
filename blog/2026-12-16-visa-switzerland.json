@@ -5,7 +5,7 @@
   "cards": [
     {
       "type": "cover",
-      "overlay": "label",
+      "overlay": "title",
       "label": "비자 가이드 · 스위스",
       "photo_query": "Matterhorn Zermatt Switzerland",
       "photo_place": [
@@ -15,7 +15,21 @@
         "zermatt",
         "lauterbrunnen",
         "matterhorn"
-      ]
+      ],
+      "photo": "2026-12-16-visa-switzerland_photos/01.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "1MmuUbkbvUY",
+        "location": "Matterhorn Glacier, Zermatt, Switzerland",
+        "page": "https://unsplash.com/photos/a-black-and-white-photo-of-a-mountain-1MmuUbkbvUY",
+        "author": "Mikhail Mamaev",
+        "author_url": "https://unsplash.com/@mikhail_mamaev",
+        "desc": "a black and white photo of a mountain"
+      },
+      "kicker": "유럽 여행 준비",
+      "title": "스위스 무비자 90일\n*입국 준비물* 정리",
+      "badge": "2026년 12월 기준",
+      "title_size": 92
     },
     {
       "type": "item",
@@ -28,7 +42,17 @@
         "zermatt",
         "lauterbrunnen",
         "matterhorn"
-      ]
+      ],
+      "photo": "2026-12-16-visa-switzerland_photos/02.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "8n0Y9YEC9lU",
+        "location": "Lauterbrunnen Valley, Switzerland",
+        "page": "https://unsplash.com/photos/green-and-black-mountains-under-white-sky-at-daytime-8n0Y9YEC9lU",
+        "author": "Sol Mitnick",
+        "author_url": "https://unsplash.com/@solamander",
+        "desc": "green and black mountains under white sky at daytime"
+      }
     }
   ],
   "caption": "\n\nphoto by Unsplash"

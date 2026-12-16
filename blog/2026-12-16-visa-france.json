@@ -5,24 +5,25 @@
   "cards": [
     {
       "type": "cover",
-      "overlay": "label",
+      "overlay": "title",
       "label": "비자 가이드 · 프랑스",
-      "photo_query": "Eiffel Tower Paris",
+      "photo_query": "Louvre Paris",
       "photo_place": [
-        "paris",
-        "france",
-        "french"
-      ]
+        "paris"
+      ],
+      "kicker": "유럽 여행 준비",
+      "title": "프랑스 *입국 준비물*\nEES·관광세 정리",
+      "badge": "2026년 12월 기준",
+      "title_size": 92
     },
     {
       "type": "item",
       "overlay": "none",
-      "photo_query": "Mont Saint-Michel Normandy",
+      "photo_query": "Mont Saint-Michel abbey",
       "photo_place": [
+        "mont-saint-michel",
         "mont saint-michel",
-        "normandy",
-        "normandie",
-        "france"
+        "mont saint michel"
       ]
     }
   ],

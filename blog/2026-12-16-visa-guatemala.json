@@ -5,7 +5,7 @@
   "cards": [
     {
       "type": "cover",
-      "overlay": "label",
+      "overlay": "title",
       "label": "비자 가이드 · 과테말라",
       "photo_query": "Tikal Temple Guatemala",
       "photo_place": [
@@ -15,7 +15,11 @@
         "antigua guatemala",
         "sacatepéquez",
         "atitlan"
-      ]
+      ],
+      "kicker": "중미 여행 준비",
+      "title": "과테말라 *입국 준비물*\nCA-4 체류일 계산",
+      "badge": "2026년 12월 기준",
+      "title_size": 92
     },
     {
       "type": "item",

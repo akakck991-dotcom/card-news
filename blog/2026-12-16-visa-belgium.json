@@ -5,13 +5,17 @@
   "cards": [
     {
       "type": "cover",
-      "overlay": "label",
+      "overlay": "title",
       "label": "비자 가이드 · 벨기에",
       "photo_query": "Brussels Grand Place",
       "photo_place": [
         "brussels",
         "Bruxelles"
-      ]
+      ],
+      "kicker": "유럽 여행 준비",
+      "title": "벨기에 *입국 준비물*\n숙박세 정리",
+      "badge": "2026년 12월 기준",
+      "title_size": 92
     },
     {
       "type": "item",

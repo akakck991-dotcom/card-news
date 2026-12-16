@@ -5,7 +5,7 @@
   "cards": [
     {
       "type": "cover",
-      "overlay": "label",
+      "overlay": "title",
       "label": "비자 가이드 · 아르메니아",
       "photo_query": "Yerevan Cascade Mount Ararat",
       "photo_place": [
@@ -16,7 +16,11 @@
         "syunik",
         "hayastan",
         "հայաստան"
-      ]
+      ],
+      "kicker": "코카서스 여행 준비",
+      "title": "아르메니아 *입국 준비물*\n무비자 180일 정리",
+      "badge": "2026년 12월 기준",
+      "title_size": 92
     },
     {
       "type": "item",

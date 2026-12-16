@@ -5,7 +5,7 @@
   "cards": [
     {
       "type": "cover",
-      "overlay": "label",
+      "overlay": "title",
       "label": "비자 가이드 · 이탈리아",
       "photo_query": "Colosseum Rome",
       "photo_place": [
@@ -13,7 +13,21 @@
         "roma",
         "italy",
         "italia"
-      ]
+      ],
+      "photo": "2026-12-16-visa-italy_photos/01.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "qjNj5F03dxA",
+        "location": "Rome, Metropolitan City of Rome Capital, Italy",
+        "page": "https://unsplash.com/photos/the-colossion-is-lit-up-at-night-qjNj5F03dxA",
+        "author": "Dmitry Voronov",
+        "author_url": "https://unsplash.com/@onthecrow",
+        "desc": "The colossion is lit up at night"
+      },
+      "kicker": "유럽 여행 준비",
+      "title": "이탈리아 *입국 준비물*\n베네치아 입장료까지",
+      "badge": "2026년 12월 기준",
+      "title_size": 92
     },
     {
       "type": "item",
@@ -27,5 +41,6 @@
       ]
     }
   ],
-  "caption": "\n\nphoto by Unsplash"
+  "caption": "\n\nphoto by Unsplash",
+  "_quota_stop": true
 }

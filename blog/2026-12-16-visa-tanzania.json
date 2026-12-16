@@ -5,13 +5,17 @@
   "cards": [
     {
       "type": "cover",
-      "overlay": "label",
+      "overlay": "title",
       "label": "비자 가이드 · 탄자니아",
       "photo_query": "Mount Kilimanjaro Tanzania",
       "photo_place": [
         "kilimanjaro",
         "Kilimanjaro"
-      ]
+      ],
+      "kicker": "아프리카 여행 준비",
+      "title": "탄자니아 *전자비자*\n잔지바르 보험 정리",
+      "badge": "2026년 12월 기준",
+      "title_size": 92
     },
     {
       "type": "item",

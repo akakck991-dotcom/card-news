@@ -5,7 +5,7 @@
   "cards": [
     {
       "type": "cover",
-      "overlay": "label",
+      "overlay": "title",
       "label": "비자 가이드 · 노르웨이",
       "photo_query": "Geirangerfjord Norway",
       "photo_place": [
@@ -14,7 +14,11 @@
         "stranda",
         "norway",
         "norge"
-      ]
+      ],
+      "kicker": "유럽 여행 준비",
+      "title": "노르웨이 *입국 준비물*\n세관 면세 범위",
+      "badge": "2026년 12월 기준",
+      "title_size": 92
     },
     {
       "type": "item",

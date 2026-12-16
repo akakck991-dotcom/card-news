@@ -5,7 +5,7 @@
   "cards": [
     {
       "type": "cover",
-      "overlay": "label",
+      "overlay": "title",
       "label": "비자 가이드 · 나미비아",
       "photo_query": "Sossusvlei dunes Namibia",
       "photo_place": [
@@ -14,7 +14,11 @@
         "deadvlei",
         "namib",
         "swakopmund"
-      ]
+      ],
+      "kicker": "아프리카 여행 준비",
+      "title": "나미비아 *도착비자*\n온라인 사전 신청",
+      "badge": "2026년 12월 기준",
+      "title_size": 92
     },
     {
       "type": "item",

@@ -5,7 +5,7 @@
   "cards": [
     {
       "type": "cover",
-      "overlay": "label",
+      "overlay": "title",
       "label": "비자 가이드 · 호주",
       "photo_query": "Sydney Opera House harbour",
       "photo_place": [
@@ -14,7 +14,11 @@
         "new south wales",
         "victoria",
         "melbourne"
-      ]
+      ],
+      "kicker": "오세아니아 여행 준비",
+      "title": "호주 *ETA* 신청방법\n앱 사용법·비용",
+      "badge": "2026년 12월 기준",
+      "title_size": 92
     },
     {
       "type": "item",

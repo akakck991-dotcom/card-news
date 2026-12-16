@@ -5,13 +5,17 @@
   "cards": [
     {
       "type": "cover",
-      "overlay": "label",
+      "overlay": "title",
       "label": "비자 가이드 · 르완다",
       "photo_query": "Volcanoes National Park Rwanda",
       "photo_place": [
         "volcanoes",
         "Musanze"
-      ]
+      ],
+      "kicker": "아프리카 여행 준비",
+      "title": "르완다 *도착비자*\n비용·준비물",
+      "badge": "2026년 12월 기준",
+      "title_size": 92
     },
     {
       "type": "item",

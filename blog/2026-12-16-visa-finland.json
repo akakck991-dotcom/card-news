@@ -5,7 +5,7 @@
   "cards": [
     {
       "type": "cover",
-      "overlay": "label",
+      "overlay": "title",
       "label": "비자 가이드 · 핀란드",
       "photo_query": "Helsinki Cathedral Senate Square",
       "photo_place": [
@@ -13,7 +13,11 @@
         "helsingfors",
         "finland",
         "suomi"
-      ]
+      ],
+      "kicker": "유럽 여행 준비",
+      "title": "핀란드 *입국 준비물*\n자동출입국 정리",
+      "badge": "2026년 12월 기준",
+      "title_size": 92
     },
     {
       "type": "item",

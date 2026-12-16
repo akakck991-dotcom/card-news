@@ -5,7 +5,7 @@
   "cards": [
     {
       "type": "cover",
-      "overlay": "label",
+      "overlay": "title",
       "label": "비자 가이드 · 아제르바이잔",
       "photo_query": "Baku Flame Towers",
       "photo_place": [
@@ -15,7 +15,11 @@
         "sheki",
         "şəki",
         "azərbaycan"
-      ]
+      ],
+      "kicker": "코카서스 여행 준비",
+      "title": "아제르바이잔\n*한시 무비자* 정리",
+      "badge": "2026년 12월 기준",
+      "title_size": 92
     },
     {
       "type": "item",

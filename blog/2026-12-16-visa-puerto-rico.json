@@ -5,7 +5,7 @@
   "cards": [
     {
       "type": "cover",
-      "overlay": "label",
+      "overlay": "title",
       "label": "비자 가이드 · 푸에르토리코",
       "photo_query": "Old San Juan colorful street",
       "photo_place": [
@@ -13,7 +13,11 @@
         "san juan",
         "old san juan",
         "viejo san juan"
-      ]
+      ],
+      "kicker": "카리브 여행 준비",
+      "title": "푸에르토리코 입국\n*ESTA* 필수 정리",
+      "badge": "2026년 12월 기준",
+      "title_size": 92
     },
     {
       "type": "item",

@@ -5,7 +5,7 @@
   "cards": [
     {
       "type": "cover",
-      "overlay": "label",
+      "overlay": "title",
       "label": "비자 가이드 · 영국",
       "photo_query": "Tower Bridge London",
       "photo_place": [
@@ -16,7 +16,21 @@
         "scotland",
         "edinburgh",
         "britain"
-      ]
+      ],
+      "photo": "2026-12-16-visa-uk_photos/01.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "J8BnmN9W_t4",
+        "location": "London, UK",
+        "page": "https://unsplash.com/photos/brown-bridge-under-cloudy-sky-during-daytime-J8BnmN9W_t4",
+        "author": "Nirmal Rajendharkumar",
+        "author_url": "https://unsplash.com/@neotronimz",
+        "desc": "brown bridge under cloudy sky during daytime"
+      },
+      "kicker": "유럽 여행 준비",
+      "title": "영국 *ETA* 신청방법\n비용·앱 사용법",
+      "badge": "2026년 12월 기준",
+      "title_size": 92
     },
     {
       "type": "item",
@@ -30,7 +44,17 @@
         "scotland",
         "edinburgh",
         "britain"
-      ]
+      ],
+      "photo": "2026-12-16-visa-uk_photos/02.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "wE7T6f1GlxA",
+        "location": "Edinburgh Castle, Edinburgh, Scotland, UK",
+        "page": "https://unsplash.com/photos/a-very-tall-castle-sitting-on-top-of-a-lush-green-hillside-wE7T6f1GlxA",
+        "author": "K. Mitch Hodge",
+        "author_url": "https://unsplash.com/@kmitchhodge",
+        "desc": "a very tall castle sitting on top of a lush green hillside"
+      }
     }
   ],
   "caption": "\n\nphoto by Unsplash"

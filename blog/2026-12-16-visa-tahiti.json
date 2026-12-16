@@ -5,7 +5,7 @@
   "cards": [
     {
       "type": "cover",
-      "overlay": "label",
+      "overlay": "title",
       "label": "비자 가이드 · 타히티",
       "photo_query": "Bora Bora lagoon overwater",
       "photo_place": [
@@ -19,7 +19,11 @@
         "rangiroa",
         "huahine",
         "raiatea"
-      ]
+      ],
+      "kicker": "오세아니아 여행 준비",
+      "title": "타히티 *입국 준비물*\n솅겐이랑 다른 점",
+      "badge": "2026년 12월 기준",
+      "title_size": 92
     },
     {
       "type": "item",

@@ -94,7 +94,7 @@ function outro(t, c, handle) {
 // overlay: 'label' = 왼쪽 아래 작은 라벨만, 'none' = 글씨 없이 사진만, 없으면 기존 카드뉴스형
 function photoShell(c, inner, page, total, handle, baseDir, overlay) {
   const src = c.photo ? 'file://' + path.resolve(baseDir, c.photo) : '';
-  const minimal = overlay === 'label' || overlay === 'none';
+  const minimal = overlay === 'label' || overlay === 'none' || overlay === 'title';
   return `<!DOCTYPE html><html><head><meta charset="utf-8"><style>
 ${fontFace()}
 *{margin:0;padding:0;box-sizing:border-box}
@@ -126,6 +126,19 @@ function photoLabel(c) {
   return t ? `<style>
 .lb{position:absolute;left:56px;bottom:48px;font-size:30px;font-weight:700;background:rgba(0,0,0,.42);padding:10px 24px;border-radius:30px}
 </style><div class="lb ts">${esc(t)}</div>` : '';
+}
+
+// overlay: "title" = 블로그 대표사진에 제목 박기 (kicker 작은 줄 + title 큰 제목 + badge 기준일)
+function photoTitle(c) {
+  return `<style>
+.tg{position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,0) 30%,rgba(0,0,0,.25) 55%,rgba(0,0,0,.78) 100%)}
+.tc{position:absolute;left:64px;right:64px;bottom:72px}
+.tc .k{display:inline-block;font-size:34px;font-weight:800;color:#111;background:#ffd84d;padding:8px 20px;border-radius:8px;margin-bottom:22px;letter-spacing:-.5px}
+.tc h1{font-size:${c.title_size || 92}px;font-weight:900;line-height:1.16;letter-spacing:-3px;color:#fff}
+.tc h1 em{font-style:normal;color:#ffd84d}
+.tc .b{margin-top:22px;font-size:30px;font-weight:700;opacity:.9}
+</style><div class="tg"></div><div class="tc ts">${c.kicker ? `<div class="k">${esc(c.kicker)}</div>` : ''}
+<h1>${br(c.title).replace(/\*(.+?)\*/g, '<em>$1</em>')}</h1>${c.badge ? `<div class="b">${esc(c.badge)}</div>` : ''}</div>`;
 }
 
 function photoCover(c) {
@@ -179,7 +192,7 @@ async function main() {
     let html;
     if (post.style === 'photo') {
       const overlay = c.overlay || post.overlay;
-      const inner = overlay === 'none' ? '' : overlay === 'label' ? photoLabel(c)
+      const inner = overlay === 'none' ? '' : overlay === 'label' ? photoLabel(c) : overlay === 'title' ? photoTitle(c)
         : c.type === 'cover' ? photoCover(c) : c.type === 'outro' ? photoOutro(c, handle) : photoItem(c);
       html = photoShell(c, inner, i, total, handle, path.dirname(path.resolve(src)), overlay);
     } else {

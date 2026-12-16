@@ -5,7 +5,7 @@
   "cards": [
     {
       "type": "cover",
-      "overlay": "label",
+      "overlay": "title",
       "label": "비자 가이드 · 솅겐",
       "photo_query": "Eiffel Tower Paris",
       "photo_place": [
@@ -14,7 +14,21 @@
         "prague",
         "praha",
         "czech"
-      ]
+      ],
+      "photo": "2026-12-16-visa-schengen_photos/01.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "6uFPue5MnMg",
+        "location": "Tour Eiffel, Paris, France",
+        "page": "https://unsplash.com/photos/iconic-eiffel-tower-towering-over-the-seine-river-in-paris-6uFPue5MnMg",
+        "author": "Mikael Padeiro",
+        "author_url": "https://unsplash.com/@mikael_padeiro",
+        "desc": "Iconic eiffel tower towering over the seine river in paris"
+      },
+      "kicker": "유럽 여행 준비",
+      "title": "솅겐 90일 규칙\n*EES·ETIAS* 총정리",
+      "badge": "2026년 12월 기준",
+      "title_size": 92
     },
     {
       "type": "item",
@@ -26,7 +40,17 @@
         "prague",
         "praha",
         "czech"
-      ]
+      ],
+      "photo": "2026-12-16-visa-schengen_photos/02.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "QvbPSjEkDGc",
+        "location": "Prague, Prague, Czechia",
+        "page": "https://unsplash.com/photos/a-stone-bridge-with-a-statue-on-top-of-it-QvbPSjEkDGc",
+        "author": "Ahmed Essam Haroun",
+        "author_url": "https://unsplash.com/@ahme6essam",
+        "desc": "a stone bridge with a statue on top of it"
+      }
     }
   ],
   "caption": "\n\nphoto by Unsplash"

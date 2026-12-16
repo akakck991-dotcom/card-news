@@ -5,7 +5,7 @@
   "cards": [
     {
       "type": "cover",
-      "overlay": "label",
+      "overlay": "title",
       "label": "비자 가이드 · 세이셸",
       "photo_query": "Anse Source d'Argent La Digue Seychelles",
       "photo_place": [
@@ -16,7 +16,11 @@
         "mahe",
         "victoria",
         "sesel"
-      ]
+      ],
+      "kicker": "아프리카 여행 준비",
+      "title": "세이셸 *여행허가(TA)*\n신청방법 정리",
+      "badge": "2026년 12월 기준",
+      "title_size": 92
     },
     {
       "type": "item",

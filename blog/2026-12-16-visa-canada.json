@@ -5,7 +5,7 @@
   "cards": [
     {
       "type": "cover",
-      "overlay": "label",
+      "overlay": "title",
       "label": "비자 가이드 · 캐나다",
       "photo_query": "Moraine Lake Banff",
       "photo_place": [
@@ -16,7 +16,11 @@
         "toronto",
         "vancouver",
         "québec"
-      ]
+      ],
+      "kicker": "북미 여행 준비",
+      "title": "캐나다 *eTA* 신청방법\n비용·주의사항",
+      "badge": "2026년 12월 기준",
+      "title_size": 92
     },
     {
       "type": "item",

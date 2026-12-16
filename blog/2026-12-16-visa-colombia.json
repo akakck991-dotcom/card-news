@@ -5,7 +5,7 @@
   "cards": [
     {
       "type": "cover",
-      "overlay": "label",
+      "overlay": "title",
       "label": "비자 가이드 · 콜롬비아",
       "photo_query": "Cartagena Walled City Colombia",
       "photo_place": [
@@ -15,7 +15,11 @@
         "quindio",
         "bogota",
         "medellin"
-      ]
+      ],
+      "kicker": "남미 여행 준비",
+      "title": "콜롬비아 *Check-MIG*\n작성법 정리",
+      "badge": "2026년 12월 기준",
+      "title_size": 92
     },
     {
       "type": "item",

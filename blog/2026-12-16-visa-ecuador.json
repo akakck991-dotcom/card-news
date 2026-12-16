@@ -5,7 +5,7 @@
   "cards": [
     {
       "type": "cover",
-      "overlay": "label",
+      "overlay": "title",
       "label": "비자 가이드 · 에콰도르",
       "photo_query": "Galapagos Islands sea lion beach",
       "photo_place": [
@@ -15,7 +15,11 @@
         "quito",
         "santa cruz",
         "san cristobal"
-      ]
+      ],
+      "kicker": "남미 여행 준비",
+      "title": "에콰도르 *입국 준비물*\n갈라파고스 TCT",
+      "badge": "2026년 12월 기준",
+      "title_size": 92
     },
     {
       "type": "item",

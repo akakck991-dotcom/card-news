@@ -5,14 +5,18 @@
   "cards": [
     {
       "type": "cover",
-      "overlay": "label",
+      "overlay": "title",
       "label": "비자 가이드 · 독일",
-      "photo_query": "Brandenburg Gate Berlin",
+      "photo_query": "Brandenburg Gate",
       "photo_place": [
-        "berlin",
-        "germany",
-        "deutschland"
-      ]
+        "brandenburg",
+        "pariser platz",
+        "berlin"
+      ],
+      "kicker": "유럽 여행 준비",
+      "title": "독일 *입국 준비물*\n무비자 90일 정리",
+      "badge": "2026년 12월 기준",
+      "title_size": 92
     },
     {
       "type": "item",
@@ -25,7 +29,17 @@
         "bayern",
         "germany",
         "deutschland"
-      ]
+      ],
+      "photo": "2026-12-16-visa-germany_photos/02.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "q62UsqVaBMU",
+        "location": "Parish Church of St. Sebastian, Ramsau bei Berchtesgaden, Germany",
+        "page": "https://unsplash.com/photos/house-near-bridge-with-mountain-at-the-distant-illustration-q62UsqVaBMU",
+        "author": "Felix Mittermeier",
+        "author_url": "https://unsplash.com/@felix_mittermeier",
+        "desc": "house near bridge with mountain at the distant illustration"
+      }
     }
   ],
   "caption": "\n\nphoto by Unsplash"

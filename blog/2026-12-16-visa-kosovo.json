@@ -5,13 +5,17 @@
   "cards": [
     {
       "type": "cover",
-      "overlay": "label",
+      "overlay": "title",
       "label": "비자 가이드 · 코소보",
       "photo_query": "Prizren old town Kosovo",
       "photo_place": [
         "prizren",
         "Prizren"
-      ]
+      ],
+      "kicker": "유럽 여행 준비",
+      "title": "코소보 *입국 준비물*\n세르비아 국경 주의",
+      "badge": "2026년 12월 기준",
+      "title_size": 92
     },
     {
       "type": "item",

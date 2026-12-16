@@ -5,13 +5,17 @@
   "cards": [
     {
       "type": "cover",
-      "overlay": "label",
+      "overlay": "title",
       "label": "비자 가이드 · 네덜란드",
       "photo_query": "Amsterdam canal houses",
       "photo_place": [
         "amsterdam",
         "Amsterdam"
-      ]
+      ],
+      "kicker": "유럽 여행 준비",
+      "title": "네덜란드 *입국 준비물*\n스히폴 자동출입국",
+      "badge": "2026년 12월 기준",
+      "title_size": 92
     },
     {
       "type": "item",

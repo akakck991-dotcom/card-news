@@ -5,13 +5,17 @@
   "cards": [
     {
       "type": "cover",
-      "overlay": "label",
+      "overlay": "title",
       "label": "비자 가이드 · 루마니아",
       "photo_query": "Bucharest Palace of the Parliament",
       "photo_place": [
         "bucharest",
         "București"
-      ]
+      ],
+      "kicker": "유럽 여행 준비",
+      "title": "루마니아 *입국 준비물*\n로비녜타 구매 방법",
+      "badge": "2026년 12월 기준",
+      "title_size": 92
     },
     {
       "type": "item",

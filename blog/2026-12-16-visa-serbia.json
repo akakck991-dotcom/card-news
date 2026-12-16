@@ -5,13 +5,17 @@
   "cards": [
     {
       "type": "cover",
-      "overlay": "label",
+      "overlay": "title",
       "label": "비자 가이드 · 세르비아",
       "photo_query": "Belgrade Fortress Kalemegdan",
       "photo_place": [
         "belgrade",
         "Beograd"
-      ]
+      ],
+      "kicker": "유럽 여행 준비",
+      "title": "세르비아 *입국 준비물*\n24시간 체류 신고",
+      "badge": "2026년 12월 기준",
+      "title_size": 92
     },
     {
       "type": "item",

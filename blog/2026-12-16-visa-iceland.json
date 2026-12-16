@@ -5,7 +5,7 @@
   "cards": [
     {
       "type": "cover",
-      "overlay": "label",
+      "overlay": "title",
       "label": "비자 가이드 · 아이슬란드",
       "photo_query": "Skogafoss waterfall Iceland",
       "photo_place": [
@@ -13,7 +13,11 @@
         "skogafoss",
         "iceland",
         "ísland"
-      ]
+      ],
+      "kicker": "유럽 여행 준비",
+      "title": "아이슬란드 *입국 준비물*\n숙박세·주차료",
+      "badge": "2026년 12월 기준",
+      "title_size": 92
     },
     {
       "type": "item",

@@ -5,7 +5,7 @@
   "cards": [
     {
       "type": "cover",
-      "overlay": "label",
+      "overlay": "title",
       "label": "비자 가이드 · 스웨덴",
       "photo_query": "Gamla Stan Stockholm",
       "photo_place": [
@@ -13,7 +13,11 @@
         "stockholm",
         "sweden",
         "sverige"
-      ]
+      ],
+      "kicker": "유럽 여행 준비",
+      "title": "스웨덴 *입국 준비물*\n세관 면세 범위",
+      "badge": "2026년 12월 기준",
+      "title_size": 92
     },
     {
       "type": "item",

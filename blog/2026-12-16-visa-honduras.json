@@ -5,7 +5,7 @@
   "cards": [
     {
       "type": "cover",
-      "overlay": "label",
+      "overlay": "title",
       "label": "비자 가이드 · 온두라스",
       "photo_query": "Copan Ruinas Maya ruins",
       "photo_place": [
@@ -17,7 +17,11 @@
         "roatán",
         "bay islands",
         "islas de la bahia"
-      ]
+      ],
+      "kicker": "중미 여행 준비",
+      "title": "온두라스 *입국 준비물*\n온라인 세관신고",
+      "badge": "2026년 12월 기준",
+      "title_size": 92
     },
     {
       "type": "item",

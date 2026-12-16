@@ -5,7 +5,7 @@
   "cards": [
     {
       "type": "cover",
-      "overlay": "label",
+      "overlay": "title",
       "label": "비자 가이드 · 짐바브웨",
       "photo_query": "Victoria Falls Zimbabwe",
       "photo_place": [
@@ -14,7 +14,11 @@
         "great zimbabwe",
         "masvingo",
         "hwange"
-      ]
+      ],
+      "kicker": "아프리카 여행 준비",
+      "title": "짐바브웨 *비자 신청방법*\nKAZA 유니비자",
+      "badge": "2026년 12월 기준",
+      "title_size": 92
     },
     {
       "type": "item",

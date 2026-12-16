@@ -5,7 +5,7 @@
   "cards": [
     {
       "type": "cover",
-      "overlay": "label",
+      "overlay": "title",
       "label": "비자 가이드 · 덴마크",
       "photo_query": "Nyhavn Copenhagen",
       "photo_place": [
@@ -14,7 +14,11 @@
         "københavn",
         "denmark",
         "danmark"
-      ]
+      ],
+      "kicker": "유럽 여행 준비",
+      "title": "덴마크 *입국 준비물*\n그린란드 입국까지",
+      "badge": "2026년 12월 기준",
+      "title_size": 92
     },
     {
       "type": "item",
