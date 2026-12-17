@@ -42,9 +42,18 @@
         "atacama",
         "san pedro de atacama",
         "santiago"
-      ]
+      ],
+      "photo": "2026-12-16-visa-chile_photos/02.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "01pVoT_YINk",
+        "location": "Geysers del tatio, Atacama,  Chile, Chile",
+        "page": "https://unsplash.com/photos/closeup-photo-of-mountain-01pVoT_YINk",
+        "author": "Jorge Fernández Salas",
+        "author_url": "https://unsplash.com/@jorgefdezsalas",
+        "desc": "closeup photo of mountain"
+      }
     }
   ],
-  "caption": "\n\nphoto by Unsplash",
-  "_quota_stop": true
+  "caption": "\n\nphoto by Unsplash"
 }

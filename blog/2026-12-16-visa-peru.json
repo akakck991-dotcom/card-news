@@ -19,7 +19,17 @@
       "kicker": "남미 여행 준비",
       "title": "페루 *세관신고서*\n작성법 총정리",
       "badge": "2026년 12월 기준",
-      "title_size": 92
+      "title_size": 92,
+      "photo": "2026-12-16-visa-peru_photos/01.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "PO7CGnoDFUI",
+        "location": "Machu Picchu, Aguas Calientes, Peru",
+        "page": "https://unsplash.com/photos/aerial-photo-of-machu-picchu-peru-PO7CGnoDFUI",
+        "author": "Babak Fakhamzadeh",
+        "author_url": "https://unsplash.com/@mastababa",
+        "desc": "aerial photo of Machu Picchu, Peru"
+      }
     },
     {
       "type": "item",
@@ -32,7 +42,17 @@
         "cusco",
         "cuzco",
         "vinicunca"
-      ]
+      ],
+      "photo": "2026-12-16-visa-peru_photos/02.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "kTbZ0n9MzqI",
+        "location": "Rainbow Mountain, Peru",
+        "page": "https://unsplash.com/photos/rainbow-mountain-in-peru-with-visitors-kTbZ0n9MzqI",
+        "author": "Justin Eloo",
+        "author_url": "https://unsplash.com/@justin_eloo",
+        "desc": "Rainbow mountain in peru with visitors"
+      }
     }
   ],
   "caption": "\n\nphoto by Unsplash"

@@ -46,7 +46,16 @@
       "credit": "Photo: Unsplash",
       "photo_reject": [
         "KGBY6RmAEVo"
-      ]
+      ],
+      "photo": "2026-12-16-visa-argentina_photos/02.jpg",
+      "photo_meta": {
+        "id": "fl3fdbbtj4Q",
+        "location": "Caminito, Buenos Aires, Argentina",
+        "page": "https://unsplash.com/photos/blue-and-brown-concrete-building-under-blue-sky-during-daytime-fl3fdbbtj4Q",
+        "author": "Barbara Zandoval",
+        "author_url": "https://unsplash.com/@barbarazandoval",
+        "desc": "blue and brown concrete building under blue sky during daytime"
+      }
     }
   ],
   "caption": "\n\nphoto by Unsplash"
