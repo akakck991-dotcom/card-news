@@ -45,9 +45,18 @@
         "la habana",
         "trinidad",
         "sancti spiritus"
-      ]
+      ],
+      "photo": "2026-12-16-visa-cuba_photos/02.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "hzAGjDMHkCA",
+        "location": "Trinidad, Cuba",
+        "page": "https://unsplash.com/photos/classic-red-vehicle-parked-near-house-during-daytime-hzAGjDMHkCA",
+        "author": "L'Odyssée Belle",
+        "author_url": "https://unsplash.com/@lodyssee_belle",
+        "desc": "classic red vehicle parked near house during daytime"
+      }
     }
   ],
-  "caption": "\n\nphoto by Unsplash",
-  "_quota_stop": true
+  "caption": "\n\nphoto by Unsplash"
 }
