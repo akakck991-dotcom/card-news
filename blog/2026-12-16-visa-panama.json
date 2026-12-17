@@ -46,7 +46,16 @@
       "credit": "Photo: Unsplash",
       "photo_reject": [
         "nHaGqnNk2Ls"
-      ]
+      ],
+      "photo": "2026-12-16-visa-panama_photos/02.jpg",
+      "photo_meta": {
+        "id": "d_4hdowbIaY",
+        "location": "Panama City, Panamá",
+        "page": "https://unsplash.com/photos/city-skyline-at-sunset-over-the-ocean-d_4hdowbIaY",
+        "author": "Sol Cerrud",
+        "author_url": "https://unsplash.com/@wasabiden",
+        "desc": "City skyline at sunset over the ocean"
+      }
     }
   ],
   "caption": "\n\nphoto by Unsplash"

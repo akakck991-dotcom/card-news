@@ -46,7 +46,16 @@
       "credit": "Photo: Unsplash",
       "photo_reject": [
         "t7-khPDOUu0"
-      ]
+      ],
+      "photo": "2026-12-16-visa-belize_photos/02.jpg",
+      "photo_meta": {
+        "id": "hICrKYTcRkQ",
+        "location": "A boat and baby palmtrees, Caye Caulker, Belize",
+        "page": "https://unsplash.com/photos/boat-on-dock-during-daytime-hICrKYTcRkQ",
+        "author": "Michiel Ton",
+        "author_url": "https://unsplash.com/@michielton",
+        "desc": "boat on dock during daytime"
+      }
     }
   ],
   "caption": "\n\nphoto by Unsplash"
