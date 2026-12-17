@@ -40,9 +40,18 @@
         "deadvlei",
         "namib",
         "swakopmund"
-      ]
+      ],
+      "photo": "2026-12-16-visa-namibia_photos/02.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "2vSQw0Qxi5c",
+        "location": "Namibia",
+        "page": "https://unsplash.com/photos/a-sandy-beach-with-water-2vSQw0Qxi5c",
+        "author": "Joshua Kettle",
+        "author_url": "https://unsplash.com/@joshuakettle",
+        "desc": "a sandy beach with water"
+      }
     }
   ],
-  "caption": "\n\nphoto by Unsplash",
-  "_quota_stop": true
+  "caption": "\n\nphoto by Unsplash"
 }

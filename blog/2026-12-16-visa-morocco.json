@@ -36,7 +36,17 @@
         "marrakesh",
         "morocco",
         "maroc"
-      ]
+      ],
+      "photo": "2026-12-16-visa-morocco_photos/02.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "gCr0amJXOts",
+        "location": "Riad BE Marrakech, Derb Sidi Lahcen O Ali, Marrakesh, Morocco",
+        "page": "https://unsplash.com/photos/a-pool-with-a-green-door-surrounded-by-palm-trees-gCr0amJXOts",
+        "author": "Jessica Kantak Bailey",
+        "author_url": "https://unsplash.com/@jkkantakbailey",
+        "desc": "a pool with a green door surrounded by palm trees"
+      }
     }
   ],
   "caption": "\n\nphoto by Unsplash"

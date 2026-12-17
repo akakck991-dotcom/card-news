@@ -7,7 +7,7 @@
       "type": "cover",
       "overlay": "title",
       "label": "비자 가이드 · 튀니지",
-      "photo_query": "Sidi Bou Said",
+      "photo_query": "Tunisia blue door",
       "photo_place": [
         "tunisia",
         "tunisie",
@@ -29,7 +29,17 @@
         "tunis",
         "el jem",
         "djerba"
-      ]
+      ],
+      "photo": "2026-12-16-visa-tunisia_photos/02.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "ck5muIyAPt4",
+        "location": "Avenue Habib Bourguiba, Tunis, Tunisie",
+        "page": "https://unsplash.com/photos/a-tall-clock-tower-sitting-on-the-side-of-a-road-ck5muIyAPt4",
+        "author": "Hammami Ghazi",
+        "author_url": "https://unsplash.com/@ghaziihammami",
+        "desc": "a tall clock tower sitting on the side of a road"
+      }
     }
   ],
   "caption": "\n\nphoto by Unsplash"

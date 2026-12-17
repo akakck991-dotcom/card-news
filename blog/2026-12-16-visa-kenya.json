@@ -7,7 +7,7 @@
       "type": "cover",
       "overlay": "title",
       "label": "비자 가이드 · 케냐",
-      "photo_query": "Maasai Mara savanna Kenya",
+      "photo_query": "Maasai Mara giraffe",
       "photo_place": [
         "maasai mara",
         "Maasai Mara"
@@ -15,7 +15,11 @@
       "kicker": "아프리카 여행 준비",
       "title": "케냐 *eTA* 신청방법\n여행자보험 의무",
       "badge": "2026년 12월 기준",
-      "title_size": 92
+      "title_size": 92,
+      "credit": "Photo: Unsplash",
+      "photo_reject": [
+        "PJqn3WYbRKQ"
+      ]
     },
     {
       "type": "item",
@@ -27,5 +31,6 @@
       ]
     }
   ],
-  "caption": "\n\nphoto by Unsplash"
+  "caption": "\n\nphoto by Unsplash",
+  "_quota_stop": true
 }
