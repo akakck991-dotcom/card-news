@@ -1,0 +1,92 @@
+{
+  "style": "photo",
+  "layout": "trend",
+  "handle": "@world_traveler_._",
+  "comment": "지금 바로 팔로우하고 매일 여행정보를 받아보세요",
+  "comment_reply": "@world_traveler_._ #월드트래블러 #해외여행 #겨울여행 #개썰매 #스발바르",
+  "caption": "눈 덮인 설원을 썰매견과 함께 달려 보는 개썰매 체험 여행지 3곳을 모았습니다. 북극 가까이 펼쳐진 설원을 달리는 노르웨이 스발바르부터 눈 덮인 숲길 사이로 썰매가 지나가는 스웨덴 아르비드스야우르, 썰매견이 오랫동안 이동 수단이 되어 온 그린란드 우마나크까지 저마다 다른 풍경을 만날 수 있는데요. 대부분 현지 업체의 투어로 참여하며, 직접 썰매를 모는 일정과 앉아서 타는 일정 중 고를 수 있는 곳도 많습니다. 기온이 매우 낮으니 방한복과 장갑을 꼭 챙기고, 예약 전 투어 포함 사항도 확인해 보세요. 올겨울 특별한 체험을 찾고 있다면 저장해 두고 참고해 보세요. 🧳🐕\n\nphoto by Unsplash",
+  "cards": [
+    {
+      "type": "cover",
+      "photo_id": "ymw9uds8TPg",
+      "title": "썰매견과 함께 달리는\n개썰매 여행지 3곳",
+      "photo": "2026-12-18_photos/01.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "ymw9uds8TPg",
+        "location": "norway",
+        "page": "https://unsplash.com/photos/a-group-of-dogs-pulling-a-sled-in-the-snow-ymw9uds8TPg",
+        "author": "Fridi Antrack",
+        "author_url": "https://unsplash.com/@fr1d1",
+        "desc": "A group of dogs pulling a sled in the snow"
+      }
+    },
+    {
+      "type": "item",
+      "photo_id": "h85jXZeWyI4",
+      "location": "노르웨이",
+      "name": "스발바르",
+      "headline": "북극 가까이 펼쳐진\n설원을 달리는 곳",
+      "photo": "2026-12-18_photos/02.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "h85jXZeWyI4",
+        "location": "Svalbard",
+        "page": "https://unsplash.com/photos/a-couple-of-dogs-pulling-a-sled-across-a-snow-covered-field-h85jXZeWyI4",
+        "author": "Fredrik Solli Wandem",
+        "author_url": "https://unsplash.com/@fredrikwandem",
+        "desc": "a couple of dogs pulling a sled across a snow covered field"
+      }
+    },
+    {
+      "type": "item",
+      "photo_id": "rGhCEfwB-Lo",
+      "location": "스웨덴",
+      "name": "아르비드스야우르",
+      "headline": "눈 덮인 숲길 사이로\n썰매가 지나가는 곳",
+      "photo": "2026-12-18_photos/03.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "rGhCEfwB-Lo",
+        "location": "Arvidsjaur, Schweden",
+        "page": "https://unsplash.com/photos/a-person-riding-a-sled-down-a-snow-covered-slope-rGhCEfwB-Lo",
+        "author": "Christoph Nolte",
+        "author_url": "https://unsplash.com/@pic_nolte",
+        "desc": "a person riding a sled down a snow covered slope"
+      }
+    },
+    {
+      "type": "item",
+      "photo_id": "bd6mIN0FE0A",
+      "location": "그린란드",
+      "name": "우마나크",
+      "headline": "썰매견이 오랫동안\n이동을 함께해 온 곳",
+      "photo": "2026-12-18_photos/04.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "bd6mIN0FE0A",
+        "location": "Uummannaq, Grønland",
+        "page": "https://unsplash.com/photos/brown-and-white-short-coated-dog-lying-on-snow-covered-ground-during-daytime-bd6mIN0FE0A",
+        "author": "Visit Greenland",
+        "author_url": "https://unsplash.com/@visitgreenland",
+        "desc": "brown and white short coated dog lying on snow covered ground during daytime"
+      }
+    },
+    {
+      "type": "outro",
+      "photo_id": "aSI97ALGeYM",
+      "title": "올겨울 개썰매 여행\n저장해두고 꺼내보기",
+      "text": "가고 싶은 곳을 댓글로 알려주세요",
+      "photo": "2026-12-18_photos/05.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "aSI97ALGeYM",
+        "location": "Levi, Kittilä, Finnland",
+        "page": "https://unsplash.com/photos/a-couple-of-dogs-walking-across-a-snow-covered-forest-aSI97ALGeYM",
+        "author": "Janosch Jost",
+        "author_url": "https://unsplash.com/@janoschphotos",
+        "desc": "A couple of dogs walking across a snow covered forest"
+      }
+    }
+  ]
+}
