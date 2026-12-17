@@ -24,7 +24,16 @@
       "credit": "Photo: Unsplash",
       "photo_reject": [
         "typhtp7zRtw"
-      ]
+      ],
+      "photo": "2026-12-16-visa-png_photos/01.jpg",
+      "photo_meta": {
+        "id": "SUUYUt5lK6A",
+        "location": "Wabag, Papua New Guinea",
+        "page": "https://unsplash.com/photos/a-long-road-with-cars-driving-down-it-SUUYUt5lK6A",
+        "author": "Dicky Wauyari",
+        "author_url": "https://unsplash.com/@dickywauyari",
+        "desc": "a long road with cars driving down it"
+      }
     },
     {
       "type": "item",

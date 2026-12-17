@@ -22,7 +22,16 @@
       "credit": "Photo: Unsplash",
       "photo_reject": [
         "cS9-xFfMIdU"
-      ]
+      ],
+      "photo": "2026-12-16-visa-jamaica_photos/01.jpg",
+      "photo_meta": {
+        "id": "Abksimweteo",
+        "location": "Montego Bay, Jamaica",
+        "page": "https://unsplash.com/photos/a-large-bird-floating-on-top-of-a-body-of-water-Abksimweteo",
+        "author": "Annie Tray-Gavin",
+        "author_url": "https://unsplash.com/@annietraygavin",
+        "desc": "a large bird floating on top of a body of water"
+      }
     },
     {
       "type": "item",

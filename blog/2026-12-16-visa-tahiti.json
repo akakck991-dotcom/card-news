@@ -7,7 +7,7 @@
       "type": "cover",
       "overlay": "title",
       "label": "비자 가이드 · 타히티",
-      "photo_query": "Bora Bora lagoon overwater",
+      "photo_query": "Bora Bora",
       "photo_place": [
         "french polynesia",
         "polynésie française",
@@ -40,7 +40,17 @@
         "rangiroa",
         "huahine",
         "raiatea"
-      ]
+      ],
+      "photo": "2026-12-16-visa-tahiti_photos/02.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "2ywAVx46X_s",
+        "location": "Moorea, Moorea-Maiao, Polynésie française",
+        "page": "https://unsplash.com/photos/a-view-of-the-ocean-with-a-mountain-in-the-background-2ywAVx46X_s",
+        "author": "Roméo A.",
+        "author_url": "https://unsplash.com/@gronemo",
+        "desc": "A view of the ocean with a mountain in the background"
+      }
     }
   ],
   "caption": "\n\nphoto by Unsplash"

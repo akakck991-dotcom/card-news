@@ -50,9 +50,18 @@
         "lifou",
         "ouvea",
         "grande terre"
-      ]
+      ],
+      "photo": "2026-12-16-visa-new-caledonia_photos/02.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "pc94heNtuJM",
+        "location": "Noumea, New Caledonia",
+        "page": "https://unsplash.com/photos/red-and-white-house-near-beach-under-blue-sky-during-daytime-pc94heNtuJM",
+        "author": "Nico Smit",
+        "author_url": "https://unsplash.com/@nicosmit99",
+        "desc": "red and white house near beach under blue sky during daytime"
+      }
     }
   ],
-  "caption": "\n\nphoto by Unsplash",
-  "_quota_stop": true
+  "caption": "\n\nphoto by Unsplash"
 }

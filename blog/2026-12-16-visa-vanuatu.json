@@ -47,9 +47,18 @@
         "yasur",
         "espiritu santo",
         "luganville"
-      ]
+      ],
+      "photo": "2026-12-16-visa-vanuatu_photos/02.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "-0oDik2w3xM",
+        "location": "Mystery Island, Vanuatu",
+        "page": "https://unsplash.com/photos/a-couple-of-blue-benches-sitting-under-a-thatched-umbrella--0oDik2w3xM",
+        "author": "Christine Ellsay",
+        "author_url": "https://unsplash.com/@westcoastrain",
+        "desc": "a couple of blue benches sitting under a thatched umbrella"
+      }
     }
   ],
-  "caption": "\n\nphoto by Unsplash",
-  "_quota_stop": true
+  "caption": "\n\nphoto by Unsplash"
 }
