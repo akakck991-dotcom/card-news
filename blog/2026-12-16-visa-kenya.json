@@ -19,7 +19,16 @@
       "credit": "Photo: Unsplash",
       "photo_reject": [
         "PJqn3WYbRKQ"
-      ]
+      ],
+      "photo": "2026-12-16-visa-kenya_photos/01.jpg",
+      "photo_meta": {
+        "id": "66_sQa4CHis",
+        "location": "Maasai Mara, Kenya",
+        "page": "https://unsplash.com/photos/a-close-up-of-a-giraffe-with-trees-in-the-background-66_sQa4CHis",
+        "author": "Michael Starkie",
+        "author_url": "https://unsplash.com/@starkie_pics",
+        "desc": "a close up of a giraffe with trees in the background"
+      }
     },
     {
       "type": "item",
@@ -28,9 +37,18 @@
       "photo_place": [
         "mount kenya",
         "Mount Kenya"
-      ]
+      ],
+      "photo": "2026-12-16-visa-kenya_photos/02.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "xGXBZGOywaY",
+        "location": "Mount Kenya, Kenia",
+        "page": "https://unsplash.com/photos/jagged-mountain-peaks-shrouded-in-mist-and-clouds-xGXBZGOywaY",
+        "author": "Nerea JH",
+        "author_url": "https://unsplash.com/@nereajh",
+        "desc": "Jagged mountain peaks shrouded in mist and clouds"
+      }
     }
   ],
-  "caption": "\n\nphoto by Unsplash",
-  "_quota_stop": true
+  "caption": "\n\nphoto by Unsplash"
 }

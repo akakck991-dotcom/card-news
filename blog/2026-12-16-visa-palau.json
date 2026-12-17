@@ -46,7 +46,16 @@
       "credit": "Photo: Unsplash",
       "photo_reject": [
         "okuz7kSGMBo"
-      ]
+      ],
+      "photo": "2026-12-16-visa-palau_photos/02.jpg",
+      "photo_meta": {
+        "id": "lJShoi-1RhA",
+        "location": "Jellyfish Lake, Koror, Palau",
+        "page": "https://unsplash.com/photos/white-and-brown-jellyfish-in-water-lJShoi-1RhA",
+        "author": "Sean Robertson",
+        "author_url": "https://unsplash.com/@knuknuk",
+        "desc": "white and brown jellyfish in water"
+      }
     }
   ],
   "caption": "\n\nphoto by Unsplash"

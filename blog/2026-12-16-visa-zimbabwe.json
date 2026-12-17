@@ -40,7 +40,17 @@
         "great zimbabwe",
         "masvingo",
         "hwange"
-      ]
+      ],
+      "photo": "2026-12-16-visa-zimbabwe_photos/02.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "dYwwOK-P-YI",
+        "location": "Matopos, Zimbabwe",
+        "page": "https://unsplash.com/photos/a-small-pool-of-water-on-a-rocky-surface-dYwwOK-P-YI",
+        "author": "OLIVER BRADLEY",
+        "author_url": "https://unsplash.com/@olibradley",
+        "desc": "a small pool of water on a rocky surface"
+      }
     }
   ],
   "caption": "\n\nphoto by Unsplash"
