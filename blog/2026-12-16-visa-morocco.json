@@ -30,13 +30,14 @@
     {
       "type": "item",
       "overlay": "none",
-      "photo_query": "Ait Benhaddou kasbah Morocco",
+      "photo_query": "Marrakech",
       "photo_place": [
-        "ait benhaddou",
-        "آيت بن حدو"
+        "marrakech",
+        "marrakesh",
+        "morocco",
+        "maroc"
       ]
     }
   ],
-  "caption": "\n\nphoto by Unsplash",
-  "_quota_stop": true
+  "caption": "\n\nphoto by Unsplash"
 }

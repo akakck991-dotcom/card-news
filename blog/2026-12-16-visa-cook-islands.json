@@ -7,7 +7,7 @@
       "type": "cover",
       "overlay": "title",
       "label": "비자 가이드 · 쿡제도",
-      "photo_query": "Aitutaki",
+      "photo_query": "Cook Islands lagoon",
       "photo_place": [
         "cook islands",
         "rarotonga",
@@ -34,7 +34,17 @@
         "avarua",
         "atiu",
         "one foot island"
-      ]
+      ],
+      "photo": "2026-12-16-visa-cook-islands_photos/02.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "Qs-fMGloWlE",
+        "location": "Rarotonga, Cook Islands",
+        "page": "https://unsplash.com/photos/a-sandy-beach-with-palm-trees-and-a-body-of-water-Qs-fMGloWlE",
+        "author": "Brooke Staz",
+        "author_url": "https://unsplash.com/@brookestaz",
+        "desc": "a sandy beach with palm trees and a body of water"
+      }
     }
   ],
   "caption": "\n\nphoto by Unsplash"

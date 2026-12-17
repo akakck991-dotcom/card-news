@@ -35,15 +35,17 @@
     {
       "type": "item",
       "overlay": "none",
-      "photo_query": "Palau ocean",
+      "photo_query": "Palau Micronesia lagoon",
       "photo_place": [
-        "palau",
+        "palau, micronesia",
+        "republic of palau",
         "koror",
         "rock islands",
-        "jellyfish lake",
-        "belau",
-        "peleliu",
-        "babeldaob"
+        "belau"
+      ],
+      "credit": "Photo: Unsplash",
+      "photo_reject": [
+        "okuz7kSGMBo"
       ]
     }
   ],

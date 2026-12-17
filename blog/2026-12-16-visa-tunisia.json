@@ -7,10 +7,12 @@
       "type": "cover",
       "overlay": "title",
       "label": "비자 가이드 · 튀니지",
-      "photo_query": "Sidi Bou Said Tunisia",
+      "photo_query": "Sidi Bou Said",
       "photo_place": [
+        "tunisia",
+        "tunisie",
         "sidi bou said",
-        "سيدي بو سعيد"
+        "tunis"
       ],
       "kicker": "아프리카 여행 준비",
       "title": "튀니지 *무비자 입국*\n조건·준비물 정리",
@@ -20,10 +22,13 @@
     {
       "type": "item",
       "overlay": "none",
-      "photo_query": "Amphitheatre of El Jem Tunisia",
+      "photo_query": "Tunisia",
       "photo_place": [
+        "tunisia",
+        "tunisie",
+        "tunis",
         "el jem",
-        "الجم"
+        "djerba"
       ]
     }
   ],
