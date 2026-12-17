@@ -42,9 +42,18 @@
         "northern mariana islands",
         "cnmi",
         "mariana"
-      ]
+      ],
+      "photo": "2026-12-16-visa-guam-saipan_photos/02.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "Cwn3tyv8iqo",
+        "location": "Saipan, 사이판 북마리아나 제도",
+        "page": "https://unsplash.com/photos/wide-angle-photography-of-buildings-beside-seashore-during-daytime-Cwn3tyv8iqo",
+        "author": "Sung Shin",
+        "author_url": "https://unsplash.com/@ironstagram",
+        "desc": "wide-angle photography of buildings beside seashore during daytime"
+      }
     }
   ],
-  "caption": "\n\nphoto by Unsplash",
-  "_quota_stop": true
+  "caption": "\n\nphoto by Unsplash"
 }
