@@ -38,7 +38,16 @@
       "credit": "Photo: Unsplash",
       "photo_reject": [
         "A8MbqImKGoE"
-      ]
+      ],
+      "photo": "2026-12-16-visa-tanzania_photos/02.jpg",
+      "photo_meta": {
+        "id": "e6dRLBx6Kg8",
+        "location": "Zanzibar, Tanzania",
+        "page": "https://unsplash.com/photos/white-sand-beach-in-zanzibar-e6dRLBx6Kg8",
+        "author": "Mulberry Digital",
+        "author_url": "https://unsplash.com/@mulberrydigital",
+        "desc": "A white sand beach with palm trees and a wooden pier in Zanzibar, Tanzania"
+      }
     }
   ],
   "caption": "\n\nphoto by Unsplash"
