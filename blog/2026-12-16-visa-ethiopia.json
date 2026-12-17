@@ -22,23 +22,40 @@
       "credit": "Photo: Unsplash",
       "photo_reject": [
         "DcwBfaYFsdM"
-      ]
+      ],
+      "photo": "2026-12-16-visa-ethiopia_photos/01.jpg",
+      "photo_meta": {
+        "id": "9Db4NECUv8U",
+        "location": "Bole, Addis Ababa, Ethiopia",
+        "page": "https://unsplash.com/photos/white-and-red-building-photo-9Db4NECUv8U",
+        "author": "Kaleab",
+        "author_url": "https://unsplash.com/@kaleab",
+        "desc": "white and red building photo"
+      }
     },
     {
       "type": "item",
       "overlay": "none",
-      "photo_query": "Lalibela rock church",
+      "photo_query": "Lalibela",
       "photo_place": [
         "ethiopia",
-        "addis ababa",
-        "entoto",
-        "አዲስ አበባ",
+        "lalibela",
+        "ላሊበላ",
         "ኢትዮጵያ"
       ],
       "credit": "Photo: Unsplash",
       "photo_reject": [
         "3KrI5jsz-Bc"
-      ]
+      ],
+      "photo": "2026-12-16-visa-ethiopia_photos/02.jpg",
+      "photo_meta": {
+        "id": "6SgfEwkA02Y",
+        "location": "Lalibela, Ethiopia",
+        "page": "https://unsplash.com/photos/person-in-white-dress-in-front-of-pink-building-6SgfEwkA02Y",
+        "author": "mulugeta wolde",
+        "author_url": "https://unsplash.com/@onestopproductions",
+        "desc": "person in white dress in front of pink building"
+      }
     }
   ],
   "caption": "\n\nphoto by Unsplash"

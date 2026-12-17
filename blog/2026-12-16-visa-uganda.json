@@ -30,11 +30,25 @@
     {
       "type": "item",
       "overlay": "none",
-      "photo_query": "Lake Bunyonyi Uganda",
+      "photo_query": "Lake Bunyonyi",
       "photo_place": [
-        "bwindi",
-        "Bwindi"
-      ]
+        "uganda",
+        "bunyonyi",
+        "kabale",
+        "kampala",
+        "jinja",
+        "entebbe"
+      ],
+      "photo": "2026-12-16-visa-uganda_photos/02.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "n9buHOITydY",
+        "location": "Lake Bunyonyi, Uganda",
+        "page": "https://unsplash.com/photos/green-tree-and-ocean-n9buHOITydY",
+        "author": "Random Institute",
+        "author_url": "https://unsplash.com/@randominstitute",
+        "desc": "green tree and ocean"
+      }
     }
   ],
   "caption": "\n\nphoto by Unsplash"

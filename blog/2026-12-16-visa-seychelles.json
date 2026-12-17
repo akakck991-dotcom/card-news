@@ -35,7 +35,7 @@
     {
       "type": "item",
       "overlay": "none",
-      "photo_query": "Seychelles beach",
+      "photo_query": "La Digue",
       "photo_place": [
         "seychelles",
         "la digue",
@@ -44,7 +44,17 @@
         "mahe",
         "victoria",
         "sesel"
-      ]
+      ],
+      "photo": "2026-12-16-visa-seychelles_photos/02.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "6zlpSycuhxE",
+        "location": "Anse Source d'Argent, La Digue, Seychelles",
+        "page": "https://unsplash.com/photos/a-group-of-people-standing-on-top-of-a-sandy-beach-6zlpSycuhxE",
+        "author": "seytales",
+        "author_url": "https://unsplash.com/@seytales",
+        "desc": "a group of people standing on top of a sandy beach"
+      }
     }
   ],
   "caption": "\n\nphoto by Unsplash"
