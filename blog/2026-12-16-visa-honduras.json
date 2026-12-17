@@ -21,12 +21,22 @@
       "kicker": "중미 여행 준비",
       "title": "온두라스 *온라인 세관신고*\n작성법 정리",
       "badge": "2026년 12월 기준",
-      "title_size": 87
+      "title_size": 87,
+      "photo": "2026-12-16-visa-honduras_photos/01.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "xcg-DwD_oVA",
+        "location": "Copan Ruinas, Copan Ruinas, Honduras",
+        "page": "https://unsplash.com/photos/a-sculpture-of-a-man-on-a-horse-in-front-of-a-stone-wall-xcg-DwD_oVA",
+        "author": "Sergio Martínez",
+        "author_url": "https://unsplash.com/@sermar99",
+        "desc": "a sculpture of a man on a horse in front of a stone wall"
+      }
     },
     {
       "type": "item",
       "overlay": "none",
-      "photo_query": "Roatan Honduras beach",
+      "photo_query": "Roatan West Bay",
       "photo_place": [
         "honduras",
         "copan",
@@ -36,6 +46,10 @@
         "roatán",
         "bay islands",
         "islas de la bahia"
+      ],
+      "credit": "Photo: Unsplash",
+      "photo_reject": [
+        "awluoOgRyhs"
       ]
     }
   ],

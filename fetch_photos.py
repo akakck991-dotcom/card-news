@@ -39,8 +39,6 @@ def run(post, src):
     square = post.get("size") == "square"  # 네이버 블로그용 정사각형
     used = set()  # 다른 포스트에서 이미 쓴 사진은 다시 쓰지 않음
     for other in glob.glob(os.path.join(os.path.dirname(src) or ".", "*.json")):
-        if os.path.abspath(other) == os.path.abspath(src):
-            continue
         try:
             for oc in json.load(open(other, encoding="utf-8")).get("cards", []):
                 if (oc.get("photo_meta") or {}).get("id"):

@@ -34,7 +34,7 @@
     {
       "type": "item",
       "overlay": "none",
-      "photo_query": "Casco Viejo Panama City",
+      "photo_query": "Panama City skyline",
       "photo_place": [
         "panama",
         "panamá",
@@ -42,9 +42,12 @@
         "ciudad de panamá",
         "casco viejo",
         "miraflores"
+      ],
+      "credit": "Photo: Unsplash",
+      "photo_reject": [
+        "nHaGqnNk2Ls"
       ]
     }
   ],
-  "caption": "\n\nphoto by Unsplash",
-  "_quota_stop": true
+  "caption": "\n\nphoto by Unsplash"
 }
