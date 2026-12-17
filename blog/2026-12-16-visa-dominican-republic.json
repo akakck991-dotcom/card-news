@@ -47,7 +47,16 @@
       "credit": "Photo: Unsplash",
       "photo_reject": [
         "7Mr--c_pGxQ"
-      ]
+      ],
+      "photo": "2026-12-16-visa-dominican-republic_photos/02.jpg",
+      "photo_meta": {
+        "id": "ofsodp1gPsM",
+        "location": "Catedral Primada de America, Calle Isabel La Católica, Santo Domingo, República Dominicana",
+        "page": "https://unsplash.com/photos/interior-of-a-grand-cathedral-with-red-carpet-aisle-ofsodp1gPsM",
+        "author": "Sergio Aguirre",
+        "author_url": "https://unsplash.com/@zeryozero",
+        "desc": "Interior of a grand cathedral with red carpet aisle"
+      }
     }
   ],
   "caption": "\n\nphoto by Unsplash"

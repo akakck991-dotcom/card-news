@@ -21,7 +21,17 @@
       "kicker": "오세아니아 여행 준비",
       "title": "피지 *입국카드*\n작성법 총정리",
       "badge": "2026년 12월 기준",
-      "title_size": 92
+      "title_size": 92,
+      "photo": "2026-12-16-visa-fiji_photos/01.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "Klyt7eEl0hQ",
+        "location": "Beachcomber Island, Fiji",
+        "page": "https://unsplash.com/photos/a-small-island-in-the-middle-of-a-body-of-water-Klyt7eEl0hQ",
+        "author": "Josh Withers",
+        "author_url": "https://unsplash.com/@joshwithers",
+        "desc": "a small island in the middle of a body of water"
+      }
     },
     {
       "type": "item",
@@ -36,7 +46,17 @@
         "denarau",
         "suva",
         "sabeto"
-      ]
+      ],
+      "photo": "2026-12-16-visa-fiji_photos/02.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "tD2oF-vGhuw",
+        "location": "Nanuya Island, Fiji",
+        "page": "https://unsplash.com/photos/a-view-of-a-beach-with-a-palm-tree-in-the-foreground-tD2oF-vGhuw",
+        "author": "Nik Schmidt",
+        "author_url": "https://unsplash.com/@niktravelstheworld",
+        "desc": "A view of a beach with a palm tree in the foreground"
+      }
     }
   ],
   "caption": "\n\nphoto by Unsplash"

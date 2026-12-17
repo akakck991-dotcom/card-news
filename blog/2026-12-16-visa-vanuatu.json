@@ -24,7 +24,16 @@
       "credit": "Photo: Unsplash",
       "photo_reject": [
         "EGfGlxLfC6Q"
-      ]
+      ],
+      "photo": "2026-12-16-visa-vanuatu_photos/01.jpg",
+      "photo_meta": {
+        "id": "jirK1Fn_nUQ",
+        "location": "Warwick Le Lagon - Vanuatu, Port Vila, Vanuatu",
+        "page": "https://unsplash.com/photos/two-seahorses-are-laying-on-the-sandy-bottom-of-the-ocean-jirK1Fn_nUQ",
+        "author": "Franzwa",
+        "author_url": "https://unsplash.com/@franzwa_2015",
+        "desc": "two seahorses are laying on the sandy bottom of the ocean"
+      }
     },
     {
       "type": "item",
@@ -41,5 +50,6 @@
       ]
     }
   ],
-  "caption": "\n\nphoto by Unsplash"
+  "caption": "\n\nphoto by Unsplash",
+  "_quota_stop": true
 }
