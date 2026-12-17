@@ -23,7 +23,17 @@
       "kicker": "오세아니아 여행 준비",
       "title": "뉴칼레도니아 *무비자 입국*\n조건·준비물 정리",
       "badge": "2026년 12월 기준",
-      "title_size": 87
+      "title_size": 87,
+      "photo": "2026-12-16-visa-new-caledonia_photos/01.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "8i7wfXL0m0E",
+        "location": "Phare Amédée, grand récif Aboré, Nouméa, Nouvelle-Calédonie",
+        "page": "https://unsplash.com/photos/a-beach-with-a-light-house-in-the-background-8i7wfXL0m0E",
+        "author": "Nathan Feyssat",
+        "author_url": "https://unsplash.com/@nathan_feyssat",
+        "desc": "A beach with a light house in the background"
+      }
     },
     {
       "type": "item",
@@ -43,5 +53,6 @@
       ]
     }
   ],
-  "caption": "\n\nphoto by Unsplash"
+  "caption": "\n\nphoto by Unsplash",
+  "_quota_stop": true
 }

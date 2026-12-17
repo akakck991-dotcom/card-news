@@ -38,7 +38,17 @@
         "san juan",
         "old san juan",
         "viejo san juan"
-      ]
+      ],
+      "photo": "2026-12-16-visa-puerto-rico_photos/02.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "Pm8Qaht8kXU",
+        "location": "Castillo San Felipe del Morro, Calle Norzagaray, San Juan, Puerto Rico",
+        "page": "https://unsplash.com/photos/houses-near-sea-under-cloudy-sky-during-daytime-Pm8Qaht8kXU",
+        "author": "Zetong Li",
+        "author_url": "https://unsplash.com/@zetong",
+        "desc": "houses near sea under cloudy sky during daytime"
+      }
     }
   ],
   "caption": "\n\nphoto by Unsplash"

@@ -7,7 +7,7 @@
       "type": "cover",
       "overlay": "title",
       "label": "비자 가이드 · 팔라우",
-      "photo_query": "Rock Islands Palau aerial",
+      "photo_query": "Palau islands",
       "photo_place": [
         "palau",
         "koror",
@@ -25,7 +25,7 @@
     {
       "type": "item",
       "overlay": "none",
-      "photo_query": "Jellyfish Lake Palau",
+      "photo_query": "Palau",
       "photo_place": [
         "palau",
         "koror",

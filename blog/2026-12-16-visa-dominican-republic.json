@@ -36,13 +36,17 @@
     {
       "type": "item",
       "overlay": "none",
-      "photo_query": "Santo Domingo",
+      "photo_query": "Santo Domingo colonial cathedral",
       "photo_place": [
         "dominican republic",
         "república dominicana",
         "santo domingo",
         "punta cana",
         "zona colonial"
+      ],
+      "credit": "Photo: Unsplash",
+      "photo_reject": [
+        "7Mr--c_pGxQ"
       ]
     }
   ],
