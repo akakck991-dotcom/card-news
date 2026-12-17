@@ -50,9 +50,17 @@
       "credit": "Photo: Unsplash",
       "photo_reject": [
         "awluoOgRyhs"
-      ]
+      ],
+      "photo": "2026-12-16-visa-honduras_photos/02.jpg",
+      "photo_meta": {
+        "id": "3QSg_QhkAME",
+        "location": "Roatán, Honduras",
+        "page": "https://unsplash.com/photos/a-boat-in-the-water-3QSg_QhkAME",
+        "author": "Ana Lanza",
+        "author_url": "https://unsplash.com/@anitalanza",
+        "desc": "a boat in the water"
+      }
     }
   ],
-  "caption": "\n\nphoto by Unsplash",
-  "_quota_stop": true
+  "caption": "\n\nphoto by Unsplash"
 }

@@ -22,12 +22,21 @@
       "credit": "Photo: Unsplash",
       "photo_reject": [
         "_zZmP9Sph0I"
-      ]
+      ],
+      "photo": "2026-12-16-visa-dominican-republic_photos/01.jpg",
+      "photo_meta": {
+        "id": "XNjfRIlHTNs",
+        "location": "Cap Cana, Punta Cana, Dominican Republic",
+        "page": "https://unsplash.com/photos/a-resort-with-a-pool-surrounded-by-palm-trees-XNjfRIlHTNs",
+        "author": "stevosdisposable",
+        "author_url": "https://unsplash.com/@stevosdisposable",
+        "desc": "a resort with a pool surrounded by palm trees"
+      }
     },
     {
       "type": "item",
       "overlay": "none",
-      "photo_query": "Punta Cana beach palm trees",
+      "photo_query": "Santo Domingo",
       "photo_place": [
         "dominican republic",
         "república dominicana",
@@ -37,6 +46,5 @@
       ]
     }
   ],
-  "caption": "\n\nphoto by Unsplash",
-  "_quota_stop": true
+  "caption": "\n\nphoto by Unsplash"
 }
