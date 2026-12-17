@@ -3,7 +3,13 @@
     "allow": [
       "mcp__Notion__notion-create-file-upload",
       "mcp__Notion__notion-update-page",
-      "mcp__Notion__notion-fetch"
+      "mcp__Notion__notion-fetch",
+      "Bash(curl:*)",
+      "Bash(node render.js:*)",
+      "Bash(python3 fetch_photos.py:*)",
+      "Bash(git add:*)",
+      "Bash(git commit:*)",
+      "Bash(git push:*)"
     ]
   }
 }
