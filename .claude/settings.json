@@ -1,15 +1,23 @@
 {
   "permissions": {
     "allow": [
-      "mcp__Notion__notion-create-file-upload",
-      "mcp__Notion__notion-update-page",
-      "mcp__Notion__notion-fetch",
+      "mcp__Notion",
+      "mcp__claude-code-remote__send_later",
+      "Agent",
+      "Read",
+      "Edit",
+      "Write",
       "Bash(curl:*)",
-      "Bash(node render.js:*)",
-      "Bash(python3 fetch_photos.py:*)",
+      "Bash(node:*)",
+      "Bash(python3:*)",
+      "Bash(bash /tmp/claude-0/s/814628638377/scratchpad/photo-batch.sh:*)",
+      "Bash(ls:*)",
+      "Bash(grep:*)",
+      "Bash(git status:*)",
       "Bash(git add:*)",
       "Bash(git commit:*)",
-      "Bash(git push:*)"
+      "Bash(git push:*)",
+      "Bash(git log:*)"
     ]
   }
 }
