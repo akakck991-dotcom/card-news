@@ -25,7 +25,9 @@
         "author": "Johnny Africa",
         "author_url": "https://unsplash.com/@johnnyafrica",
         "desc": "blue car parked near brown concrete building during daytime"
-      }
+      },
+      "brand": "세계일주 호소인",
+      "brand_style": 5
     },
     {
       "type": "item",

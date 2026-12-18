@@ -26,7 +26,9 @@
         "author": "Igor Tverdovskiy",
         "author_url": "https://unsplash.com/@tvigor",
         "desc": "a large body of water with mountains in the background"
-      }
+      },
+      "brand": "세계일주 호소인",
+      "brand_style": 5
     },
     {
       "type": "item",

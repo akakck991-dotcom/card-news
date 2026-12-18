@@ -21,7 +21,9 @@
         "author": "Ony de Jesus",
         "author_url": "https://unsplash.com/@onydejesus",
         "desc": "a road with palm trees on the side"
-      }
+      },
+      "brand": "세계일주 호소인",
+      "brand_style": 5
     },
     {
       "type": "item",

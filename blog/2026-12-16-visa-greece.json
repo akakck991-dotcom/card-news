@@ -25,7 +25,9 @@
         "author": "Ömer Karakus",
         "author_url": "https://unsplash.com/@oemerkarakus",
         "desc": "Friends admire the acropolis in athens, greece"
-      }
+      },
+      "brand": "세계일주 호소인",
+      "brand_style": 5
     },
     {
       "type": "item",

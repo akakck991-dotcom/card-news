@@ -25,7 +25,9 @@
         "author": "Dilshod Hojiboev",
         "author_url": "https://unsplash.com/@d1lsh0d",
         "desc": "A river running through a valley surrounded by mountains"
-      }
+      },
+      "brand": "세계일주 호소인",
+      "brand_style": 5
     },
     {
       "type": "item",

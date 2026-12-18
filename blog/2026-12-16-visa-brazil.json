@@ -29,7 +29,9 @@
         "author": "Gineton Rodrigues",
         "author_url": "https://unsplash.com/@gineton",
         "desc": "a statue of a person"
-      }
+      },
+      "brand": "세계일주 호소인",
+      "brand_style": 5
     },
     {
       "type": "item",

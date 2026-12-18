@@ -33,7 +33,9 @@
         "author": "Dicky Wauyari",
         "author_url": "https://unsplash.com/@dickywauyari",
         "desc": "a long road with cars driving down it"
-      }
+      },
+      "brand": "세계일주 호소인",
+      "brand_style": 5
     },
     {
       "type": "item",

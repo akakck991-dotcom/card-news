@@ -30,7 +30,9 @@
         "author": "Timo Volz",
         "author_url": "https://unsplash.com/@magict1911",
         "desc": "an island in the middle of a body of water"
-      }
+      },
+      "brand": "세계일주 호소인",
+      "brand_style": 5
     },
     {
       "type": "item",

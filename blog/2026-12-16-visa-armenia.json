@@ -30,7 +30,9 @@
         "author": "Jack Sparrow",
         "author_url": "https://unsplash.com/@jack5parrow",
         "desc": "Majestic mountain looms over a sprawling city at sunrise"
-      }
+      },
+      "brand": "세계일주 호소인",
+      "brand_style": 5
     },
     {
       "type": "item",

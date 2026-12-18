@@ -31,7 +31,9 @@
         "author": "Sergio Martínez",
         "author_url": "https://unsplash.com/@sermar99",
         "desc": "a sculpture of a man on a horse in front of a stone wall"
-      }
+      },
+      "brand": "세계일주 호소인",
+      "brand_style": 5
     },
     {
       "type": "item",

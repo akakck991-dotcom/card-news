@@ -28,7 +28,9 @@
         "author": "Yash Mannepalli",
         "author_url": "https://unsplash.com/@rollingshots",
         "desc": "a row of parked cars sitting on the side of a road"
-      }
+      },
+      "brand": "세계일주 호소인",
+      "brand_style": 5
     },
     {
       "type": "item",

@@ -29,7 +29,9 @@
         "author": "Amy Perez",
         "author_url": "https://unsplash.com/@amyperez",
         "desc": "sea lion on white sand during daytime"
-      }
+      },
+      "brand": "세계일주 호소인",
+      "brand_style": 5
     },
     {
       "type": "item",

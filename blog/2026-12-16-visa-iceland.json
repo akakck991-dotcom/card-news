@@ -27,7 +27,9 @@
         "author": "Jon Flobrant",
         "author_url": "https://unsplash.com/@jonflobrant",
         "desc": "waterfalls between green mountains under cloudy sky"
-      }
+      },
+      "brand": "세계일주 호소인",
+      "brand_style": 5
     },
     {
       "type": "item",

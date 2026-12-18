@@ -29,7 +29,9 @@
         "author": "scott dukette",
         "author_url": "https://unsplash.com/@dukettes",
         "desc": "people standing near silver SUV"
-      }
+      },
+      "brand": "세계일주 호소인",
+      "brand_style": 5
     },
     {
       "type": "item",

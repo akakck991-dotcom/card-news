@@ -30,7 +30,9 @@
       "kicker": "유럽 여행 준비",
       "title": "아일랜드 무비자 입국\n*영국 ETA* 필요할까",
       "badge": "2026년 12월 기준",
-      "title_size": 92
+      "title_size": 92,
+      "brand": "세계일주 호소인",
+      "brand_style": 5
     },
     {
       "type": "item",

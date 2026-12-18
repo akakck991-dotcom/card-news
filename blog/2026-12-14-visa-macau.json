@@ -21,7 +21,9 @@
         "author": "Siyun Tsang",
         "author_url": "https://unsplash.com/@srt0",
         "desc": "an old building with a bird flying in front of it"
-      }
+      },
+      "brand": "세계일주 호소인",
+      "brand_style": 5
     },
     {
       "type": "item",

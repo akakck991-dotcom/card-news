@@ -20,7 +20,9 @@
         "author": "Elijah J. King",
         "author_url": "https://unsplash.com/@madebymrking",
         "desc": "Modern hotel with three towers and sky bridge"
-      }
+      },
+      "brand": "세계일주 호소인",
+      "brand_style": 5
     },
     {
       "type": "item",

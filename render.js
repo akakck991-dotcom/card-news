@@ -139,7 +139,7 @@ function brandMark(c) {
     case 2: return `<style>.bm2{position:absolute;right:64px;top:60px;font-size:32px;font-weight:800;padding-bottom:8px;border-bottom:4px solid #ffd84d}</style><div class="bm2 ts">${n}</div>`;
     case 3: return '';
     case 4: return `<style>.bm4{position:absolute;left:0;right:0;top:56px;text-align:center;font-size:28px;font-weight:700;letter-spacing:6px;opacity:.92}</style><div class="bm4 ts">— ${n} —</div>`;
-    case 5: return `<style>.bm5{position:absolute;right:40px;bottom:32px;font-size:26px;font-weight:700;opacity:.7}</style><div class="bm5 ts">${n}</div>`;
+    case 5: return `<style>.bm5{position:absolute;right:40px;bottom:${c.watermark ? 66 : 32}px;font-size:28px;font-weight:700;opacity:.88}</style><div class="bm5 ts">${n}</div>`;
     default: return `<style>.bm1{position:absolute;left:64px;top:60px;font-size:30px;font-weight:800;color:#fff;background:rgba(0,0,0,.45);padding:10px 26px;border-radius:40px;border:2px solid rgba(255,255,255,.6)}</style><div class="bm1">${n}</div>`;
   }
 }
@@ -210,7 +210,7 @@ async function main() {
       const overlay = c.overlay || post.overlay;
       const inner = overlay === 'none' ? '' : overlay === 'label' ? photoLabel(c) : overlay === 'title' ? photoTitle(c)
         : c.type === 'cover' ? photoCover(c) : c.type === 'outro' ? photoOutro(c, handle) : photoItem(c);
-      html = photoShell(c, inner, i, total, handle, path.dirname(path.resolve(src)), overlay);
+      html = photoShell(c, (overlay === 'title' ? '' : brandMark(c)) + inner, i, total, handle, path.dirname(path.resolve(src)), overlay);
     } else {
       const inner = c.type === 'cover' ? cover(t, c) : c.type === 'outro' ? outro(t, c, handle) : item(t, c);
       html = shell(t, inner, i, total, handle);

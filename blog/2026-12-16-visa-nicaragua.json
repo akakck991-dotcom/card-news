@@ -29,7 +29,9 @@
         "author": "Sara Obando",
         "author_url": "https://unsplash.com/@sara_obando1030",
         "desc": "a building with a tower"
-      }
+      },
+      "brand": "세계일주 호소인",
+      "brand_style": 5
     },
     {
       "type": "item",

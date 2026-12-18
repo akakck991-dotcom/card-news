@@ -26,7 +26,9 @@
         "author": "Robert Nyman",
         "author_url": "https://unsplash.com/@robertnyman",
         "desc": "Great Wall of China"
-      }
+      },
+      "brand": "세계일주 호소인",
+      "brand_style": 5
     },
     {
       "type": "item",

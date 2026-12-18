@@ -29,7 +29,9 @@
         "author": "Christian Holzinger",
         "author_url": "https://unsplash.com/@pixelatelier",
         "desc": "a large sign that says danama in multicolored letters"
-      }
+      },
+      "brand": "세계일주 호소인",
+      "brand_style": 5
     },
     {
       "type": "item",

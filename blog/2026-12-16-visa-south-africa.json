@@ -28,7 +28,9 @@
         "author": "Brent Ninaber",
         "author_url": "https://unsplash.com/@brentninaber",
         "desc": "sandy beach at sunset"
-      }
+      },
+      "brand": "세계일주 호소인",
+      "brand_style": 5
     },
     {
       "type": "item",

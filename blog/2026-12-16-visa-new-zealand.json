@@ -29,7 +29,9 @@
         "author": "Richard Lumborg",
         "author_url": "https://unsplash.com/@richardlumborg",
         "desc": "a body of water surrounded by mountains under a cloudy sky"
-      }
+      },
+      "brand": "세계일주 호소인",
+      "brand_style": 5
     },
     {
       "type": "item",

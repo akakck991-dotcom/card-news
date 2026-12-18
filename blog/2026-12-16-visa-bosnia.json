@@ -25,7 +25,9 @@
         "author": "Berat Bozkurt",
         "author_url": "https://unsplash.com/@beratbozkurt0",
         "desc": "A river running through a lush green hillside"
-      }
+      },
+      "brand": "세계일주 호소인",
+      "brand_style": 5
     },
     {
       "type": "item",

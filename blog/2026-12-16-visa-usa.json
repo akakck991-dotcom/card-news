@@ -30,7 +30,9 @@
         "author": "Chris Leipelt",
         "author_url": "https://unsplash.com/@cleipelt",
         "desc": "aerial photography of Golden Gate Bridge"
-      }
+      },
+      "brand": "세계일주 호소인",
+      "brand_style": 5
     },
     {
       "type": "item",

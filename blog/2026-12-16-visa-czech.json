@@ -25,7 +25,9 @@
         "author": "Richard James",
         "author_url": "https://unsplash.com/@r1chjames",
         "desc": "a stone bridge with a castle in the background"
-      }
+      },
+      "brand": "세계일주 호소인",
+      "brand_style": 5
     },
     {
       "type": "item",
