@@ -131,8 +131,22 @@ function photoLabel(c) {
 }
 
 // overlay: "title" = 블로그 대표사진에 제목 박기 (kicker 작은 줄 + title 큰 제목 + badge 기준일)
+// brand: 블로그 이름, brand_style 1~5 = 위치·모양 (1 왼쪽 위 알약, 2 오른쪽 위 글자+밑줄, 3 기준일 줄에 같이, 4 가운데 위 작은 글자, 5 오른쪽 아래 반투명)
+function brandMark(c) {
+  if (!c.brand) return '';
+  const n = esc(c.brand);
+  switch (Number(c.brand_style) || 1) {
+    case 2: return `<style>.bm2{position:absolute;right:64px;top:60px;font-size:32px;font-weight:800;padding-bottom:8px;border-bottom:4px solid #ffd84d}</style><div class="bm2 ts">${n}</div>`;
+    case 3: return '';
+    case 4: return `<style>.bm4{position:absolute;left:0;right:0;top:56px;text-align:center;font-size:28px;font-weight:700;letter-spacing:6px;opacity:.92}</style><div class="bm4 ts">— ${n} —</div>`;
+    case 5: return `<style>.bm5{position:absolute;right:40px;bottom:32px;font-size:26px;font-weight:700;opacity:.7}</style><div class="bm5 ts">${n}</div>`;
+    default: return `<style>.bm1{position:absolute;left:64px;top:60px;font-size:30px;font-weight:800;color:#fff;background:rgba(0,0,0,.45);padding:10px 26px;border-radius:40px;border:2px solid rgba(255,255,255,.6)}</style><div class="bm1">${n}</div>`;
+  }
+}
+
 function photoTitle(c) {
-  return `<style>
+  const badge = c.brand && Number(c.brand_style) === 3 ? [c.badge, c.brand].filter(Boolean).join('  ·  ') : c.badge;
+  return brandMark(c) + `<style>
 .tg{position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,0) 30%,rgba(0,0,0,.25) 55%,rgba(0,0,0,.78) 100%)}
 .tc{position:absolute;left:64px;right:64px;bottom:72px}
 .tc .k{display:inline-block;font-size:34px;font-weight:800;color:#111;background:#ffd84d;padding:8px 20px;border-radius:8px;margin-bottom:22px;letter-spacing:-.5px}
@@ -140,7 +154,7 @@ function photoTitle(c) {
 .tc h1 em{font-style:normal;color:#ffd84d}
 .tc .b{margin-top:22px;font-size:30px;font-weight:700;opacity:.9}
 </style><div class="tg"></div><div class="tc ts">${c.kicker ? `<div class="k">${esc(c.kicker)}</div>` : ''}
-<h1>${br(c.title).replace(/\*(.+?)\*/g, '<em>$1</em>')}</h1>${c.badge ? `<div class="b">${esc(c.badge)}</div>` : ''}</div>`;
+<h1>${br(c.title).replace(/\*(.+?)\*/g, '<em>$1</em>')}</h1>${badge ? `<div class="b">${esc(badge)}</div>` : ''}</div>`;
 }
 
 function photoCover(c) {
