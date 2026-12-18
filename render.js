@@ -147,8 +147,8 @@ function brandMark(c) {
 function photoTitle(c) {
   const badge = c.brand && Number(c.brand_style) === 3 ? [c.badge, c.brand].filter(Boolean).join('  ·  ') : c.badge;
   return brandMark(c) + `<style>
-.tg{position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,0) 30%,rgba(0,0,0,.25) 55%,rgba(0,0,0,.78) 100%)}
-.tc{position:absolute;left:64px;right:64px;bottom:72px}
+.tg{position:absolute;inset:0;background:linear-gradient(${c.title_pos === 'top' ? '0deg' : '180deg'},rgba(0,0,0,0) 30%,rgba(0,0,0,.25) 55%,rgba(0,0,0,.78) 100%)}
+.tc{position:absolute;left:64px;right:64px;${c.title_pos === 'top' ? 'top:72px' : 'bottom:72px'}}
 .tc .k{display:inline-block;font-size:34px;font-weight:800;color:#111;background:#ffd84d;padding:8px 20px;border-radius:8px;margin-bottom:22px;letter-spacing:-.5px}
 .tc h1{font-size:${c.title_size || 92}px;font-weight:900;line-height:1.16;letter-spacing:-3px;color:#fff}
 .tc h1 em{font-style:normal;color:#ffd84d}
