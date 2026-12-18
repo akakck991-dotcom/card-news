@@ -7,12 +7,26 @@
       "type": "cover",
       "overlay": "label",
       "label": "비자 가이드 · 중국",
-      "photo_query": "Great Wall Mutianyu",
+      "photo_query": "Great Wall of China",
       "photo_place": [
+        "great wall",
+        "china",
         "beijing",
-        "北京"
+        "北京",
+        "长城",
+        "mutianyu",
+        "badaling"
       ],
-      "photo_missing": true
+      "photo": "2026-12-14-visa-china_photos/01.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "3wwiqmOm3gQ",
+        "location": "Mutianyu Great Wall, China",
+        "page": "https://unsplash.com/photos/great-wall-of-china-3wwiqmOm3gQ",
+        "author": "Robert Nyman",
+        "author_url": "https://unsplash.com/@robertnyman",
+        "desc": "Great Wall of China"
+      }
     },
     {
       "type": "item",

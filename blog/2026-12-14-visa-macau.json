@@ -26,15 +26,20 @@
     {
       "type": "item",
       "overlay": "none",
-      "photo_query": "Taipa Houses Macau",
+      "photo_query": "Coloane village Macau",
       "photo_place": [
         "macau",
+        "macao",
         "澳門",
-        "taipa"
+        "澳门",
+        "taipa",
+        "coloane"
       ],
       "credit": "Photo: Unsplash",
       "photo_reject": [
-        "KYNcHUbPIm0"
+        "KYNcHUbPIm0",
+        "GyYEr5LwRkQ",
+        "qR9JKwEt2dI"
       ]
     }
   ],

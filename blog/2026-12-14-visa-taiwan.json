@@ -26,12 +26,20 @@
     {
       "type": "item",
       "overlay": "none",
-      "photo_query": "Jiufen old street lanterns",
+      "photo_query": "Taroko Gorge",
       "photo_place": [
-        "jiufen",
-        "九份"
+        "taroko",
+        "hualien",
+        "taiwan",
+        "花蓮",
+        "太魯閣",
+        "臺灣",
+        "台湾"
       ],
-      "photo_missing": true
+      "credit": "Photo: Unsplash",
+      "photo_reject": [
+        "yCE8qg0iVVs"
+      ]
     }
   ],
   "caption": "\n\nphoto by Unsplash"

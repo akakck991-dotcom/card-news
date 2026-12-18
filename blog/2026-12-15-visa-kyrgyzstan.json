@@ -7,15 +7,26 @@
       "type": "cover",
       "overlay": "label",
       "label": "비자 가이드 · 키르기스스탄",
-      "photo_query": "Issyk-Kul lake Kyrgyzstan",
+      "photo_query": "Issyk-Kul",
       "photo_place": [
         "kyrgyzstan",
         "кыргызстан",
         "issyk-kul",
-        "ала-арча",
+        "issyk kul",
+        "karakol",
+        "ысык-көл",
         "bishkek"
       ],
-      "photo_missing": true
+      "photo": "2026-12-15-visa-kyrgyzstan_photos/01.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "hqPtnORm9gU",
+        "location": "Issyk Kul, Kyrgyzstan",
+        "page": "https://unsplash.com/photos/a-large-body-of-water-with-mountains-in-the-background-hqPtnORm9gU",
+        "author": "Igor Tverdovskiy",
+        "author_url": "https://unsplash.com/@tvigor",
+        "desc": "a large body of water with mountains in the background"
+      }
     },
     {
       "type": "item",
@@ -27,9 +38,18 @@
         "issyk-kul",
         "ала-арча",
         "bishkek"
-      ]
+      ],
+      "photo": "2026-12-15-visa-kyrgyzstan_photos/02.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "prsw1XmBuos",
+        "location": "Ala Archa National Park, Бишкек, Kyrgyzstan",
+        "page": "https://unsplash.com/photos/a-view-of-a-valley-with-mountains-in-the-background-prsw1XmBuos",
+        "author": "Aleksei Zhivilov",
+        "author_url": "https://unsplash.com/@bb009x",
+        "desc": "a view of a valley with mountains in the background"
+      }
     }
   ],
-  "caption": "\n\nphoto by Unsplash",
-  "_quota_stop": true
+  "caption": "\n\nphoto by Unsplash"
 }

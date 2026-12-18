@@ -8,13 +8,47 @@
       "overlay": "label",
       "label": "비자 가이드 · 우즈베키스탄",
       "photo_query": "Registan Samarkand",
-      "photo_place": ["uzbekistan", "o'zbekiston", "samarkand", "samarqand", "registan"]
+      "photo_place": [
+        "uzbekistan",
+        "o'zbekiston",
+        "samarkand",
+        "samarqand",
+        "registan"
+      ],
+      "photo": "2026-12-15-visa-uzbekistan_photos/01.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "QvTIxJwC6lI",
+        "location": "Samarkand, Ouzbékistan",
+        "page": "https://unsplash.com/photos/a-tall-tower-with-arabic-writing-on-it-QvTIxJwC6lI",
+        "author": "Tim Broadbent",
+        "author_url": "https://unsplash.com/@timbrofrance",
+        "desc": "a tall tower with arabic writing on it"
+      }
     },
     {
       "type": "item",
       "overlay": "none",
-      "photo_query": "Khiva Itchan Kala",
-      "photo_place": ["uzbekistan", "o'zbekiston", "khiva", "xiva", "itchan kala"]
+      "photo_query": "Khiva",
+      "photo_place": [
+        "uzbekistan",
+        "o'zbekiston",
+        "khiva",
+        "xiva",
+        "itchan kala",
+        "bukhara",
+        "samarkand"
+      ],
+      "photo": "2026-12-15-visa-uzbekistan_photos/02.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "ZCDy1z3bNrw",
+        "location": "Xiva, Uzbekistan",
+        "page": "https://unsplash.com/photos/people-in-traditional-robes-in-khiva-ZCDy1z3bNrw",
+        "author": "Bernd 📷 Dittrich",
+        "author_url": "https://unsplash.com/@hdbernd",
+        "desc": "People in traditional striped robes and fur hats walking between ancient brick walls in Khiva"
+      }
     }
   ],
   "caption": "\n\nphoto by Unsplash"
