@@ -26,13 +26,16 @@
     {
       "type": "item",
       "overlay": "none",
-      "photo_query": "Macau Guia lighthouse",
+      "photo_query": "Taipa Houses Macau",
       "photo_place": [
         "macau",
         "澳門",
         "taipa"
       ],
-      "photo_missing": true
+      "credit": "Photo: Unsplash",
+      "photo_reject": [
+        "KYNcHUbPIm0"
+      ]
     }
   ],
   "caption": "\n\nphoto by Unsplash"

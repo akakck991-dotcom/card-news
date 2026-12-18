@@ -14,7 +14,17 @@
         "казахстан",
         "almaty",
         "charyn"
-      ]
+      ],
+      "photo": "2026-12-15-visa-kazakhstan_photos/01.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "ToJNyWpDn9I",
+        "location": "Bol'shoye Almatinskoye Ozero, Almaty, Kazakhstan",
+        "page": "https://unsplash.com/photos/lake-surrounded-with-mountains-during-daytime-ToJNyWpDn9I",
+        "author": "Polina Skaia",
+        "author_url": "https://unsplash.com/@polinaskaia",
+        "desc": "lake surrounded with mountains during daytime"
+      }
     },
     {
       "type": "item",
@@ -26,7 +36,17 @@
         "казахстан",
         "almaty",
         "charyn"
-      ]
+      ],
+      "photo": "2026-12-15-visa-kazakhstan_photos/02.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "uj4TyuvM72w",
+        "location": "Charyn Canyon, Tamerlik, Kazakhstan",
+        "page": "https://unsplash.com/photos/a-rocky-landscape-with-mountains-in-the-background-uj4TyuvM72w",
+        "author": "Tim Broadbent",
+        "author_url": "https://unsplash.com/@timbrofrance",
+        "desc": "a rocky landscape with mountains in the background"
+      }
     }
   ],
   "caption": "\n\nphoto by Unsplash"

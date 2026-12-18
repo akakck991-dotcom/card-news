@@ -11,7 +11,8 @@
       "photo_place": [
         "beijing",
         "北京"
-      ]
+      ],
+      "photo_missing": true
     },
     {
       "type": "item",
@@ -20,7 +21,17 @@
       "photo_place": [
         "chongqing",
         "重庆"
-      ]
+      ],
+      "photo": "2026-12-14-visa-china_photos/02.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "PoFNeom7HC4",
+        "location": "Chongqing, China",
+        "page": "https://unsplash.com/photos/a-very-tall-building-with-a-lot-of-lights-on-it-PoFNeom7HC4",
+        "author": "Jeslyn Xie",
+        "author_url": "https://unsplash.com/@jeslynnn7",
+        "desc": "a very tall building with a lot of lights on it"
+      }
     }
   ],
   "caption": "\n\nphoto by Unsplash"
