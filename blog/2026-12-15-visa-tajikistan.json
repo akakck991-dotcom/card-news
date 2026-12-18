@@ -5,7 +5,7 @@
   "cards": [
     {
       "type": "cover",
-      "overlay": "label",
+      "overlay": "title",
       "label": "비자 가이드 · 타지키스탄",
       "photo_query": "Iskanderkul lake Tajikistan",
       "photo_place": [
@@ -27,7 +27,11 @@
         "desc": "A river running through a valley surrounded by mountains"
       },
       "brand": "세계일주 호소인",
-      "brand_style": 5
+      "brand_style": 5,
+      "kicker": "타지키스탄 여행 준비",
+      "title": "타지키스탄 *무비자 30일*\n파미르 허가 정리",
+      "badge": "2026년 12월 기준",
+      "title_size": 84
     },
     {
       "type": "item",

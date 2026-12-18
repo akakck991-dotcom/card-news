@@ -5,7 +5,7 @@
   "cards": [
     {
       "type": "cover",
-      "overlay": "label",
+      "overlay": "title",
       "label": "비자 가이드 · 카자흐스탄",
       "photo_query": "Big Almaty Lake Kazakhstan",
       "photo_place": [
@@ -26,7 +26,11 @@
         "desc": "lake surrounded with mountains during daytime"
       },
       "brand": "세계일주 호소인",
-      "brand_style": 5
+      "brand_style": 5,
+      "kicker": "카자흐스탄 여행 준비",
+      "title": "카자흐스탄 *무비자 30일*\nQazETA 정리",
+      "badge": "2026년 12월 기준",
+      "title_size": 84
     },
     {
       "type": "item",

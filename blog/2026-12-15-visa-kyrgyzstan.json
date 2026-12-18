@@ -5,7 +5,7 @@
   "cards": [
     {
       "type": "cover",
-      "overlay": "label",
+      "overlay": "title",
       "label": "비자 가이드 · 키르기스스탄",
       "photo_query": "Issyk-Kul",
       "photo_place": [
@@ -28,7 +28,11 @@
         "desc": "a large body of water with mountains in the background"
       },
       "brand": "세계일주 호소인",
-      "brand_style": 5
+      "brand_style": 5,
+      "kicker": "키르기스스탄 여행 준비",
+      "title": "키르기스스탄 *무비자*\n60일→30일 변경",
+      "badge": "2026년 12월 기준",
+      "title_size": 84
     },
     {
       "type": "item",

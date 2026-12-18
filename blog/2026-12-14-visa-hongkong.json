@@ -5,7 +5,7 @@
   "cards": [
     {
       "type": "cover",
-      "overlay": "label",
+      "overlay": "title",
       "label": "비자 가이드 · 홍콩",
       "photo_query": "Victoria Peak Hong Kong view",
       "photo_place": [
@@ -25,7 +25,11 @@
         "desc": "aerial view of city during day time"
       },
       "brand": "세계일주 호소인",
-      "brand_style": 5
+      "brand_style": 5,
+      "kicker": "홍콩 여행 준비",
+      "title": "홍콩 *무비자 90일*\n입국카드 폐지 정리",
+      "badge": "2026년 12월 기준",
+      "title_size": 84
     },
     {
       "type": "item",

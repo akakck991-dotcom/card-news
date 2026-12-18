@@ -5,7 +5,7 @@
   "cards": [
     {
       "type": "cover",
-      "overlay": "label",
+      "overlay": "title",
       "label": "비자 가이드 · 스리랑카",
       "photo_query": "Sigiriya rock fortress",
       "photo_place": [
@@ -24,7 +24,11 @@
         "desc": "white concrete building near green trees during daytime"
       },
       "brand": "세계일주 호소인",
-      "brand_style": 5
+      "brand_style": 5,
+      "kicker": "스리랑카 여행 준비",
+      "title": "스리랑카 *ETA*\n무료 신청 방법",
+      "badge": "2026년 12월 기준",
+      "title_size": 84
     },
     {
       "type": "item",

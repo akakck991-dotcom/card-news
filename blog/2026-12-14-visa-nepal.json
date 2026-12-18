@@ -5,7 +5,7 @@
   "cards": [
     {
       "type": "cover",
-      "overlay": "label",
+      "overlay": "title",
       "label": "비자 가이드 · 네팔",
       "photo_query": "Boudhanath Stupa Kathmandu",
       "photo_place": [
@@ -25,7 +25,11 @@
         "desc": "Boudhanath stupa in kathmandu, nepal, with many people"
       },
       "brand": "세계일주 호소인",
-      "brand_style": 5
+      "brand_style": 5,
+      "kicker": "네팔 여행 준비",
+      "title": "네팔 *도착비자*\nETA 신청 정리",
+      "badge": "2026년 12월 기준",
+      "title_size": 84
     },
     {
       "type": "item",

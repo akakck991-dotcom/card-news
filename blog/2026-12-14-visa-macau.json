@@ -5,7 +5,7 @@
   "cards": [
     {
       "type": "cover",
-      "overlay": "label",
+      "overlay": "title",
       "label": "비자 가이드 · 마카오",
       "photo_query": "Ruins of St. Paul's Macau",
       "photo_place": [
@@ -23,7 +23,11 @@
         "desc": "an old building with a bird flying in front of it"
       },
       "brand": "세계일주 호소인",
-      "brand_style": 5
+      "brand_style": 5,
+      "kicker": "마카오 여행 준비",
+      "title": "마카오 *무비자 입국*\n자동출입국 등록",
+      "badge": "2026년 12월 기준",
+      "title_size": 84
     },
     {
       "type": "item",

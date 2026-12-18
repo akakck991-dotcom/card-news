@@ -5,7 +5,7 @@
   "cards": [
     {
       "type": "cover",
-      "overlay": "label",
+      "overlay": "title",
       "label": "비자 가이드 · 투르크메니스탄",
       "photo_query": "Darvaza gas crater",
       "photo_place": [
@@ -27,7 +27,11 @@
         "desc": "photography of people near cave at night time"
       },
       "brand": "세계일주 호소인",
-      "brand_style": 5
+      "brand_style": 5,
+      "kicker": "투르크메니스탄 여행 준비",
+      "title": "투르크메니스탄 *비자·초청장*\n신청 방법 정리",
+      "badge": "2026년 12월 기준",
+      "title_size": 84
     },
     {
       "type": "item",

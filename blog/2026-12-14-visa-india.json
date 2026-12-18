@@ -5,7 +5,7 @@
   "cards": [
     {
       "type": "cover",
-      "overlay": "label",
+      "overlay": "title",
       "label": "비자 가이드 · 인도",
       "photo_query": "Taj Mahal Agra",
       "photo_place": [
@@ -24,7 +24,11 @@
         "desc": "white concrete building during daytime"
       },
       "brand": "세계일주 호소인",
-      "brand_style": 5
+      "brand_style": 5,
+      "kicker": "인도 여행 준비",
+      "title": "인도 *전자비자*\n도착비자 신청 정리",
+      "badge": "2026년 12월 기준",
+      "title_size": 84
     },
     {
       "type": "item",

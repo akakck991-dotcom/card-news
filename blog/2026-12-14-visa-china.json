@@ -5,7 +5,7 @@
   "cards": [
     {
       "type": "cover",
-      "overlay": "label",
+      "overlay": "title",
       "label": "비자 가이드 · 중국",
       "photo_query": "Great Wall of China",
       "photo_place": [
@@ -28,7 +28,11 @@
         "desc": "Great Wall of China"
       },
       "brand": "세계일주 호소인",
-      "brand_style": 5
+      "brand_style": 5,
+      "kicker": "중국 여행 준비",
+      "title": "중국 *무비자 30일*\n온라인 입국카드 정리",
+      "badge": "2026년 12월 기준",
+      "title_size": 84
     },
     {
       "type": "item",

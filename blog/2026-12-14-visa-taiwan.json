@@ -5,7 +5,7 @@
   "cards": [
     {
       "type": "cover",
-      "overlay": "label",
+      "overlay": "title",
       "label": "비자 가이드 · 대만",
       "photo_query": "Taipei 101 skyline",
       "photo_place": [
@@ -23,7 +23,11 @@
         "desc": "city skyline during night time"
       },
       "brand": "세계일주 호소인",
-      "brand_style": 5
+      "brand_style": 5,
+      "kicker": "대만 여행 준비",
+      "title": "대만 *TWAC*\n입국신고서 작성법",
+      "badge": "2026년 12월 기준",
+      "title_size": 84
     },
     {
       "type": "item",

@@ -5,7 +5,7 @@
   "cards": [
     {
       "type": "cover",
-      "overlay": "label",
+      "overlay": "title",
       "label": "비자 가이드 · 필리핀",
       "photo_query": "El Nido Palawan",
       "photo_place": [
@@ -23,7 +23,11 @@
         "desc": "blue boat near islands"
       },
       "brand": "세계일주 호소인",
-      "brand_style": 5
+      "brand_style": 5,
+      "kicker": "필리핀 여행 준비",
+      "title": "필리핀 *eTravel*\n작성법 총정리",
+      "badge": "2026년 12월 기준",
+      "title_size": 84
     },
     {
       "type": "item",

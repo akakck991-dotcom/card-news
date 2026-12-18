@@ -5,7 +5,7 @@
   "cards": [
     {
       "type": "cover",
-      "overlay": "label",
+      "overlay": "title",
       "label": "비자 가이드 · 몽골",
       "photo_query": "Mongolia steppe ger",
       "photo_place": [
@@ -25,7 +25,11 @@
         "desc": "a group of buildings sitting on top of a lush green field"
       },
       "brand": "세계일주 호소인",
-      "brand_style": 5
+      "brand_style": 5,
+      "kicker": "몽골 여행 준비",
+      "title": "몽골 *무비자 90일*\n숙소 등록 정리",
+      "badge": "2026년 12월 기준",
+      "title_size": 84
     },
     {
       "type": "item",

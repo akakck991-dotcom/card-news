@@ -5,7 +5,7 @@
   "cards": [
     {
       "type": "cover",
-      "overlay": "label",
+      "overlay": "title",
       "label": "비자 가이드 · 싱가포르",
       "photo_query": "Marina Bay Singapore skyline",
       "photo_place": [
@@ -22,7 +22,11 @@
         "desc": "Modern hotel with three towers and sky bridge"
       },
       "brand": "세계일주 호소인",
-      "brand_style": 5
+      "brand_style": 5,
+      "kicker": "싱가포르 여행 준비",
+      "title": "싱가포르 *SG Arrival Card*\n작성법 총정리",
+      "badge": "2026년 12월 기준",
+      "title_size": 84
     },
     {
       "type": "item",

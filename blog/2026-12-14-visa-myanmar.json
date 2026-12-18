@@ -5,7 +5,7 @@
   "cards": [
     {
       "type": "cover",
-      "overlay": "label",
+      "overlay": "title",
       "label": "비자 가이드 · 미얀마",
       "photo_query": "Shwedagon Pagoda Yangon",
       "photo_place": [
@@ -23,7 +23,11 @@
         "desc": "the sun is setting behind a building with a spire"
       },
       "brand": "세계일주 호소인",
-      "brand_style": 5
+      "brand_style": 5,
+      "kicker": "미얀마 여행 준비",
+      "title": "미얀마 *e-Visa*\n신청 방법 정리",
+      "badge": "2026년 12월 기준",
+      "title_size": 84
     },
     {
       "type": "item",
