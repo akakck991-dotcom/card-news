@@ -26,21 +26,32 @@
     {
       "type": "item",
       "overlay": "none",
-      "photo_query": "Coloane village Macau",
+      "photo_query": "Macau skyline",
       "photo_place": [
         "macau",
         "macao",
         "澳門",
         "澳门",
         "taipa",
-        "coloane"
+        "coloane",
+        "cotai"
       ],
       "credit": "Photo: Unsplash",
       "photo_reject": [
         "KYNcHUbPIm0",
         "GyYEr5LwRkQ",
-        "qR9JKwEt2dI"
-      ]
+        "qR9JKwEt2dI",
+        "5zbNblyHEOs"
+      ],
+      "photo": "2026-12-14-visa-macau_photos/02.jpg",
+      "photo_meta": {
+        "id": "OhI2Q3m63sk",
+        "location": "Macao",
+        "page": "https://unsplash.com/photos/modern-cityscape-with-a-tall-observation-tower-and-buildings-OhI2Q3m63sk",
+        "author": "MACAU PHOTOGRAPHY",
+        "author_url": "https://unsplash.com/@macau_photography",
+        "desc": "Modern cityscape with a tall observation tower and buildings"
+      }
     }
   ],
   "caption": "\n\nphoto by Unsplash"

@@ -39,7 +39,16 @@
       "credit": "Photo: Unsplash",
       "photo_reject": [
         "yCE8qg0iVVs"
-      ]
+      ],
+      "photo": "2026-12-14-visa-taiwan_photos/02.jpg",
+      "photo_meta": {
+        "id": "i3obChaHQ8U",
+        "location": "Taiwan, Hualien County, Xiulin Township, Taroko Gorge",
+        "page": "https://unsplash.com/photos/a-river-running-through-a-lush-green-valley-i3obChaHQ8U",
+        "author": "Jason Howell",
+        "author_url": "https://unsplash.com/@thejasonhowell",
+        "desc": "A river running through a lush green valley"
+      }
     }
   ],
   "caption": "\n\nphoto by Unsplash"
