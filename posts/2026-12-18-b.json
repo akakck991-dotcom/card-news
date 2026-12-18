@@ -1,0 +1,92 @@
+{
+  "style": "photo",
+  "layout": "trend",
+  "handle": "@world_traveler_._",
+  "comment": "지금 바로 팔로우하고 매일 여행정보를 받아보세요",
+  "comment_reply": "@world_traveler_._ #월드트래블러 #해외여행 #유럽여행 #미술관여행 #루브르박물관",
+  "caption": "소장품만으로도 여행을 떠날 이유가 되는 유럽의 미술관 3곳을 모았습니다. 유리 피라미드 입구와 모나리자로 잘 알려진 파리 루브르 박물관부터 렘브란트의 '야경'을 소장한 암스테르담 국립미술관, 보티첼리의 '비너스의 탄생'을 볼 수 있는 피렌체 우피치 미술관까지 도시를 대표하는 곳들인데요. 세 곳 모두 관람객이 많아 공식 홈페이지에서 입장권을 미리 예약해 두면 편합니다. 휴관일과 운영 시간도 미술관마다 다르니 방문 전에 꼭 확인해 보세요. 미술관 여행을 계획하고 있다면 저장해 두고 참고해 보세요. 🧳🖼️\n\nphoto by Unsplash",
+  "cards": [
+    {
+      "type": "cover",
+      "photo_id": "Ql9PCaOhyyE",
+      "title": "작품 하나 보러\n떠나도 좋은 유럽 미술관",
+      "photo": "2026-12-18-b_photos/01.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "Ql9PCaOhyyE",
+        "location": "Louvre, Paris, France",
+        "page": "https://unsplash.com/photos/glass-building-during-nighttime-Ql9PCaOhyyE",
+        "author": "Michael Fousert",
+        "author_url": "https://unsplash.com/@michaelfousert",
+        "desc": "glass building during nighttime"
+      }
+    },
+    {
+      "type": "item",
+      "photo_id": "dtT3OGudoeU",
+      "location": "프랑스",
+      "name": "루브르 박물관",
+      "headline": "유리 피라미드를 지나\n모나리자를 만나는 곳",
+      "photo": "2026-12-18-b_photos/02.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "dtT3OGudoeU",
+        "location": "Louvre Museum, Paris, France",
+        "page": "https://unsplash.com/photos/a-large-building-with-a-glass-pyramid-in-front-of-it-dtT3OGudoeU",
+        "author": "Gilley Aguilar",
+        "author_url": "https://unsplash.com/@gilleyaguilar",
+        "desc": "A large building with a glass pyramid in front of it"
+      }
+    },
+    {
+      "type": "item",
+      "photo_id": "rHThR65Lqwk",
+      "location": "네덜란드",
+      "name": "암스테르담 국립미술관",
+      "headline": "렘브란트의 '야경'을\n볼 수 있는 곳",
+      "photo": "2026-12-18-b_photos/03.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "rHThR65Lqwk",
+        "location": "Amsterdam, Netherlands",
+        "page": "https://unsplash.com/photos/a-large-building-with-a-fountain-in-front-of-it-with-rijksmuseum-in-the-background-rHThR65Lqwk",
+        "author": "Freysteinn G. Jonsson",
+        "author_url": "https://unsplash.com/@freys",
+        "desc": "a large building with a fountain in front of it with Rijksmuseum in the background"
+      }
+    },
+    {
+      "type": "item",
+      "photo_id": "6k3Qwl0UPEw",
+      "location": "이탈리아",
+      "name": "우피치 미술관",
+      "headline": "보티첼리의 '비너스'가\n기다리는 곳",
+      "photo": "2026-12-18-b_photos/04.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "6k3Qwl0UPEw",
+        "location": "Florence, Florence, Italy",
+        "page": "https://unsplash.com/photos/a-room-filled-with-statues-and-paintings-on-the-walls-6k3Qwl0UPEw",
+        "author": "Harold Wainwright",
+        "author_url": "https://unsplash.com/@haroldwainwright",
+        "desc": "a room filled with statues and paintings on the walls"
+      }
+    },
+    {
+      "type": "outro",
+      "photo_id": "HCs-fS52EAM",
+      "title": "미술관 여행 갈 때\n저장해두고 꺼내보기",
+      "text": "가고 싶은 곳을 댓글로 알려주세요",
+      "photo": "2026-12-18-b_photos/05.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "HCs-fS52EAM",
+        "location": "Amsterdam, Netherlands",
+        "page": "https://unsplash.com/photos/a-large-building-with-a-pond-in-front-of-it-with-rijksmuseum-in-the-background-HCs-fS52EAM",
+        "author": "Florian Dormann",
+        "author_url": "https://unsplash.com/@floriandormann",
+        "desc": "a large building with a pond in front of it with Rijksmuseum in the background"
+      }
+    }
+  ]
+}
