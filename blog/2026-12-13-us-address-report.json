@@ -7,7 +7,7 @@
   "cards": [
     {
       "type": "cover",
-      "overlay": "label",
+      "overlay": "title",
       "label": "입국 정보 · 미국",
       "photo_query": "New York City skyline",
       "photo_place": [
@@ -23,7 +23,14 @@
         "author": "Luca Kursawe",
         "author_url": "https://unsplash.com/@lucasfolder",
         "desc": "A view of the brooklyn bridge from a park"
-      }
+      },
+      "title_pos": "top",
+      "kicker": "미국 여행 뉴스",
+      "title": "미국 무비자 *30일 이상*\n체류 시 주소 신고",
+      "badge": "2026년 12월 기준",
+      "title_size": 84,
+      "brand": "세계일주 호소인",
+      "brand_style": 5
     },
     {
       "type": "item",
