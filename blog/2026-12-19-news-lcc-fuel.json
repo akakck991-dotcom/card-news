@@ -1,0 +1,27 @@
+{
+  "style": "photo",
+  "size": "square",
+  "handle": "",
+  "cards": [
+    {
+      "type": "cover",
+      "overlay": "title",
+      "title_pos": "top",
+      "photo": "2026-12-19-news-lcc-fuel_photos/01.jpg",
+      "kicker": "항공 뉴스",
+      "title": "LCC 1월 *유류할증료* 인하\n이스타·트리니티 정리",
+      "badge": "2027년 1월 발권분",
+      "title_size": 80,
+      "brand": "세계일주 호소인",
+      "brand_style": 5,
+      "credit": "Photo: Unsplash",
+      "photo_meta": {"id": "Eg0DB56J-AU", "author": "Maksim Shutov"}
+    },
+    {
+      "type": "item",
+      "overlay": "none",
+      "photo": "2026-12-19-news-lcc-fuel_photos/02.jpg",
+      "photo_meta": {"id": "rvXVeOvHoPI", "author": "Maria Lupan"}
+    }
+  ]
+}
