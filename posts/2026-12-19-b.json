@@ -1,0 +1,109 @@
+{
+  "style": "photo",
+  "layout": "trend",
+  "handle": "@world_traveler_._",
+  "comment": "지금 바로 팔로우하고 매일 여행정보를 받아보세요",
+  "comment_reply": "@world_traveler_._ #월드트래블러 #해외여행 #유럽여행 #유네스코세계유산 #구시가지",
+  "caption": "오래된 거리와 건물이 그대로 남아 유네스코 세계유산으로 지정된 구시가지 4곳을 모았습니다. 성벽으로 둘러싸인 크로아티아 두브로브니크부터 산과 만 사이에 자리한 몬테네그로 코토르, 타호강이 감싸 흐르는 스페인 톨레도, 운하를 따라 옛 건물이 이어지는 벨기에 브뤼헤까지 걷기만 해도 볼거리가 많은 곳들인데요. 구시가지는 대부분 돌길과 계단이 많아 편한 신발을 신는 것이 좋습니다. 성수기에는 관광객이 몰리니 이른 아침이나 저녁 시간대에 둘러보는 것도 방법입니다. 다음 유럽 여행 코스를 고민하고 있다면 저장해 두고 참고해 보세요. 🧳🏰\n\nphoto by Unsplash",
+  "cards": [
+    {
+      "type": "cover",
+      "photo_id": "VYZW2EadaLs",
+      "title": "걷기만 해도 좋은\n유네스코 구시가지 4곳",
+      "photo": "2026-12-19-b_photos/01.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "VYZW2EadaLs",
+        "location": "Dubrovnik, Croatia",
+        "page": "https://unsplash.com/photos/an-aerial-view-of-a-city-with-boats-in-the-water-VYZW2EadaLs",
+        "author": "Nikola Kojević",
+        "author_url": "https://unsplash.com/@nikolaskojevic",
+        "desc": "An aerial view of a city with boats in the water"
+      }
+    },
+    {
+      "type": "item",
+      "photo_id": "O5UD5aZG9mI",
+      "location": "크로아티아",
+      "name": "두브로브니크",
+      "headline": "성벽으로 둘러싸인\n아드리아해의 구시가지",
+      "photo": "2026-12-19-b_photos/02.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "O5UD5aZG9mI",
+        "location": "Dubrovnik, Croatia",
+        "page": "https://unsplash.com/photos/people-walking-on-street-near-brown-concrete-building-during-daytime-O5UD5aZG9mI",
+        "author": "Hannah Suddaby",
+        "author_url": "https://unsplash.com/@hannahsuddaby",
+        "desc": "people walking on street near brown concrete building during daytime"
+      }
+    },
+    {
+      "type": "item",
+      "photo_id": "D7tSpJ07txo",
+      "location": "몬테네그로",
+      "name": "코토르",
+      "headline": "산과 만 사이에\n자리한 돌담 마을",
+      "photo": "2026-12-19-b_photos/03.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "D7tSpJ07txo",
+        "location": "Kotor, Montenegro",
+        "page": "https://unsplash.com/photos/a-stone-building-with-a-clock-on-the-front-of-it-D7tSpJ07txo",
+        "author": "Xhiliana",
+        "author_url": "https://unsplash.com/@xhiliana7",
+        "desc": "a stone building with a clock on the front of it"
+      }
+    },
+    {
+      "type": "item",
+      "photo_id": "Oo2Kbe-iJR4",
+      "location": "스페인",
+      "name": "톨레도",
+      "headline": "타호강이 감싸 흐르는\n언덕 위 옛 도시",
+      "photo": "2026-12-19-b_photos/04.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "Oo2Kbe-iJR4",
+        "location": "Toledo, Spain",
+        "page": "https://unsplash.com/photos/a-river-running-through-a-city-next-to-a-bridge-Oo2Kbe-iJR4",
+        "author": "Yuliya Matuzava",
+        "author_url": "https://unsplash.com/@juliamatuzova",
+        "desc": "A river running through a city next to a bridge"
+      }
+    },
+    {
+      "type": "item",
+      "photo_id": "sVmfIKrU7h0",
+      "location": "벨기에",
+      "name": "브뤼헤",
+      "headline": "운하를 따라\n옛 건물이 이어지는 곳",
+      "photo": "2026-12-19-b_photos/05.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "sVmfIKrU7h0",
+        "location": "Bruges, Belgium",
+        "page": "https://unsplash.com/photos/a-city-street-with-buildings-and-people-sVmfIKrU7h0",
+        "author": "Johan Mouchet",
+        "author_url": "https://unsplash.com/@johanmouchet",
+        "desc": "a city street with buildings and people"
+      }
+    },
+    {
+      "type": "outro",
+      "photo_id": "staAFoBm0i8",
+      "title": "유럽 구시가지 여행\n저장해두고 꺼내보기",
+      "text": "가고 싶은 곳을 댓글로 알려주세요",
+      "photo": "2026-12-19-b_photos/06.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "staAFoBm0i8",
+        "location": "Toledo, Spain",
+        "page": "https://unsplash.com/photos/historic-stone-bridge-and-tower-leading-to-castle-staAFoBm0i8",
+        "author": "Yen Vu - 烟雨",
+        "author_url": "https://unsplash.com/@yenvu2410",
+        "desc": "Historic stone bridge and tower leading to castle"
+      }
+    }
+  ]
+}
