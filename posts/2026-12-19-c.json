@@ -1,0 +1,92 @@
+{
+  "style": "photo",
+  "layout": "trend",
+  "handle": "@world_traveler_._",
+  "comment": "지금 바로 팔로우하고 매일 여행정보를 받아보세요",
+  "comment_reply": "@world_traveler_._ #월드트래블러 #해외여행 #겨울여행 #야생동물 #옐로스톤",
+  "caption": "추운 계절이라 더 특별한 장면을 만날 수 있는 겨울 야생동물 관찰 여행지 3곳을 모았습니다. 눈 덮인 들판에서 두루미를 볼 수 있는 일본 홋카이도 동부부터 청어를 따라 피오르로 찾아오는 범고래를 만나는 노르웨이 북부, 눈 위를 걷는 들소를 볼 수 있는 미국 옐로스톤 국립공원까지 저마다 다른 겨울 풍경이 펼쳐지는데요. 야생동물은 충분히 거리를 두고 지켜보고, 먹이를 주거나 가까이 다가가지 않는 것이 기본입니다. 옐로스톤은 겨울에 일반 차량이 다닐 수 있는 도로가 제한되니 국립공원 공식 안내를 먼저 확인해 보세요. 올겨울 색다른 여행을 찾고 있다면 저장해 두고 참고해 보세요. 🧳🐾\n\nphoto by Unsplash",
+  "cards": [
+    {
+      "type": "cover",
+      "photo_id": "1Uwf8SkMLdg",
+      "title": "추운 계절이라 더 특별한\n겨울 야생동물 여행지",
+      "photo": "2026-12-19-c_photos/01.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "1Uwf8SkMLdg",
+        "location": "Yellowstone National Park, WY, USA",
+        "page": "https://unsplash.com/photos/snow-covered-trees-beside-river-during-daytime-1Uwf8SkMLdg",
+        "author": "Trevor Hayes",
+        "author_url": "https://unsplash.com/@trevor_mh",
+        "desc": "snow covered trees beside river during daytime"
+      }
+    },
+    {
+      "type": "item",
+      "photo_id": "tsGaRirzN6o",
+      "location": "일본",
+      "name": "홋카이도 동부",
+      "headline": "눈 덮인 들판에서\n두루미를 만나는 곳",
+      "photo": "2026-12-19-c_photos/02.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "tsGaRirzN6o",
+        "location": "Hokkaido, Japan",
+        "page": "https://unsplash.com/photos/a-large-bird-with-a-red-head-standing-in-the-snow-tsGaRirzN6o",
+        "author": "TERRA",
+        "author_url": "https://unsplash.com/@terra_gallery",
+        "desc": "a large bird with a red head standing in the snow"
+      }
+    },
+    {
+      "type": "item",
+      "photo_id": "tvgJjCtwldE",
+      "location": "노르웨이",
+      "name": "하르스타",
+      "headline": "피오르로 찾아오는\n범고래를 보는 곳",
+      "photo": "2026-12-19-c_photos/03.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "tvgJjCtwldE",
+        "location": "Norway",
+        "page": "https://unsplash.com/photos/orca-surfacing-near-alba-boat-tvgJjCtwldE",
+        "author": "Adrian Cole",
+        "author_url": "https://unsplash.com/@through_my_travel_lens",
+        "desc": "An orca surfacing near the Alba boat in the waters off Harstad, Norway"
+      }
+    },
+    {
+      "type": "item",
+      "photo_id": "IjOmjcxPOeY",
+      "location": "미국",
+      "name": "옐로스톤 국립공원",
+      "headline": "눈 위를 걷는\n들소를 볼 수 있는 곳",
+      "photo": "2026-12-19-c_photos/04.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "IjOmjcxPOeY",
+        "location": "Yellowstone National Park, United States",
+        "page": "https://unsplash.com/photos/a-couple-of-bison-standing-next-to-each-other-in-the-snow-IjOmjcxPOeY",
+        "author": "Donna Elliot",
+        "author_url": "https://unsplash.com/@peakdancer",
+        "desc": "a couple of bison standing next to each other in the snow"
+      }
+    },
+    {
+      "type": "outro",
+      "photo_id": "E1o4cSc4TMw",
+      "title": "겨울 야생동물 여행\n저장해두고 꺼내보기",
+      "text": "가고 싶은 곳을 댓글로 알려주세요",
+      "photo": "2026-12-19-c_photos/05.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "E1o4cSc4TMw",
+        "location": "Hokkaido, Japan",
+        "page": "https://unsplash.com/photos/a-bald-eagle-sitting-on-top-of-a-pile-of-snow-E1o4cSc4TMw",
+        "author": "pen_ash",
+        "author_url": "https://unsplash.com/@pen_ash",
+        "desc": "A bald eagle sitting on top of a pile of snow"
+      }
+    }
+  ]
+}
