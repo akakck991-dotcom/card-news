@@ -1,0 +1,22 @@
+{
+  "style": "photo",
+  "size": "square",
+  "handle": "",
+  "source": "중국 외교부 · 주한 중국대사관 공지 (2026. 12. 1.)",
+  "cards": [
+    {
+      "type": "cover",
+      "overlay": "title",
+      "title_pos": "top",
+      "photo": "2026-12-12-china-visa-free_photos/01.jpg",
+      "kicker": "중국 여행 뉴스",
+      "title": "중국 무비자 입국\n*2028년 말까지* 연장",
+      "badge": "한국인 최장 30일 체류",
+      "title_size": 84,
+      "brand": "세계일주 호소인",
+      "brand_style": 5,
+      "credit": "Photo: Unsplash",
+      "photo_meta": {"id": "oV9hp8wXkPE", "author": "Freeman Zhou", "page": "https://unsplash.com/photos/lujiazui-skyline-at-the-bund-shanghai-oV9hp8wXkPE"}
+    }
+  ]
+}
