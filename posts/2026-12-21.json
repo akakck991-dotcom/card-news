@@ -1,0 +1,92 @@
+{
+  "style": "photo",
+  "layout": "trend",
+  "handle": "@world_traveler_._",
+  "comment": "지금 바로 팔로우하고 매일 여행정보를 받아보세요",
+  "comment_reply": "@world_traveler_._ #월드트래블러 #해외여행 #유럽여행 #성당투어 #사그라다파밀리아",
+  "caption": "건축물 하나만 보러 그 도시를 찾을 만큼 인상적인 유럽의 성당 3곳을 모았습니다. 1882년 공사를 시작해 지금도 완성을 향해 짓고 있는 바르셀로나 사그라다 파밀리아부터 지붕 테라스에 올라 수많은 첨탑 사이를 걸어 볼 수 있는 밀라노 대성당, 두 개의 높은 첨탑이 도시를 내려다보는 쾰른 대성당까지 저마다 다른 분위기를 가진 곳들인데요. 성당은 예배가 열리는 종교 시설이라 어깨와 무릎을 가리는 복장을 요구하는 곳도 있습니다. 입장권과 운영 시간은 각 성당 공식 홈페이지에서 미리 확인해 보세요. 유럽 여행 일정을 짜고 있다면 저장해 두고 참고해 보세요. 🧳⛪\n\nphoto by Unsplash",
+  "cards": [
+    {
+      "type": "cover",
+      "photo_id": "WuxbrjICVFQ",
+      "title": "이것만 보러 가도 좋은\n유럽의 성당 3곳",
+      "photo": "2026-12-21_photos/01.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "WuxbrjICVFQ",
+        "location": "Sagrada Família, Barcelona, Spain",
+        "page": "https://unsplash.com/photos/the-interior-of-a-cathedral-with-stained-glass-windows-WuxbrjICVFQ",
+        "author": "Alex",
+        "author_url": "https://unsplash.com/@junypr",
+        "desc": "The interior of a cathedral with stained glass windows"
+      }
+    },
+    {
+      "type": "item",
+      "photo_id": "7fi3v8FTsNE",
+      "location": "스페인",
+      "name": "사그라다 파밀리아",
+      "headline": "1882년부터 지금까지\n짓고 있는 성당",
+      "photo": "2026-12-21_photos/02.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "7fi3v8FTsNE",
+        "location": "Barcelona, Spain",
+        "page": "https://unsplash.com/photos/the-sagrada-familia-basilica-against-a-clear-blue-sky-7fi3v8FTsNE",
+        "author": "Sofiia Vytrishko",
+        "author_url": "https://unsplash.com/@sofiafwm",
+        "desc": "The sagrada familia basilica against a clear blue sky"
+      }
+    },
+    {
+      "type": "item",
+      "photo_id": "aP9sFliZ49s",
+      "location": "이탈리아",
+      "name": "밀라노 대성당",
+      "headline": "지붕 위 첨탑 사이를\n걸어 볼 수 있는 곳",
+      "photo": "2026-12-21_photos/03.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "aP9sFliZ49s",
+        "location": "Duomo Cathedral Square, Милан, Италия",
+        "page": "https://unsplash.com/photos/people-walking-on-street-near-buildings-during-daytime-aP9sFliZ49s",
+        "author": "Mikita Yo",
+        "author_url": "https://unsplash.com/@mikitayo",
+        "desc": "people walking on street near buildings during daytime"
+      }
+    },
+    {
+      "type": "item",
+      "photo_id": "MW2ze-MTMKE",
+      "location": "독일",
+      "name": "쾰른 대성당",
+      "headline": "두 개의 첨탑이\n도시를 내려다보는 곳",
+      "photo": "2026-12-21_photos/04.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "MW2ze-MTMKE",
+        "location": "Cologne, Germany",
+        "page": "https://unsplash.com/photos/a-very-tall-cathedral-towering-over-a-city-on-a-foggy-day-MW2ze-MTMKE",
+        "author": "Tobias Rademacher",
+        "author_url": "https://unsplash.com/@tobbes_rd",
+        "desc": "a very tall cathedral towering over a city on a foggy day"
+      }
+    },
+    {
+      "type": "outro",
+      "photo_id": "x9Qixy7lbzo",
+      "title": "유럽 성당 여행\n저장해두고 꺼내보기",
+      "text": "가고 싶은 곳을 댓글로 알려주세요",
+      "photo": "2026-12-21_photos/05.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "x9Qixy7lbzo",
+        "location": "Milano, Milão, Itália",
+        "page": "https://unsplash.com/photos/milan-cathedral-italy-x9Qixy7lbzo",
+        "author": "Fernando Meloni",
+        "author_url": "https://unsplash.com/@f_meloni",
+        "desc": "Milan Cathedral, Italy"
+      }
+    }
+  ]
+}
