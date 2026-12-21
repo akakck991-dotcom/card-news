@@ -1,0 +1,109 @@
+{
+  "style": "photo",
+  "layout": "trend",
+  "handle": "@world_traveler_._",
+  "comment": "지금 바로 팔로우하고 매일 여행정보를 받아보세요",
+  "comment_reply": "@world_traveler_._ #월드트래블러 #해외여행 #유럽여행 #정원여행 #구엘공원",
+  "caption": "걷기만 해도 한나절이 훌쩍 지나가는 유럽의 정원과 공원 4곳을 모았습니다. 궁전 앞으로 반듯한 정원이 끝없이 펼쳐지는 프랑스 베르사유부터 물길을 따라 꽃과 나무가 이어지는 스페인 그라나다의 헤네랄리페, 가우디의 모자이크 건축을 볼 수 있는 바르셀로나 구엘 공원, 커다란 유리 온실로 유명한 런던 큐 가든까지 저마다 다른 풍경을 가진 곳들인데요. 알함브라와 구엘 공원은 하루 입장 인원이 정해져 있어 공식 사이트에서 미리 예매해 두는 것이 좋습니다. 정원은 넓어서 편한 신발과 물을 챙기면 더 여유롭게 둘러볼 수 있어요. 산책하기 좋은 여행지를 찾고 있다면 저장해 두고 참고해 보세요. 🧳🌿\n\nphoto by Unsplash",
+  "cards": [
+    {
+      "type": "cover",
+      "photo_id": "RmEz8lYpiDw",
+      "title": "걷기만 해도 좋은\n유럽의 정원과 공원",
+      "photo": "2026-12-22_photos/01.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "RmEz8lYpiDw",
+        "location": "Alhambra de Granada",
+        "page": "https://unsplash.com/photos/palm-tree-near-body-of-water-RmEz8lYpiDw",
+        "author": "Girl with red hat",
+        "author_url": "https://unsplash.com/@girlwithredhat",
+        "desc": "palm tree near body of water"
+      }
+    },
+    {
+      "type": "item",
+      "photo_id": "yvwE683sx8Y",
+      "location": "프랑스",
+      "name": "베르사유 정원",
+      "headline": "궁전 앞으로 펼쳐진\n반듯한 정원",
+      "photo": "2026-12-22_photos/02.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "yvwE683sx8Y",
+        "location": "Versailles, France",
+        "page": "https://unsplash.com/photos/a-large-garden-with-a-lake-in-the-middle-of-it-yvwE683sx8Y",
+        "author": "Caroline Wong",
+        "author_url": "https://unsplash.com/@cincaical",
+        "desc": "a large garden with a lake in the middle of it"
+      }
+    },
+    {
+      "type": "item",
+      "photo_id": "OKtfViP5FEE",
+      "location": "스페인",
+      "name": "헤네랄리페",
+      "headline": "물길을 따라\n꽃과 나무가 이어지는 곳",
+      "photo": "2026-12-22_photos/03.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "OKtfViP5FEE",
+        "location": "El Generalife, Granada, España",
+        "page": "https://unsplash.com/photos/green-plants-near-brown-concrete-building-during-daytime-OKtfViP5FEE",
+        "author": "Fran Fernández",
+        "author_url": "https://unsplash.com/@francintosh",
+        "desc": "green plants near brown concrete building during daytime"
+      }
+    },
+    {
+      "type": "item",
+      "photo_id": "1WmRIMApD9I",
+      "location": "스페인",
+      "name": "구엘 공원",
+      "headline": "가우디의 모자이크를\n만나는 언덕 위 공원",
+      "photo": "2026-12-22_photos/04.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "1WmRIMApD9I",
+        "location": "Park Güell, Barcelona, Spanje",
+        "page": "https://unsplash.com/photos/a-group-of-people-walking-around-a-park-1WmRIMApD9I",
+        "author": "Martijn Vonk",
+        "author_url": "https://unsplash.com/@vonkm737",
+        "desc": "a group of people walking around a park"
+      }
+    },
+    {
+      "type": "item",
+      "photo_id": "LrDfGBy1HlM",
+      "location": "영국",
+      "name": "큐 가든",
+      "headline": "유리 온실 속\n열대 식물을 보는 곳",
+      "photo": "2026-12-22_photos/05.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "LrDfGBy1HlM",
+        "location": "Kew Gardens, Richmond, UK",
+        "page": "https://unsplash.com/photos/the-inside-of-a-greenhouse-with-lots-of-plants-LrDfGBy1HlM",
+        "author": "Chris Johnson",
+        "author_url": "https://unsplash.com/@cj580",
+        "desc": "the inside of a greenhouse with lots of plants"
+      }
+    },
+    {
+      "type": "outro",
+      "photo_id": "o7PKLOOMVC4",
+      "title": "유럽 정원 여행\n저장해두고 꺼내보기",
+      "text": "가고 싶은 곳을 댓글로 알려주세요",
+      "photo": "2026-12-22_photos/06.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "o7PKLOOMVC4",
+        "location": "Barcelona, Spain",
+        "page": "https://unsplash.com/photos/a-city-with-a-fountain-and-boats-o7PKLOOMVC4",
+        "author": "Siret Jakšić",
+        "author_url": "https://unsplash.com/@siret",
+        "desc": "a city with a fountain and boats"
+      }
+    }
+  ]
+}
