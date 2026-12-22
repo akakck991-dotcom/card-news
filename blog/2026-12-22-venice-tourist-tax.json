@@ -1,0 +1,48 @@
+{
+  "style": "photo",
+  "size": "square",
+  "handle": "",
+  "cards": [
+    {
+      "type": "cover",
+      "overlay": "label",
+      "label": "여행 뉴스 · 이탈리아",
+      "photo_query": "Venice Grand Canal Santa Maria della Salute",
+      "photo_place": [
+        "venice",
+        "venezia"
+      ],
+      "photo": "2026-12-22-venice-tourist-tax_photos/01.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "hn7uBmjiCFw",
+        "location": "Venice, Italien",
+        "page": "https://unsplash.com/photos/white-concrete-building-near-body-of-water-during-daytime-hn7uBmjiCFw",
+        "author": "Juan Martin Lopez",
+        "author_url": "https://unsplash.com/@jmlopezrestrepo",
+        "desc": "white concrete building near body of water during daytime"
+      }
+    },
+    {
+      "type": "item",
+      "overlay": "none",
+      "photo_query": "Burano colorful houses canal",
+      "photo_place": [
+        "burano",
+        "venice",
+        "venezia"
+      ],
+      "photo": "2026-12-22-venice-tourist-tax_photos/02.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "Exje8AiUc04",
+        "location": "Burano, Venise, Italie",
+        "page": "https://unsplash.com/photos/a-red-building-with-green-shutters-and-a-balcony-Exje8AiUc04",
+        "author": "Tom D",
+        "author_url": "https://unsplash.com/@cl20251",
+        "desc": "a red building with green shutters and a balcony"
+      }
+    }
+  ],
+  "caption": "\n\nphoto by Unsplash"
+}

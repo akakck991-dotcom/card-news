@@ -1,0 +1,48 @@
+{
+  "style": "photo",
+  "size": "square",
+  "handle": "",
+  "cards": [
+    {
+      "type": "cover",
+      "overlay": "label",
+      "label": "여행 뉴스 · 스페인",
+      "photo_query": "Barcelona city aerial Eixample",
+      "photo_place": [
+        "barcelona",
+        "barcelone"
+      ],
+      "photo": "2026-12-22-barcelona-airport-strike_photos/01.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "Vz0ZNqVI90k",
+        "location": "Eixample, Barcelona, Spain",
+        "page": "https://unsplash.com/photos/aerial-photography-of-city-during-daytime-Vz0ZNqVI90k",
+        "author": "Jorge Salvador",
+        "author_url": "https://unsplash.com/@jsshotz",
+        "desc": "aerial photography of city during daytime"
+      }
+    },
+    {
+      "type": "item",
+      "overlay": "none",
+      "photo_query": "Park Guell Barcelona view",
+      "photo_place": [
+        "barcelona",
+        "güell",
+        "guell"
+      ],
+      "photo": "2026-12-22-barcelona-airport-strike_photos/02.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "JmBzeMP_gV4",
+        "location": "Hotel Catalonia Park Güell, Passeig de la Mare de Déu del Coll, Barcelone, Espagne",
+        "page": "https://unsplash.com/photos/white-and-blue-metal-chairs-on-top-of-building-JmBzeMP_gV4",
+        "author": "Dorian D1",
+        "author_url": "https://unsplash.com/@doriandussartd",
+        "desc": "white and blue metal chairs on top of building"
+      }
+    }
+  ],
+  "caption": "\n\nphoto by Unsplash"
+}
