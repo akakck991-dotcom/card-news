@@ -1,0 +1,109 @@
+{
+  "style": "photo",
+  "layout": "trend",
+  "handle": "@world_traveler_._",
+  "comment": "지금 바로 팔로우하고 매일 여행정보를 받아보세요",
+  "comment_reply": "@world_traveler_._ #월드트래블러 #해외여행 #야경명소 #전망대 #시부야스카이",
+  "caption": "도시를 한눈에 내려다보며 하루를 마무리하기 좋은 전망 명소 4곳을 모았습니다. 옥상 야외 전망 공간에서 스크램블 교차로를 내려다보는 도쿄 시부야 스카이부터 1962년 세계박람회 때 세워진 시애틀 스페이스 니들, 몽마르트르 언덕 위 사크레쾨르 대성당 앞 계단, 산책로를 따라 홍콩 야경이 펼쳐지는 빅토리아 피크까지 저마다 다른 높이에서 도시를 바라볼 수 있는 곳들인데요. 해 질 무렵 시간대는 입장객이 몰리는 곳이 많아 전망대는 미리 예약해 두는 것이 좋습니다. 날씨가 흐리면 시야가 크게 줄어드니 일정 중 맑은 날을 골라 방문해 보세요. 야경 여행을 계획하고 있다면 저장해 두고 참고해 보세요. 🧳🌃\n\nphoto by Unsplash",
+  "cards": [
+    {
+      "type": "cover",
+      "photo_id": "UpHUfTA5-e4",
+      "title": "도시를 한눈에 담는\n전망 명소 4곳",
+      "photo": "2026-12-22-c_photos/01.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "UpHUfTA5-e4",
+        "location": "Lugard Road, Hong Kong",
+        "page": "https://unsplash.com/photos/aerial-shot-of-city-skyline-at-night-UpHUfTA5-e4",
+        "author": "Austin Poon",
+        "author_url": "https://unsplash.com/@austinpoon",
+        "desc": "aerial shot of city skyline at night"
+      }
+    },
+    {
+      "type": "item",
+      "photo_id": "omJ9y1iUQKs",
+      "location": "일본",
+      "name": "시부야 스카이",
+      "headline": "옥상에서 도쿄 시내를\n내려다보는 곳",
+      "photo": "2026-12-22-c_photos/02.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "omJ9y1iUQKs",
+        "location": "Shibuya Sky, 2 Chome-24-12 Shibuya, Shibuya City, Tokyo, Japan",
+        "page": "https://unsplash.com/photos/a-view-of-a-city-at-night-from-a-rooftop-omJ9y1iUQKs",
+        "author": "Haotian Zheng",
+        "author_url": "https://unsplash.com/@justzht",
+        "desc": "a view of a city at night from a rooftop"
+      }
+    },
+    {
+      "type": "item",
+      "photo_id": "bAnfG1kOJ20",
+      "location": "미국",
+      "name": "스페이스 니들",
+      "headline": "시애틀 도심 위로\n솟은 전망 타워",
+      "photo": "2026-12-22-c_photos/03.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "bAnfG1kOJ20",
+        "location": "Space Needle (Broad St/5th Ave), Seattle, WA, USA",
+        "page": "https://unsplash.com/photos/city-skyline-under-gray-sky-during-daytime-bAnfG1kOJ20",
+        "author": "Jules Marvin Eguilos",
+        "author_url": "https://unsplash.com/@jmeguilos",
+        "desc": "city skyline under gray sky during daytime"
+      }
+    },
+    {
+      "type": "item",
+      "photo_id": "4YOyOM1_l7M",
+      "location": "프랑스",
+      "name": "사크레쾨르 대성당",
+      "headline": "언덕 위 계단에서\n파리를 바라보는 곳",
+      "photo": "2026-12-22-c_photos/04.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "4YOyOM1_l7M",
+        "location": "Sacré-Cœur Basilica, rue du Chevalier-de-La-Barre, Paris, France",
+        "page": "https://unsplash.com/photos/sacre-coeur-paris-with-a-large-building-4YOyOM1_l7M",
+        "author": "Ezgi Deliklitas",
+        "author_url": "https://unsplash.com/@ezgideliklitas",
+        "desc": "Sacré-Cœur, Paris with a large building"
+      }
+    },
+    {
+      "type": "item",
+      "photo_id": "0HwR_1E2Rk8",
+      "location": "홍콩",
+      "name": "빅토리아 피크",
+      "headline": "산책로를 따라\n홍콩이 펼쳐지는 곳",
+      "photo": "2026-12-22-c_photos/05.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "0HwR_1E2Rk8",
+        "location": "Victoria Peak, The Peak, Hong Kong",
+        "page": "https://unsplash.com/photos/a-view-of-a-large-city-from-a-hill-0HwR_1E2Rk8",
+        "author": "Shubham Singla",
+        "author_url": "https://unsplash.com/@shubhamsingla365",
+        "desc": "a view of a large city from a hill"
+      }
+    },
+    {
+      "type": "outro",
+      "photo_id": "QmfHZm-vi48",
+      "title": "야경 명소 여행\n저장해두고 꺼내보기",
+      "text": "가고 싶은 곳을 댓글로 알려주세요",
+      "photo": "2026-12-22-c_photos/06.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "QmfHZm-vi48",
+        "location": "Shibuya Sky, 2 Chome-24-12 Shibuya, Shibuya City, Tokyo, Japan",
+        "page": "https://unsplash.com/photos/a-person-standing-on-top-of-a-tall-building-QmfHZm-vi48",
+        "author": "Haotian Zheng",
+        "author_url": "https://unsplash.com/@justzht",
+        "desc": "a person standing on top of a tall building"
+      }
+    }
+  ]
+}
