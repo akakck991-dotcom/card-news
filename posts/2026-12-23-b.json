@@ -1,0 +1,109 @@
+{
+  "style": "photo",
+  "layout": "trend",
+  "handle": "@world_traveler_._",
+  "comment": "지금 바로 팔로우하고 매일 여행정보를 받아보세요",
+  "comment_reply": "@world_traveler_._ #월드트래블러 #해외여행 #아시아여행 #사원여행 #앙코르와트",
+  "caption": "오랜 시간 신앙의 중심이었던 공간을 직접 걸어 볼 수 있는 아시아의 사원과 신사 4곳을 모았습니다. 12세기에 세워진 거대한 석조 사원 캄보디아 앙코르와트부터 짜오프라야 강변에 솟은 방콕 왓 아룬, 주황빛 도리이가 산길을 따라 이어지는 교토 후시미 이나리 신사, 9세기 불교 유적인 인도네시아 보로부두르까지 저마다 다른 문화를 느낄 수 있는 곳들인데요. 사원은 종교 시설이라 어깨와 무릎을 가리는 복장을 요구하는 곳이 많으니 얇은 겉옷을 챙겨 가면 편합니다. 낮에는 덥고 붐비는 곳이 많아 이른 아침에 둘러보는 것도 방법입니다. 아시아 여행 코스를 고민하고 있다면 저장해 두고 참고해 보세요. 🧳🛕\n\nphoto by Unsplash",
+  "cards": [
+    {
+      "type": "cover",
+      "photo_id": "BVB6A30FI4c",
+      "title": "천천히 걸어 보고 싶은\n아시아의 사원 4곳",
+      "photo": "2026-12-23-b_photos/01.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "BVB6A30FI4c",
+        "location": "曼谷, 泰国",
+        "page": "https://unsplash.com/photos/golden-temple-illuminated-against-a-colorful-sunset-sky-BVB6A30FI4c",
+        "author": "Haley Hong",
+        "author_url": "https://unsplash.com/@hong_amateurish",
+        "desc": "Golden temple illuminated against a colorful sunset sky"
+      }
+    },
+    {
+      "type": "item",
+      "photo_id": "LOWRO4_BvJY",
+      "location": "캄보디아",
+      "name": "앙코르와트",
+      "headline": "12세기에 세워진\n거대한 석조 사원",
+      "photo": "2026-12-23-b_photos/02.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "LOWRO4_BvJY",
+        "location": "Angkor Wat, Krong Siem Reap, Cambodia",
+        "page": "https://unsplash.com/photos/a-majestic-temple-stands-tall-framed-by-trees-LOWRO4_BvJY",
+        "author": "Lisa van Vliet",
+        "author_url": "https://unsplash.com/@lisaaxv",
+        "desc": "A majestic temple stands tall, framed by trees"
+      }
+    },
+    {
+      "type": "item",
+      "photo_id": "MOHn9rkB2Mo",
+      "location": "태국",
+      "name": "왓 아룬",
+      "headline": "짜오프라야 강변에\n솟은 새벽 사원",
+      "photo": "2026-12-23-b_photos/03.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "MOHn9rkB2Mo",
+        "location": "Bangkok, Bangkok, Thailand",
+        "page": "https://unsplash.com/photos/gold-and-white-concrete-tower-under-blue-sky-MOHn9rkB2Mo",
+        "author": "SZ",
+        "author_url": "https://unsplash.com/@szhii",
+        "desc": "gold and white concrete tower under blue sky"
+      }
+    },
+    {
+      "type": "item",
+      "photo_id": "iaaIgWUOx6s",
+      "location": "일본",
+      "name": "후시미 이나리 신사",
+      "headline": "주황빛 도리이가\n끝없이 이어지는 길",
+      "photo": "2026-12-23-b_photos/04.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "iaaIgWUOx6s",
+        "location": "Kyōto, Präfektur Kyōto, Japan",
+        "page": "https://unsplash.com/photos/rows-of-vibrant-orange-torii-gates-at-a-shrine-iaaIgWUOx6s",
+        "author": "Josip Ivanković",
+        "author_url": "https://unsplash.com/@piak",
+        "desc": "Rows of vibrant orange torii gates at a shrine"
+      }
+    },
+    {
+      "type": "item",
+      "photo_id": "w_LxhfJveFU",
+      "location": "인도네시아",
+      "name": "보로부두르",
+      "headline": "산에 둘러싸인\n9세기 불교 유적",
+      "photo": "2026-12-23-b_photos/05.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "w_LxhfJveFU",
+        "location": "Borobudur, Magelang Regency, Central Java, Indonesia",
+        "page": "https://unsplash.com/photos/ancient-stupas-with-mountains-in-the-background-w_LxhfJveFU",
+        "author": "Conor Murphy",
+        "author_url": "https://unsplash.com/@murphys_photos",
+        "desc": "Ancient stupas with mountains in the background"
+      }
+    },
+    {
+      "type": "outro",
+      "photo_id": "9fGw8DEZ1-U",
+      "title": "아시아 사원 여행\n저장해두고 꺼내보기",
+      "text": "가고 싶은 곳을 댓글로 알려주세요",
+      "photo": "2026-12-23-b_photos/06.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "9fGw8DEZ1-U",
+        "location": "Angkor Wat, Krong Siem Reap, Cambodia",
+        "page": "https://unsplash.com/photos/a-large-tree-growing-over-the-top-of-a-building-9fGw8DEZ1-U",
+        "author": "Lidia Stawinska",
+        "author_url": "https://unsplash.com/@liliess",
+        "desc": "a large tree growing over the top of a building"
+      }
+    }
+  ]
+}
