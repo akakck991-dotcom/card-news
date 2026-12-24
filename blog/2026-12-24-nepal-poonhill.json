@@ -1,0 +1,51 @@
+{
+  "style": "photo",
+  "size": "square",
+  "handle": "",
+  "source": "Nepal Tourism Board, NTNC ACAP e-permit",
+  "cards": [
+    {
+      "type": "cover",
+      "overlay": "none",
+      "photo": "2026-12-24-nepal-poonhill_photos/01.jpg",
+      "brand": "세계일주 호소인",
+      "brand_style": 5,
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "3no88nSvK88",
+        "author": "Jonny James",
+        "location": "Ghorepani, Nepal"
+      }
+    },
+    {
+      "type": "item",
+      "overlay": "none",
+      "photo": "2026-12-24-nepal-poonhill_photos/02.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "NHQwyfSp0I0",
+        "author": "Himalayan Local Guide"
+      }
+    },
+    {
+      "type": "item",
+      "overlay": "none",
+      "photo": "2026-12-24-nepal-poonhill_photos/03.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "WBLKc1_3Ma4",
+        "author": "Falco Negenman"
+      }
+    },
+    {
+      "type": "item",
+      "overlay": "none",
+      "photo": "2026-12-24-nepal-poonhill_photos/04.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "XfgfmZ0RTXo",
+        "author": "Mat Benjamin"
+      }
+    }
+  ]
+}

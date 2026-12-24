@@ -1,0 +1,65 @@
+{
+  "style": "photo",
+  "size": "square",
+  "handle": "",
+  "source": "eta.gov.lk, Sri Lanka Tourism, Sri Lanka Customs",
+  "cards": [
+    {
+      "type": "cover",
+      "overlay": "none",
+      "photo": "2026-12-24-srilanka-guide_photos/01.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "smUAKwMT8XA",
+        "author": "Dylan Shaw",
+        "location": "Sigiriya, Sri Lanka"
+      },
+      "brand": "세계일주 호소인",
+      "brand_style": 5
+    },
+    {
+      "type": "item",
+      "overlay": "none",
+      "photo": "2026-12-24-srilanka-guide_photos/02.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "40uQmE9Zq8g",
+        "author": "Chathura Anuradha Subasinghe",
+        "location": null
+      }
+    },
+    {
+      "type": "item",
+      "overlay": "none",
+      "photo": "2026-12-24-srilanka-guide_photos/03.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "QxaWoVgvi4I",
+        "author": "Vedanth Ravi",
+        "location": "Dambulla, Sri Lanka"
+      }
+    },
+    {
+      "type": "item",
+      "overlay": "none",
+      "photo": "2026-12-24-srilanka-guide_photos/04.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "3R50kTNBKiE",
+        "author": "Yves Alarie",
+        "location": "Nine Arch Bridge, Ella, Sri Lanka"
+      }
+    },
+    {
+      "type": "item",
+      "overlay": "none",
+      "photo": "2026-12-24-srilanka-guide_photos/05.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "iduEaeBB_rQ",
+        "author": "Dinuka Lankaloka",
+        "location": "Coconut Tree Hill Rd, Mirissa, Sri Lanka"
+      }
+    }
+  ]
+}
