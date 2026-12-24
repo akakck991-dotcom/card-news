@@ -1,0 +1,25 @@
+{
+  "style": "photo",
+  "size": "square",
+  "handle": "",
+  "source": "진에어 발표 (2026. 12. 2.)",
+  "cards": [
+    {
+      "type": "cover",
+      "overlay": "title",
+      "title_pos": "top",
+      "photo": "2026-12-24-news-jinair-starlink_photos/01.jpg",
+      "kicker": "진에어 탑승 후기",
+      "title": "진에어 *스타링크*\n기내 와이파이 후기",
+      "badge": "국내 LCC 최초 · 전 탑승객 무료",
+      "title_size": 84,
+      "brand": "세계일주 호소인",
+      "brand_style": 5,
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "uaGHBgz6IcI",
+        "author": "Anton Shuvalov"
+      }
+    }
+  ]
+}
