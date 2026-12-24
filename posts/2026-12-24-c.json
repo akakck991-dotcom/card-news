@@ -1,0 +1,92 @@
+{
+  "style": "photo",
+  "layout": "trend",
+  "handle": "@world_traveler_._",
+  "comment": "지금 바로 팔로우하고 매일 여행정보를 받아보세요",
+  "comment_reply": "@world_traveler_._ #월드트래블러 #해외여행 #겨울여행 #유럽여행 #노이슈반슈타인",
+  "caption": "눈이 내리면 한층 동화 같은 분위기가 되는 유럽의 겨울 성 3곳을 모았습니다. 하얀 눈 덮인 숲 위로 솟은 독일 노이슈반슈타인성부터 숲과 호수에 둘러싸인 체코 코노피슈테성, 눈 쌓인 지붕들 너머 언덕 위에 자리한 독일 뷔르츠부르크의 마리엔베르크 요새까지 겨울 풍경과 잘 어울리는 곳들인데요. 겨울에는 성 내부 관람 시간이 짧아지거나 일부 구간이 닫히는 경우가 있으니 방문 전 각 성의 공식 안내를 확인해 보세요. 산 위에 있는 성은 오르는 길이 미끄러울 수 있어 미끄럼 방지 신발을 챙기는 것이 좋습니다. 겨울 유럽 여행을 준비하고 있다면 저장해 두고 참고해 보세요. 🧳🏰\n\nphoto by Unsplash",
+  "cards": [
+    {
+      "type": "cover",
+      "photo_id": "P--mkFGgBnM",
+      "title": "눈 내리면 더 동화 같은\n유럽의 겨울 성 3곳",
+      "photo": "2026-12-24-c_photos/01.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "P--mkFGgBnM",
+        "location": "Neuschwanstein Castle, Neuschwansteinstraße, Schwangau, Germany",
+        "page": "https://unsplash.com/photos/a-large-white-building-on-top-of-a-snow-covered-hill-P--mkFGgBnM",
+        "author": "Serge Taeymans",
+        "author_url": "https://unsplash.com/@poseidonx",
+        "desc": "a large white building on top of a snow covered hill"
+      }
+    },
+    {
+      "type": "item",
+      "photo_id": "qkQ4t09RIz8",
+      "location": "독일",
+      "name": "노이슈반슈타인성",
+      "headline": "눈 덮인 숲 위로\n하얗게 솟은 성",
+      "photo": "2026-12-24-c_photos/02.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "qkQ4t09RIz8",
+        "location": "Neuschwanstein Castle, Neuschwansteinstraße, Schwangau, Germany",
+        "page": "https://unsplash.com/photos/a-large-white-castle-sitting-on-top-of-a-snow-covered-hill-qkQ4t09RIz8",
+        "author": "Serge Taeymans",
+        "author_url": "https://unsplash.com/@poseidonx",
+        "desc": "a large white castle sitting on top of a snow covered hill"
+      }
+    },
+    {
+      "type": "item",
+      "photo_id": "dw9NVTzGqB8",
+      "location": "체코",
+      "name": "코노피슈테성",
+      "headline": "숲과 호수에\n둘러싸인 겨울 성",
+      "photo": "2026-12-24-c_photos/03.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "dw9NVTzGqB8",
+        "location": "Konopiště, Benešov u Prahy, Czechia",
+        "page": "https://unsplash.com/photos/fairytale-castle-surrounded-by-snowy-winter-landscape-dw9NVTzGqB8",
+        "author": "Kevin Woblick",
+        "author_url": "https://unsplash.com/@kovah",
+        "desc": "Fairytale castle surrounded by snowy winter landscape"
+      }
+    },
+    {
+      "type": "item",
+      "photo_id": "0l5JZGBzaNE",
+      "location": "독일",
+      "name": "마리엔베르크 요새",
+      "headline": "눈 쌓인 지붕 너머\n언덕 위의 요새",
+      "photo": "2026-12-24-c_photos/04.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "0l5JZGBzaNE",
+        "location": "Würzburg, Deutschland",
+        "page": "https://unsplash.com/photos/white-and-brown-concrete-building-under-blue-sky-during-daytime-0l5JZGBzaNE",
+        "author": "Flo P",
+        "author_url": "https://unsplash.com/@nattyflo",
+        "desc": "white and brown concrete building under blue sky during daytime"
+      }
+    },
+    {
+      "type": "outro",
+      "photo_id": "kjELmiW8z9o",
+      "title": "유럽 겨울 성 여행\n저장해두고 꺼내보기",
+      "text": "가고 싶은 곳을 댓글로 알려주세요",
+      "photo": "2026-12-24-c_photos/05.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "kjELmiW8z9o",
+        "location": "Kidričeva cesta 11, 4260 Bled, Slovenia",
+        "page": "https://unsplash.com/photos/white-and-black-building-in-the-middle-of-body-of-water-kjELmiW8z9o",
+        "author": "Pavel Nekoranec",
+        "author_url": "https://unsplash.com/@sur_le_misanthrope",
+        "desc": "white and black building in the middle of body of water"
+      }
+    }
+  ]
+}
