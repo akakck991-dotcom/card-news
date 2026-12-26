@@ -1,0 +1,109 @@
+{
+  "style": "photo",
+  "layout": "trend",
+  "handle": "@world_traveler_._",
+  "comment": "지금 바로 팔로우하고 매일 여행정보를 받아보세요",
+  "comment_reply": "@world_traveler_._ #월드트래블러 #해외여행 #케이블카 #전망대 #여행버킷리스트",
+  "caption": "걸어서 오르기 힘든 높은 곳까지 케이블카를 타고 편하게 올라가 풍경을 볼 수 있는 명소 4곳을 모았습니다. 평평한 정상 위로 도시와 바다가 펼쳐지는 남아공 케이프타운의 테이블 마운틴부터 리우데자네이루의 해안선을 내려다보는 브라질 슈가로프산, 케이블카 끝에서 거대한 불상을 만나는 홍콩 옹핑, 구름 위 다리를 걸어 볼 수 있는 말레이시아 랑카위까지 올라가는 길부터 즐거운 곳들인데요. 케이블카는 강풍이나 기상 상황에 따라 운행이 멈추는 경우가 있으니 출발 전 운영사의 운행 안내를 확인해 보세요. 산 위는 아래보다 기온이 낮을 수 있어 얇은 겉옷을 챙기는 것이 좋습니다. 높은 곳에서 보는 풍경을 좋아한다면 저장해 두고 참고해 보세요. 🧳🚡\n\nphoto by Unsplash",
+  "cards": [
+    {
+      "type": "cover",
+      "photo_id": "Z1ROqUX8r7M",
+      "title": "케이블카 타고 오르는\n세계의 전망 명소 4곳",
+      "photo": "2026-12-26-c_photos/01.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "Z1ROqUX8r7M",
+        "location": "Table Mountain, Table Mountain (Nature Reserve), Cape Town, South Africa",
+        "page": "https://unsplash.com/photos/majestic-mountain-with-layered-rock-formations-and-distant-building-Z1ROqUX8r7M",
+        "author": "Asher Pardey",
+        "author_url": "https://unsplash.com/@asherpardey",
+        "desc": "Majestic mountain with layered rock formations and distant building"
+      }
+    },
+    {
+      "type": "item",
+      "photo_id": "RNAtIEDXzyI",
+      "location": "남아공",
+      "name": "테이블 마운틴",
+      "headline": "평평한 정상 위로\n도시와 바다가 펼쳐지는 곳",
+      "photo": "2026-12-26-c_photos/02.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "RNAtIEDXzyI",
+        "location": "Table Mountain, Table Mountain (Nature Reserve), Cape Town, South Africa",
+        "page": "https://unsplash.com/photos/a-cable-car-going-up-the-side-of-a-mountain-RNAtIEDXzyI",
+        "author": "Martijn Vonk",
+        "author_url": "https://unsplash.com/@vonkm737",
+        "desc": "A cable car going up the side of a mountain"
+      }
+    },
+    {
+      "type": "item",
+      "photo_id": "Wxttk-6TXaQ",
+      "location": "브라질",
+      "name": "슈가로프산",
+      "headline": "리우의 해안선을\n내려다보는 케이블카",
+      "photo": "2026-12-26-c_photos/03.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "Wxttk-6TXaQ",
+        "location": "Bondinho Pão de Açúcar - Avenida Pasteur - Urca, Río de Janeiro - Estado de Río de Janeiro, Brasil",
+        "page": "https://unsplash.com/photos/cable-car-over-rio-de-janeiro-Wxttk-6TXaQ",
+        "author": "Jorge Queipul",
+        "author_url": "https://unsplash.com/@jorgequeipul",
+        "desc": "A cable car traveling over a forested mountain toward a city in Rio de Janeiro"
+      }
+    },
+    {
+      "type": "item",
+      "photo_id": "oGpSfEg9HAw",
+      "location": "홍콩",
+      "name": "옹핑",
+      "headline": "케이블카 끝에서\n만나는 거대한 불상",
+      "photo": "2026-12-26-c_photos/04.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "oGpSfEg9HAw",
+        "location": "Ngong Ping, Hong Kong",
+        "page": "https://unsplash.com/photos/a-buddha-statue-sitting-on-top-of-a-lush-green-hillside-oGpSfEg9HAw",
+        "author": "Pourya Gohari",
+        "author_url": "https://unsplash.com/@_pourya_",
+        "desc": "a buddha statue sitting on top of a lush green hillside"
+      }
+    },
+    {
+      "type": "item",
+      "photo_id": "o0TRwfgXhdw",
+      "location": "말레이시아",
+      "name": "랑카위",
+      "headline": "구름 위를 걷는\n산 정상의 다리",
+      "photo": "2026-12-26-c_photos/05.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "o0TRwfgXhdw",
+        "location": "Langkawi Island, Kedah, Malaysia",
+        "page": "https://unsplash.com/photos/gray-metal-bridge-under-white-clouds-o0TRwfgXhdw",
+        "author": "Manish Tulaskar",
+        "author_url": "https://unsplash.com/@manish_tulaskar",
+        "desc": "gray metal bridge under white clouds"
+      }
+    },
+    {
+      "type": "outro",
+      "photo_id": "q6si231GsxM",
+      "title": "케이블카 명소\n저장해두고 꺼내보기",
+      "text": "가고 싶은 곳을 댓글로 알려주세요",
+      "photo": "2026-12-26-c_photos/06.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "q6si231GsxM",
+        "location": "chin swee temple",
+        "page": "https://unsplash.com/photos/a-couple-of-red-and-blue-gondolas-hanging-from-a-wire-q6si231GsxM",
+        "author": "You Le",
+        "author_url": "https://unsplash.com/@le_y0u",
+        "desc": "a couple of red and blue gondolas hanging from a wire"
+      }
+    }
+  ]
+}
