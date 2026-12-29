@@ -1,0 +1,92 @@
+{
+  "style": "photo",
+  "layout": "trend",
+  "handle": "@world_traveler_._",
+  "comment": "지금 바로 팔로우하고 매일 여행정보를 받아보세요",
+  "comment_reply": "@world_traveler_._ #월드트래블러 #해외여행 #패러글라이딩 #액티비티 #여행버킷리스트",
+  "caption": "하늘 위에서 풍경을 내려다보는 특별한 경험을 할 수 있는 세계의 패러글라이딩 명소 3곳을 모았습니다. 알프스 봉우리와 두 호수 사이를 날아오르는 스위스 인터라켄부터 지중해의 푸른 바다 위를 활공하는 튀르키예 욀뤼데니즈, 히말라야 설산을 마주 보며 나는 네팔 포카라의 사랑곶까지 한 번쯤 도전해 보고 싶은 곳들인데요. 처음이라면 전문 파일럿과 함께 타는 탠덤 비행으로 체험할 수 있고, 바람과 날씨에 따라 비행이 취소되는 경우가 있으니 일정에 여유를 두는 것이 좋습니다. 업체를 고를 때는 보험 가입 여부와 안전 장비를 꼭 확인해 보세요. 하늘에서 보는 풍경이 궁금하다면 저장해 두고 참고해 보세요. 🧳🪂\n\nphoto by Unsplash",
+  "cards": [
+    {
+      "type": "cover",
+      "photo_id": "pL2dx4xrSKI",
+      "title": "하늘 위에서 내려다보는\n패러글라이딩 명소 3곳",
+      "photo": "2026-12-29-b_photos/01.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "pL2dx4xrSKI",
+        "location": "Niederhorn",
+        "page": "https://unsplash.com/photos/person-riding-parachute-during-daytime-pL2dx4xrSKI",
+        "author": "Jairph",
+        "author_url": "https://unsplash.com/@jairph",
+        "desc": "person riding parachute during daytime"
+      }
+    },
+    {
+      "type": "item",
+      "photo_id": "ZAchgGMTX_w",
+      "location": "스위스",
+      "name": "인터라켄",
+      "headline": "알프스 산자락 위로\n날아오르는 곳",
+      "photo": "2026-12-29-b_photos/02.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "ZAchgGMTX_w",
+        "location": "Interlaken, Switzerland",
+        "page": "https://unsplash.com/photos/paragliders-soar-over-a-mountain-lake-at-sunset-ZAchgGMTX_w",
+        "author": "Akshay Madivanan",
+        "author_url": "https://unsplash.com/@akshay_madivanan",
+        "desc": "Paragliders soar over a mountain lake at sunset"
+      }
+    },
+    {
+      "type": "item",
+      "photo_id": "xkTPVMoxIwY",
+      "location": "튀르키예",
+      "name": "욀뤼데니즈",
+      "headline": "지중해 하늘을\n활공하는 곳",
+      "photo": "2026-12-29-b_photos/03.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "xkTPVMoxIwY",
+        "location": "Ölüdeniz, Fethiye/Muğla, Turkey",
+        "page": "https://unsplash.com/photos/colorful-paraglider-wing-in-blue-sky-xkTPVMoxIwY",
+        "author": "Aleksandr Galichkin",
+        "author_url": "https://unsplash.com/@axga",
+        "desc": "A colorful paraglider wing with orange and dark green panels against a clear blue sky"
+      }
+    },
+    {
+      "type": "item",
+      "photo_id": "hE1WzSwW1Wo",
+      "location": "네팔 포카라",
+      "name": "사랑곶",
+      "headline": "히말라야 설산을\n마주 보며 나는 곳",
+      "photo": "2026-12-29-b_photos/04.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "hE1WzSwW1Wo",
+        "location": "Sarangkot, Pokhara, Nepal",
+        "page": "https://unsplash.com/photos/a-paraglider-is-flying-over-a-snowy-mountain-hE1WzSwW1Wo",
+        "author": "Dhruvin Pandya",
+        "author_url": "https://unsplash.com/@dhruvinpandya4",
+        "desc": "a paraglider is flying over a snowy mountain"
+      }
+    },
+    {
+      "type": "outro",
+      "photo_id": "Qv8XRTpVMlQ",
+      "title": "패러글라이딩 명소\n저장해두고 꺼내보기",
+      "text": "가고 싶은 곳을 댓글로 알려주세요",
+      "photo": "2026-12-29-b_photos/05.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "Qv8XRTpVMlQ",
+        "location": "Interlaken, Switzerland",
+        "page": "https://unsplash.com/photos/a-paraglider-flies-over-a-forested-mountain-landscape-Qv8XRTpVMlQ",
+        "author": "Jonah Townsley",
+        "author_url": "https://unsplash.com/@jonah_t",
+        "desc": "A paraglider flies over a forested mountain landscape"
+      }
+    }
+  ]
+}
