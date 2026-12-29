@@ -1,0 +1,92 @@
+{
+  "style": "photo",
+  "layout": "trend",
+  "handle": "@world_traveler_._",
+  "comment": "지금 바로 팔로우하고 매일 여행정보를 받아보세요",
+  "comment_reply": "@world_traveler_._ #월드트래블러 #해외여행 #사파리 #아프리카여행 #여행버킷리스트",
+  "caption": "초원 위를 달리며 야생동물을 가까이에서 만나는 아프리카 사파리 명소 3곳을 모았습니다. 끝없는 평원 사이로 사파리 차량이 달리는 탄자니아 세렝게티부터 황금빛 초원 위를 기린 가족이 거니는 케냐 마사이마라, 물웅덩이에 코뿔소가 모습을 드러내는 나미비아 에토샤까지 한 번쯤 꿈꿔 볼 만한 곳들인데요. 동물은 이른 아침과 해 질 녘에 활발하게 움직이기 때문에 게임 드라이브도 이 시간에 많이 진행됩니다. 국립공원 안에서는 차량 밖으로 나가지 않는 것이 기본 규칙이니 가이드의 안내를 꼭 따라 주세요. 자연 속 여행을 꿈꾸고 있다면 저장해 두고 참고해 보세요. 🧳🦒\n\nphoto by Unsplash",
+  "cards": [
+    {
+      "type": "cover",
+      "photo_id": "aejQcXWZlDU",
+      "title": "야생동물을 만나는\n아프리카 사파리 명소 3곳",
+      "photo": "2026-12-30_photos/01.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "aejQcXWZlDU",
+        "location": "Amboseli National Park, Kenya",
+        "page": "https://unsplash.com/photos/a-sunset-with-giraffes-in-the-foreground-aejQcXWZlDU",
+        "author": "Evan Jones",
+        "author_url": "https://unsplash.com/@evanjonesfilm",
+        "desc": "A sunset with giraffes in the foreground"
+      }
+    },
+    {
+      "type": "item",
+      "photo_id": "AlOAqUS7_YA",
+      "location": "탄자니아",
+      "name": "세렝게티",
+      "headline": "끝없는 평원 사이로\n사파리 차량이 달리는 곳",
+      "photo": "2026-12-30_photos/02.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "AlOAqUS7_YA",
+        "location": "Serengeti National Park, Tanzania",
+        "page": "https://unsplash.com/photos/a-car-on-a-road-AlOAqUS7_YA",
+        "author": "Uzuri Safaris Tanzania",
+        "author_url": "https://unsplash.com/@uzuri_safaris_tanzania",
+        "desc": "a car on a road"
+      }
+    },
+    {
+      "type": "item",
+      "photo_id": "2n3tcXLZjxg",
+      "location": "케냐",
+      "name": "마사이마라",
+      "headline": "황금빛 초원을\n기린 가족이 거니는 곳",
+      "photo": "2026-12-30_photos/03.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "2n3tcXLZjxg",
+        "location": "Masai Mara National Reserve, Kenya",
+        "page": "https://unsplash.com/photos/brown-giraffe-on-brown-grass-field-during-daytime-2n3tcXLZjxg",
+        "author": "Bibhash (Polygon.Cafe) Banerjee",
+        "author_url": "https://unsplash.com/@perventuator",
+        "desc": "brown giraffe on brown grass field during daytime"
+      }
+    },
+    {
+      "type": "item",
+      "photo_id": "TlIOQemmM1k",
+      "location": "나미비아",
+      "name": "에토샤",
+      "headline": "물웅덩이에\n코뿔소가 나타나는 곳",
+      "photo": "2026-12-30_photos/04.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "TlIOQemmM1k",
+        "location": "Etosha National Park, Namibia",
+        "page": "https://unsplash.com/photos/a-rhino-standing-in-a-field-next-to-a-body-of-water-TlIOQemmM1k",
+        "author": "Taylor Wright",
+        "author_url": "https://unsplash.com/@taylorwright22",
+        "desc": "a rhino standing in a field next to a body of water"
+      }
+    },
+    {
+      "type": "outro",
+      "photo_id": "ukvJ5TXtO94",
+      "title": "아프리카 사파리\n저장해두고 꺼내보기",
+      "text": "가고 싶은 곳을 댓글로 알려주세요",
+      "photo": "2026-12-30_photos/05.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "ukvJ5TXtO94",
+        "location": "Etosha National Park, Namibie",
+        "page": "https://unsplash.com/photos/a-herd-of-elephants-standing-in-a-dry-dusty-landscape-ukvJ5TXtO94",
+        "author": "Fabien BELLANGER",
+        "author_url": "https://unsplash.com/@fabbel78",
+        "desc": "A herd of elephants standing in a dry, dusty landscape"
+      }
+    }
+  ]
+}
