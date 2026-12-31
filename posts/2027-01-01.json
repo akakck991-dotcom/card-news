@@ -1,0 +1,92 @@
+{
+  "style": "photo",
+  "layout": "trend",
+  "handle": "@world_traveler_._",
+  "comment": "지금 바로 팔로우하고 매일 여행정보를 받아보세요",
+  "comment_reply": "@world_traveler_._ #월드트래블러 #해외여행 #겨울여행 #설경 #새해여행",
+  "caption": "새해 첫 여행을 하얀 설경 속에서 시작하고 싶은 분들을 위해 겨울 산악 여행지 3곳을 모았습니다. 눈 덮인 언덕 사이로 작은 돌집이 자리한 스코틀랜드 브레머부터 설산이 고요한 강물에 비치는 캐나다 재스퍼, 눈 쌓인 숲 너머로 타트라산맥이 펼쳐지는 폴란드 자코파네까지 겨울에 더 운치 있는 곳들인데요. 산간 지역은 날씨가 빠르게 바뀌고 눈으로 도로 상황이 달라질 수 있으니 출발 전 현지 도로와 기상 정보를 확인하는 것이 좋습니다. 겨울 산길을 걸을 계획이라면 방수 신발과 아이젠 같은 장비도 챙겨 보세요. 새해 겨울 여행지를 찾고 있다면 저장해 두고 참고해 보세요. 🧳❄️\n\nphoto by Unsplash",
+  "cards": [
+    {
+      "type": "cover",
+      "photo_id": "Y3qKkaMTqJc",
+      "title": "새해 첫 여행으로 떠나는\n겨울 산악 여행지 3곳",
+      "photo": "2027-01-01_photos/01.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "Y3qKkaMTqJc",
+        "location": "Athabasca Falls, Improvement District No. 12, AB, Canada",
+        "page": "https://unsplash.com/photos/frozen-waterfall-and-snow-covered-mountains-in-winter-Y3qKkaMTqJc",
+        "author": "Vincent Y @USA",
+        "author_url": "https://unsplash.com/@vincentyuan87",
+        "desc": "Frozen waterfall and snow-covered mountains in winter"
+      }
+    },
+    {
+      "type": "item",
+      "photo_id": "ih8kIOebxtg",
+      "location": "스코틀랜드",
+      "name": "브레머",
+      "headline": "눈 덮인 언덕 사이로\n돌집이 자리한 곳",
+      "photo": "2027-01-01_photos/02.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "ih8kIOebxtg",
+        "location": "Braemar, Ballater, UK",
+        "page": "https://unsplash.com/photos/a-house-in-the-snow-ih8kIOebxtg",
+        "author": "martin bennie",
+        "author_url": "https://unsplash.com/@martinbennie",
+        "desc": "a house in the snow"
+      }
+    },
+    {
+      "type": "item",
+      "photo_id": "vkqS7vLQUtg",
+      "location": "캐나다",
+      "name": "재스퍼",
+      "headline": "설산이 고요한\n강물에 비치는 곳",
+      "photo": "2027-01-01_photos/03.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "vkqS7vLQUtg",
+        "location": "Jasper, Canada",
+        "page": "https://unsplash.com/photos/black-mountain-near-body-of-water-vkqS7vLQUtg",
+        "author": "Zachary Kyra-Derksen",
+        "author_url": "https://unsplash.com/@zachaery",
+        "desc": "black mountain near body of water"
+      }
+    },
+    {
+      "type": "item",
+      "photo_id": "aOz33iRO5qw",
+      "location": "폴란드",
+      "name": "자코파네",
+      "headline": "눈 쌓인 숲 너머로\n타트라산맥이 펼쳐지는 곳",
+      "photo": "2027-01-01_photos/04.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "aOz33iRO5qw",
+        "location": "Zakopane, Poland",
+        "page": "https://unsplash.com/photos/a-view-of-a-snowy-mountain-with-trees-in-the-foreground-aOz33iRO5qw",
+        "author": "Alexandra",
+        "author_url": "https://unsplash.com/@alexandra_p_d",
+        "desc": "a view of a snowy mountain with trees in the foreground"
+      }
+    },
+    {
+      "type": "outro",
+      "photo_id": "PsGTpPG0AWM",
+      "title": "겨울 산악 여행지\n저장해두고 꺼내보기",
+      "text": "가고 싶은 곳을 댓글로 알려주세요",
+      "photo": "2027-01-01_photos/05.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "PsGTpPG0AWM",
+        "location": "Athabasca Falls, Improvement District No. 12, AB, Canada",
+        "page": "https://unsplash.com/photos/a-turquoise-river-flows-through-a-snow-covered-rocky-canyon-PsGTpPG0AWM",
+        "author": "Vincent Y @USA",
+        "author_url": "https://unsplash.com/@vincentyuan87",
+        "desc": "A turquoise river flows through a snow-covered rocky canyon"
+      }
+    }
+  ]
+}
