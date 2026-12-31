@@ -1,0 +1,92 @@
+{
+  "style": "photo",
+  "layout": "trend",
+  "handle": "@world_traveler_._",
+  "comment": "지금 바로 팔로우하고 매일 여행정보를 받아보세요",
+  "comment_reply": "@world_traveler_._ #월드트래블러 #해외여행 #겨울여행 #유럽여행 #설산",
+  "caption": "도시 바로 뒤로 눈 덮인 산이 펼쳐지는 유럽의 겨울 도시 3곳을 모았습니다. 알록달록한 목조 건물이 항구를 따라 늘어선 노르웨이 베르겐부터 눈 덮인 산과 바다 사이에 자리한 노르웨이 올레순, 파스텔빛 건물 너머로 알프스 설산이 보이는 오스트리아 인스브루크까지 도심 산책만으로도 겨울 풍경을 즐길 수 있는 곳들인데요. 노르웨이 서해안은 겨울에 비나 눈이 잦은 편이라 방수가 되는 겉옷과 미끄럽지 않은 신발을 챙기는 것이 좋습니다. 산 위 전망대를 오가는 케이블카나 푸니쿨라는 날씨에 따라 운행이 달라질 수 있으니 출발 전 운영 정보를 확인해 보세요. 겨울 유럽 여행을 계획하고 있다면 저장해 두고 참고해 보세요. 🧳🏔️\n\nphoto by Unsplash",
+  "cards": [
+    {
+      "type": "cover",
+      "photo_id": "jvHlrQdA8wM",
+      "title": "도시 뒤로 설산이 펼쳐지는\n유럽의 겨울 도시 3곳",
+      "credit": "Photo: Unsplash",
+      "photo": "2026-12-31-b_photos/01.jpg",
+      "photo_meta": {
+        "id": "jvHlrQdA8wM",
+        "location": "Innsbruck, Österreich",
+        "page": "https://unsplash.com/photos/a-snowy-view-of-a-city-and-a-river-jvHlrQdA8wM",
+        "author": "Sebastian Marx",
+        "author_url": "https://unsplash.com/@samx",
+        "desc": "a snowy view of a city and a river"
+      }
+    },
+    {
+      "type": "item",
+      "photo_id": "66mZsC0me08",
+      "location": "노르웨이",
+      "name": "베르겐",
+      "headline": "알록달록한 목조 건물이\n항구를 따라 늘어선 곳",
+      "photo": "2026-12-31-b_photos/02.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "66mZsC0me08",
+        "location": "Bergen, 挪威",
+        "page": "https://unsplash.com/photos/red-and-white-house-near-body-of-water-66mZsC0me08",
+        "author": "ZHANG Shaoqi",
+        "author_url": "https://unsplash.com/@shargy",
+        "desc": "red and white house near body of water"
+      }
+    },
+    {
+      "type": "item",
+      "photo_id": "6GDUJnHc3TY",
+      "location": "노르웨이",
+      "name": "올레순",
+      "headline": "눈 덮인 산과 바다 사이에\n자리한 항구 도시",
+      "photo": "2026-12-31-b_photos/03.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "6GDUJnHc3TY",
+        "location": "Ålesund, Norwegen",
+        "page": "https://unsplash.com/photos/ships-docked-near-a-snow-covered-town-and-mountains-6GDUJnHc3TY",
+        "author": "Leon Rohrwild",
+        "author_url": "https://unsplash.com/@leonrwld",
+        "desc": "Ships docked near a snow-covered town and mountains"
+      }
+    },
+    {
+      "type": "item",
+      "photo_id": "TwBkPr-ydIk",
+      "location": "오스트리아",
+      "name": "인스브루크",
+      "headline": "파스텔빛 건물 너머로\n알프스가 보이는 곳",
+      "photo": "2026-12-31-b_photos/04.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "TwBkPr-ydIk",
+        "location": "Innsbruck, Austria",
+        "page": "https://unsplash.com/photos/white-and-brown-concrete-buildings-near-snow-covered-mountain-during-daytime-TwBkPr-ydIk",
+        "author": "Raygar He",
+        "author_url": "https://unsplash.com/@raygar",
+        "desc": "white and brown concrete buildings near snow covered mountain during daytime"
+      }
+    },
+    {
+      "type": "outro",
+      "photo_id": "aOpfB0kGNNk",
+      "title": "설산 품은 겨울 도시\n저장해두고 꺼내보기",
+      "text": "가고 싶은 곳을 댓글로 알려주세요",
+      "photo": "2026-12-31-b_photos/05.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "aOpfB0kGNNk",
+        "location": "Odda, Norway",
+        "page": "https://unsplash.com/photos/houses-near-body-of-water-and-snow-covered-mountain-during-daytime-aOpfB0kGNNk",
+        "author": "Lachlan Gowen",
+        "author_url": "https://unsplash.com/@lachlangowen",
+        "desc": "houses near body of water and snow covered mountain during daytime"
+      }
+    }
+  ]
+}
