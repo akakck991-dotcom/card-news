@@ -1,0 +1,92 @@
+{
+  "style": "photo",
+  "layout": "trend",
+  "handle": "@world_traveler_._",
+  "comment": "지금 바로 팔로우하고 매일 여행정보를 받아보세요",
+  "comment_reply": "@world_traveler_._ #월드트래블러 #해외여행 #열기구 #액티비티 #여행버킷리스트",
+  "caption": "열기구를 타고 하늘 위에서 색다른 풍경을 내려다볼 수 있는 세계의 열기구 명소 3곳을 모았습니다. 고대 유적 위로 열기구가 떠오르는 이집트 룩소르부터 해 뜰 무렵 마을 위로 열기구가 오르는 멕시코 테오티우아칸, 열기구 축제로 알려진 미국 앨버커키까지 하늘에서 하루를 시작할 수 있는 곳들인데요. 열기구는 바람이 잔잔한 이른 아침에 주로 운행하기 때문에 숙소에서 새벽에 출발하는 일정이 많습니다. 기상 상황에 따라 비행이 취소되거나 미뤄질 수 있으니 여행 초반에 예약해 두고 여유 일정을 남겨 두는 것이 좋습니다. 하늘 위 여행을 꿈꾸고 있다면 저장해 두고 참고해 보세요. 🧳🎈\n\nphoto by Unsplash",
+  "cards": [
+    {
+      "type": "cover",
+      "photo_id": "pVsY7p0XDGY",
+      "title": "하늘 위에서 내려다보는\n세계의 열기구 명소 3곳",
+      "photo": "2027-01-01-b_photos/01.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "pVsY7p0XDGY",
+        "location": "Luxor, Luxor City, Luxor, 이집트",
+        "page": "https://unsplash.com/photos/many-hot-air-balloons-fly-over-a-hazy-landscape-pVsY7p0XDGY",
+        "author": "Suzi Kim",
+        "author_url": "https://unsplash.com/@kimsuzi08",
+        "desc": "Many hot air balloons fly over a hazy landscape"
+      }
+    },
+    {
+      "type": "item",
+      "photo_id": "uVftFKxJjh8",
+      "location": "이집트",
+      "name": "룩소르",
+      "headline": "고대 유적 위로\n열기구가 떠오르는 곳",
+      "photo": "2027-01-01-b_photos/02.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "uVftFKxJjh8",
+        "location": "Luxor, Luxor City, Luxor, Egypt",
+        "page": "https://unsplash.com/photos/blue-and-yellow-striped-hot-air-balloon-over-ancient-ruins-uVftFKxJjh8",
+        "author": "Filip Crantz",
+        "author_url": "https://unsplash.com/@filipcrantz",
+        "desc": "Blue and yellow striped hot air balloon over ancient ruins"
+      }
+    },
+    {
+      "type": "item",
+      "photo_id": "HtOGY7t5Qw0",
+      "location": "멕시코",
+      "name": "테오티우아칸",
+      "headline": "해 뜰 무렵\n열기구가 하늘을 채우는 곳",
+      "photo": "2027-01-01-b_photos/03.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "HtOGY7t5Qw0",
+        "location": "Teotihuacan, State of Mexico, Mexico",
+        "page": "https://unsplash.com/photos/hot-air-balloons-ascend-over-a-town-at-sunrise-HtOGY7t5Qw0",
+        "author": "Julius Lee",
+        "author_url": "https://unsplash.com/@juliuslee",
+        "desc": "Hot air balloons ascend over a town at sunrise"
+      }
+    },
+    {
+      "type": "item",
+      "photo_id": "kTvJ5RQpvX8",
+      "location": "미국",
+      "name": "앨버커키",
+      "headline": "열기구 축제로\n알려진 도시",
+      "photo": "2027-01-01-b_photos/04.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "kTvJ5RQpvX8",
+        "location": "Albuquerque Balloon Festival, Alameda Blvd NE, Albuquerque, New Mexico, USA",
+        "page": "https://unsplash.com/photos/a-colorful-hot-air-balloon-flying-in-a-blue-sky-kTvJ5RQpvX8",
+        "author": "Laura Seaman",
+        "author_url": "https://unsplash.com/@lauraseaman",
+        "desc": "a colorful hot air balloon flying in a blue sky"
+      }
+    },
+    {
+      "type": "outro",
+      "photo_id": "zxQq3smmyTI",
+      "title": "세계의 열기구 명소\n저장해두고 꺼내보기",
+      "text": "가고 싶은 곳을 댓글로 알려주세요",
+      "credit": "Photo: Unsplash",
+      "photo": "2027-01-01-b_photos/05.jpg",
+      "photo_meta": {
+        "id": "zxQq3smmyTI",
+        "location": "Luxor, Luxor City, Luxor, Egypt",
+        "page": "https://unsplash.com/photos/a-group-of-hot-air-balloons-flying-in-the-sky-zxQq3smmyTI",
+        "author": "Michael Starkie",
+        "author_url": "https://unsplash.com/@starkie_pics",
+        "desc": "a group of hot air balloons flying in the sky"
+      }
+    }
+  ]
+}
