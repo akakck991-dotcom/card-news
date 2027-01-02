@@ -1,0 +1,92 @@
+{
+  "style": "photo",
+  "layout": "trend",
+  "handle": "@world_traveler_._",
+  "comment": "지금 바로 팔로우하고 매일 여행정보를 받아보세요",
+  "comment_reply": "@world_traveler_._ #월드트래블러 #해외여행 #세노테 #수영 #액티비티",
+  "caption": "바다와는 또 다른 맑은 물에서 수영을 즐길 수 있는 세계의 천연 수영 명소 3곳을 모았습니다. 숲속 땅 아래 움푹 꺼진 곳에 푸른 물이 고여 있는 멕시코 유카탄의 세노테부터 계단처럼 이어진 에메랄드빛 폭포 웅덩이가 펼쳐지는 라오스 꽝시 폭포, 투명한 바다가 절벽 사이로 들어오는 몰타 코미노섬의 블루 라군까지 물놀이를 좋아한다면 기억해 둘 만한 곳들인데요. 장소마다 수영이 가능한 구역과 규칙이 정해져 있으니 현지 안내판과 관리자의 지시를 꼭 확인해 보세요. 세노테처럼 수심이 깊은 곳은 구명조끼를 빌려 입는 것이 안전합니다. 물놀이 여행을 계획하고 있다면 저장해 두고 참고해 보세요. 🧳🏊\n\nphoto by Unsplash",
+  "cards": [
+    {
+      "type": "cover",
+      "photo_id": "qErAC7r1Q8E",
+      "title": "맑은 물에서 수영하고 싶은\n천연 수영 명소 3곳",
+      "photo": "2027-01-02-b_photos/01.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "qErAC7r1Q8E",
+        "location": "Tulum, Mexico",
+        "page": "https://unsplash.com/photos/person-standing-on-brown-platform-under-water-lake-qErAC7r1Q8E",
+        "author": "Jared Rice",
+        "author_url": "https://unsplash.com/@jareddrice",
+        "desc": "person standing on brown platform under water lake"
+      }
+    },
+    {
+      "type": "item",
+      "photo_id": "KG9JL_DL-og",
+      "location": "멕시코 유카탄",
+      "name": "세노테",
+      "headline": "숲속 땅 아래로\n푸른 물이 고인 곳",
+      "photo": "2027-01-02-b_photos/02.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "KG9JL_DL-og",
+        "location": "Yucatan, Mexico",
+        "page": "https://unsplash.com/photos/a-waterfall-in-a-forest-KG9JL_DL-og",
+        "author": "Dorian D1",
+        "author_url": "https://unsplash.com/@doriandussartd",
+        "desc": "a waterfall in a forest"
+      }
+    },
+    {
+      "type": "item",
+      "photo_id": "LZoHQO-rEec",
+      "location": "라오스",
+      "name": "꽝시 폭포",
+      "headline": "계단처럼 이어진\n에메랄드빛 폭포 웅덩이",
+      "photo": "2027-01-02-b_photos/03.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "LZoHQO-rEec",
+        "location": "Kuang Si Falls, Laos",
+        "page": "https://unsplash.com/photos/water-falls-in-the-middle-of-trees-LZoHQO-rEec",
+        "author": "Giuliano Gabella",
+        "author_url": "https://unsplash.com/@ggabella91",
+        "desc": "water falls in the middle of trees"
+      }
+    },
+    {
+      "type": "item",
+      "photo_id": "CwJggelsHAM",
+      "location": "몰타 코미노섬",
+      "name": "블루 라군",
+      "headline": "투명한 바다가\n절벽 사이로 들어오는 곳",
+      "photo": "2027-01-02-b_photos/04.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "CwJggelsHAM",
+        "location": "Comino, Malta",
+        "page": "https://unsplash.com/photos/boats-in-the-water-CwJggelsHAM",
+        "author": "Spruce",
+        "author_url": "https://unsplash.com/@sprucejpg",
+        "desc": "boats in the water"
+      }
+    },
+    {
+      "type": "outro",
+      "photo_id": "eK0EO8et5cM",
+      "title": "천연 수영 명소\n저장해두고 꺼내보기",
+      "text": "가고 싶은 곳을 댓글로 알려주세요",
+      "photo": "2027-01-02-b_photos/05.jpg",
+      "credit": "Photo: Unsplash",
+      "photo_meta": {
+        "id": "eK0EO8et5cM",
+        "location": "Yokdzonot Cenote, Calle 20, Yokdzonot, Yucatan, Mexico",
+        "page": "https://unsplash.com/photos/a-group-of-people-swimming-in-a-blue-pool-eK0EO8et5cM",
+        "author": "Ruben Hanssen",
+        "author_url": "https://unsplash.com/@rhfhanssen",
+        "desc": "a group of people swimming in a blue pool"
+      }
+    }
+  ]
+}
